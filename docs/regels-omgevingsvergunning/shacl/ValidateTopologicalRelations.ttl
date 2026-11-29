@@ -1,0 +1,26 @@
+@prefix shacl: <https://vng.nl/shacl/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+shacl:ValidateTopologicalRelations a shacl:Validation ;
+    shacl:id "ValidateTopologicalRelations" ;    
+    shacl:shapeUri "validate-topological-relations.ttl" ;
+    shacl:views ( shacl:ValidateTopologicalRelations-view-0 ) .
+
+# ---------------------------------------------------------------- View 0
+shacl:ValidateTopologicalRelations-view-0 a shacl:View ;
+    shacl:id "ValidateTopologicalRelations-view-0" ;
+    shacl:type "violation" ;
+    shacl:visualization "3dview" ;
+    shacl:queries (
+        shacl:ValidateTopologicalRelations-view-0-query-0
+        shacl:ValidateTopologicalRelations-view-0-query-1
+    ) .
+
+shacl:ValidateTopologicalRelations-view-0-query-0 a shacl:Query ;
+    shacl:id "RetrieveTopologicalRelationVialolations" ;    
+    shacl:queryUri "retrieve-topology-vialolations-ifcwall-ifcroof.ttl" .
+
+shacl:ValidateTopologicalRelations-view-0-query-1 a shacl:Query ;
+    shacl:id "RetrieveLivingAreas" ;    
+    shacl:queryUri "retrieve-living-areas.ttl" .

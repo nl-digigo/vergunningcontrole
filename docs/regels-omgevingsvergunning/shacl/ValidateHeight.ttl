@@ -1,0 +1,7 @@
+@prefix shacl: <https://vng.nl/shacl/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+shacl:ValidateHeight a shacl:Validation ;
+    shacl:id "ValidateHeight" ;    
+    shacl:shapeUri "validate-height.ttl" .

@@ -1,7 +1,7 @@
 ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('ViewDefinition [CoordinationView, QuantityTakeOffAddOnView]','RevitIdentifiers [ContentGUID: 0ea738fe-3a85-4d68-9973-699fcc4eeb48, VersionGUID: b7b526c0-8176-45ad-8566-9917cae47808, NumberOfSaves: 256]','CoordinateReference [CoordinateBase: Project Base Point oriented in True North, ProjectSite: Amersfoort / RD New EPSG 28992]','ExchangeRequirement [Architecture]'),'2;1');
-FILE_NAME('BM13_ARC_XX_M3D_ZZZ_Qto_Nieuwkoop.ifc','2026-11-30T08:11:14+01:00',('L. Ransijn','lex@vdcbase.com'),('VDCbase B.V.'),'IFC Georeferencer by Bedrock.engineer for buildingSMART Netherlands','Autodesk - Revit 26.5.10.38 (ENU) - 26.4.10.8','VNG');
+FILE_NAME('BM13_ARC_XX_M3D_ZZZ_Qto_Nieuwkoop.ifc','2026-11-30T08:11:14+01:00',('L. Ransijn','lex@vdcbase.com'),('VDCbase B.V.'),'IFC Georeferencer buildingSMART Netherlands','Autodesk - Revit 26.5.10.38 (ENU) - 26.4.10.8','VNG');
 FILE_SCHEMA(('IFC4X3_ADD2'));
 ENDSEC;
 DATA;

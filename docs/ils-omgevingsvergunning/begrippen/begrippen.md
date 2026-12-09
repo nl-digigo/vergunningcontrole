@@ -990,6 +990,14 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedgebied voor niet-bedgebonden personen</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bedgebied-voor-niet-bedgebonden-personen">
+        <img src="./afbeeldingen/Bedgebied_voor_niet_bedgebonden_personen.png"
+             alt="Voorbeeld van bedgebieden voor niet-bedgebonden personen in een verpleegafdeling"
+             width="300">
+        <figcaption>Voorbeeld van bedgebieden voor niet-bedgebonden personen in een verpleegafdeling</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1017,6 +1025,14 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedgebied voor bedgebonden personen</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bedgebied-voor-bedgebonden-personen">
+        <img src="./afbeeldingen/Bedgebied_voor_bedgebonden_personen.png"
+             alt="Voorbeeld van bedgebieden voor bedgebonden personen in een verpleegafdeling"
+             width="300">
+        <figcaption>Voorbeeld van bedgebieden voor bedgebonden personen in een verpleegafdeling</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1044,6 +1060,14 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bedruimte">
+        <img src="./afbeeldingen/Bedruimte.png"
+             alt="Voorbeeld van bedruimten in een verpleegafdeling: blauw voor niet-bedgebonden en oranje voor bedgebonden personen"
+             width="300">
+        <figcaption>Voorbeeld van bedruimten in een verpleegafdeling: blauw voor niet-bedgebonden en oranje voor bedgebonden personen</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1071,6 +1095,14 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte voor niet-bedgebonden personen</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bedruimte-voor-niet-bedgebonden-personen">
+        <img src="./afbeeldingen/Bedruimte_voor_niet_bedgebonden_personen.png"
+             alt="Voorbeeld van bedruimten voor niet-bedgebonden personen in een verpleegafdeling"
+             width="300">
+        <figcaption>Voorbeeld van bedruimten voor niet-bedgebonden personen in een verpleegafdeling</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1098,6 +1130,14 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte voor bedgebonden personen</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bedruimte-voor-bedgebonden-personen">
+        <img src="./afbeeldingen/Bedruimte_voor_bedgebonden_personen.png"
+             alt="Voorbeeld van bedruimten voor bedgebonden personen in een verpleegafdeling"
+             width="300">
+        <figcaption>Voorbeeld van bedruimten voor bedgebonden personen in een verpleegafdeling</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1197,6 +1237,14 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Vluchtroute</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Vluchtroute">
+        <img src="./afbeeldingen/Vluchtroute.png"
+             alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
+             width="300">
+        <figcaption>Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw</figcaption>
+      </figure>
+    </td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -1244,6 +1292,578 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
 </table>
 
 <br> 
+
+
+### Eigendoms- & gebruikseenheid
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Eigendoms- en gebruikseenheid</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Eigendoms-gebruikseenheid">
+        <img src="./afbeeldingen/Eigendoms_en_gebruikseenheid.png"
+             alt="Bruto Inhoud van vijf eigendoms- en gebruikseenheden in een rij woningen"
+             width="300">
+        <figcaption>Bruto Inhoud van vijf eigendoms- en gebruikseenheden in een rij woningen</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td>Onroerende zaak; WOZ-object</td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ruimtelijk gebied dat als één onroerende zaak wordt aangemerkt: een gebouwd of ongebouwd eigendom, een gedeelte daarvan dat blijkens zijn indeling bestemd is om als afzonderlijk geheel te worden gebruikt, of een samenstel daarvan dat bij dezelfde gebruiker in gebruik is en naar de omstandigheden beoordeeld bij elkaar hoort.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0007119&hoofdstuk=III&artikel=16&z=2026-07-01&g=2026-07-01">https://wetten.overheid.nl/jci1.3:c:BWBR0007119&hoofdstuk=III&artikel=16&z=2026-07-01&g=2026-07-01</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>De eenheid volgt artikel 16 van de Wet WOZ. Een gebouwd of ongebouwd eigendom vormt een eenheid (eigendom). Een gedeelte met een eigen indeling, zoals een appartement of een verhuurde winkel in een pand, is een afzonderlijke eenheid. Eigendommen of gedeelten die bij dezelfde gebruiker in gebruik zijn en bij elkaar horen, zoals een woning met berging en tuin, vormen samen één eenheid (gebruik). Bijzondere gevallen zijn een als geheel geëxploiteerd terrein voor verblijfsrecreatie en het binnen de gemeente gelegen deel van een eigendom. Zie het voorbeeld van de rijwoningen in <a href="toelichting.md#bepalingsmethode-en-ruimtelijk-gebied">Bepalingsmethode en ruimtelijk gebied</a>: elke woning met berging en kavel is één eenheid, de brandgang is een afzonderlijke eenheid.</td>
+  </tr>
+</table>
+
+
+### Gemeenschappelijke ruimte
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Gemeenschappelijke ruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Gemeenschappelijke-ruimte">
+        <img src="./afbeeldingen/Gemeenschappelijke_ruimte.png"
+             alt="Gemeenschappelijke ruimten in een portiekgebouw volgens Gebruiks Inhoud"
+             width="300">
+        <figcaption>Gemeenschappelijke ruimten in een portiekgebouw volgens Gebruiks Inhoud</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Een gedeelte van een bouwwerk, een ruimte of een voorziening die ten dienste staat van meer dan een gebruiksfunctie, aangemerkt als gemeenschappelijk. Dit gedeelte, deze ruimte of deze voorziening maakt, met uitzondering van een nevengebruiksfunctie, deel uit van alle daarop aangewezen gebruiksfuncties.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=2&afdeling=2.1&artikel=2.7&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=2&afdeling=2.1&artikel=2.7&z=2026-09-24&g=2026-09-241</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Gezamenlijke ruimte
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Gemzamenlijke ruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Gezamenlijke-ruimte">
+        <img src="./afbeeldingen/Gezamenlijke_ruimte.png"
+             alt="Gezamenlijke ruimte (woonkamer, verkeersruimte, badruimte en toilet) bij vier wooneenheden"
+             width="300">
+        <figcaption>Gezamenlijke ruimte (woonkamer, verkeersruimte, badruimte en toilet) bij vier wooneenheden</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Een gedeelte van een woonfunctie, een celfunctie of een logiesfunctie of een ruimte of voorziening die ten dienste staat van die gebruiksfunctie, gebruikt door meer dan een wooneenheid, celeenheid of logiesverblijf in die gebruiksfunctie, wordt aangemerkt als gezamenlijk.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=2&afdeling=2.1&artikel=2.7&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=2&afdeling=2.1&artikel=2.7&z=2026-09-24&g=2026-09-241</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Wooneenheid
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Wooneenheid</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Wooneenheid">
+        <img src="./afbeeldingen/Wooneenheid.png"
+             alt="Vier wooneenheden binnen een woonfunctie"
+             width="300">
+        <figcaption>Vier wooneenheden binnen een woonfunctie</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Gedeelte van een woonfunctie voor kamergewijze verhuur voor afzonderlijke bewoning;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Gebouw
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Gebouw</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Gebouw">
+        <img src="./afbeeldingen/Gebouw.png"
+             alt="Bruto Inhoud van het totale gebouw van een portiekflat"
+             width="300">
+        <figcaption>Bruto Inhoud van het totale gebouw van een portiekflat</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Vrijstaand, zelfdragend bouwwerk dat overdekt is, meestal door wanden is omsloten, voor mensen toegankelijk is en normaal gesproken bedoeld is om permanent op één plaats te staan. Het is bedoeld voor menselijk verblijf (bijvoorbeeld als werk- of recreatieplek), voor bewoning en/of voor beschutting van mensen, dieren of zaken.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://docs.ogc.org/is/20-010/20-010.html#toc64">CityGML Building</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>(in de toelichting verwijzen naar miniBIM)...</td>
+  </tr>
+</table>
+
+### Woongebouw
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Woongebouw</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Gebouw of Pand</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Gebouw of gedeelte daarvan met alleen woonfuncties en nevengebruiksfuncties daarvan, waarin meer dan een woonfunctie ligt die is aangewezen op een gemeenschappelijke verkeersroute;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Brandcompartiment
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Brandcompartiment</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Brandcompartiment">
+        <img src="./afbeeldingen/Brandcompartiment.png"
+             alt="Twee brandcompartimenten gescheiden door de woningscheidende wand"
+             width="300">
+        <figcaption>Twee brandcompartimenten gescheiden door de woningscheidende wand</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Gedeelte van een of meer bouwwerken bestemd als maximaal uitbreidingsgebied van brand;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Subbrandcompartiment
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Subbrandcompartiment</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Gedeelte van een bouwwerk dat binnen de begrenzing van een brandcompartiment ligt of daarmee samenvalt, voor beperking van verspreiding van rook of verdere beperking van het uitbreidingsgebied van brand;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Vluchtroute
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Vluchtroute</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Vluchtroute">
+        <img src="./afbeeldingen/Vluchtroute.png"
+             alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
+             width="300">
+        <figcaption>Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied?</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Route die begint in ruimte voor personen, alleen voert over vloeren, trappen of hellingbanen en eindigt op een veilige plaats, zonder dat gebruik moet worden gemaakt van een lift;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Extra beschermde vluchtroute
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Extra beschermde vluchtroute</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Extra-beschermde-vluchtroute">
+        <img src="./afbeeldingen/Vluchtroute.png"
+             alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
+             width="300">
+        <figcaption>Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied?</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Buiten een brandcompartiment gelegen gedeelte van een beschermde vluchtroute;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+### Bouwwerkperceel
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Bouwwerkperceel</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bouwwerkperceel">
+        <img src="./afbeeldingen/Bouwwerkperceel.png"
+             alt="Bouwwerkperceel in 3D volgens bepalingsmethode Terreinvolume"
+             width="300">
+        <figcaption>Bouwwerkperceel in 3D volgens bepalingsmethode Terreinvolume</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied?</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> perceel dat als uitgangspunt dient bij het toetsen van een bouwwerk aan de regels van dit besluit;</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>...</td>
+  </tr>
+</table>
+
+
+### Kadastraal perceel 
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Bouwwerkperceel</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Kadastraal-perceel">
+        <img src="./afbeeldingen/Kadastraal_perceel.png"
+             alt="Kadastraal perceel in 3D volgens bepalingsmethode Terreinvolume"
+             width="300">
+        <figcaption>Kadastraal perceel in 3D volgens bepalingsmethode Terreinvolume</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied?</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Een perceel is een begrensd deel van het Nederlands grondgebied dat kadastraal geïdentificeerd is en met kadastrale grenzen begrensd is.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1">https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Een perceel is een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied. Het gehele Nederlandse grondgebied is aaneengesloten kadastraal geïdentificeerd</td>
+    <td></td>
+  </tr>
+</table>
+
+### Buitenruimte
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Buitenruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Buitenruimte">
+        <img src="./afbeeldingen/Buitenruimte.png"
+             alt="Buitenruimte (tuin en dakruimte) in 3D volgens bepalingsmethode Terreinvolume"
+             width="300">
+        <figcaption>Buitenruimte (tuin en dakruimte) in 3D volgens bepalingsmethode Terreinvolume</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Een buitenruimte is een ruimte in de openlucht waar licht en verse lucht vrij kunnen komen en die buiten de thermische schil van een gebouw ligt. </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td></td>
+  </tr>
+</table>
+
+
+### Gebouwgebonden buitenruimte 
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Buitenruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Gebouwgebonden-buitenruimte">
+        <img src="./afbeeldingen/Gebouwgebonden_buitenruimte_terreinvolume.png"
+             alt="Gebouwgebonden buitenruimte van een portiekgebouw"
+             width="300">
+        <figcaption>Gebouwgebonden buitenruimte van een portiekgebouw</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een ruimte is gebouwgebonden buitenruimte indien deze ruimte niet of slechts gedeeltelijk is omsloten door vaste wanden en daardoor geen vaste buitenomgrenzing heeft. Er is alleen sprake van gebouwgebonden buitenruimte voor zover het gedeelte naast, op, tegen of aan het hoofdgebouw (de woning) is gelegen. </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td></td>
+  </tr>
+</table>
+
+### Parkeergarage
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeergarage</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeergarage">
+        <img src="./afbeeldingen/Parkeergarage.png"
+             alt="Parkeergarage met tweebaans hellingbaan en opstelplaats"
+             width="300">
+        <figcaption>Parkeergarage met tweebaans hellingbaan en opstelplaats</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Al dan niet open bebouwing, geheel of gedeeltelijk (het dak of een van de onderliggende etages) in gebruik als openbare voorziening voor het parkeren van motorvoertuigen </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td></td>
+  </tr>
+</table>
+
+### Stallingruimte
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Stallingruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Stallingruimte">
+        <img src="./afbeeldingen/Stallingruimte.png"
+             alt="Rij garageboxen: iedere box is een afzonderlijke stallingsruimte"
+             width="300">
+        <figcaption>Rij garageboxen: iedere box is een afzonderlijke stallingsruimte</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td>Stallingsruimte</td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een ruimte voor het stallen van een auto of fiets. </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td></td>
+  </tr>
+</table>
+
+
+https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.69&z=2026-09-24&g=2026-09-24
 
 ## Bronnen (dct:source)
 

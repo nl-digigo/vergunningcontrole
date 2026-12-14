@@ -7,22 +7,26 @@ Gemeenten, softwareleveranciers en het VNG Portaal gebruiken dezelfde, openbare 
 ## Opbouw van de map
 
 ```
-regels-omgevingsvergunning/
+docs/regels-omgevingsvergunning/v1/
 ├── index.html            ReSpec-pagina (voegt de hoofdstukken samen)
 ├── config.js             ReSpec-configuratie
-├── assets/               tabelstijl
 ├── en/                   Engelse vertaling (NL is leidend)
 ├── hoofdstukken/         beschrijvingen (Markdown, ReSpec)
-├── sparql/               SPARQL-queries en -updates, één per bestand (.ttl)
-│   └── weergave/         queries voor de 3D-weergave na validatie
-├── shacl/                SHACL-shapes, één per bestand (.ttl)
-├── regels/               uitwerking per regel BM13-R01 … R17 (tracker, delen 4a–4d)
 ├── data/
 │   ├── catalogus.csv          elk bestand met portaal-id, URI, regels en status
 │   └── regels-workflows.csv   per regel: workflow, SPARQL, SHACL
 ├── tools/controleer-syntax.py controleert de syntaxis van alle .ttl-bestanden
 ├── CHANGELOG.md
 └── CONTRIBUTING.md
+
+code/                     in de root van de repository (niet via GitHub Pages)
+├── sparql/               SPARQL-queries en -updates, één per bestand (.ttl)
+│   └── weergave/         queries voor de 3D-weergave na validatie
+├── shacl/                SHACL-shapes, één per bestand (.ttl)
+├── regels/               uitwerking per regel BM13-R01 … R17 (tracker, delen 4a–4d)
+└── workflow/             workflows van het VNG Portaal
+
+docs/huisstijl/           tabelstijl, gedeeld door alle publicaties
 ```
 
 ## Scheiding tussen code en beschrijving

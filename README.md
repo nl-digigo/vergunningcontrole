@@ -8,7 +8,8 @@ Zie voor de use case: https://nl-digigo.github.io/vergunningcontrole/ils-omgevin
 
 ```
 docs/                         gepubliceerd via GitHub Pages
-├── index.html                overzicht van alle publicaties en versies
+├── index.html                overzicht van alle publicaties, versies, status en beheer
+├── publicaties.json          status en beheerder per publicatie en hoofdstuk
 ├── media/                    alle afbeeldingen, gedeeld door publicaties, versies en talen
 └── <publicatie>/             toolkit, ils-omgevingsvergunning, regels-omgevingsvergunning, ...
     ├── index.html            stuurt door naar de nieuwste versie
@@ -27,7 +28,17 @@ code/                         machineleesbare bestanden (niet via GitHub Pages)
 1. Kopieer `docs/<publicatie>/vN/` naar `docs/<publicatie>/vN+1/` en werk alleen in de nieuwe map verder.
 2. Pas in de config van de nieuwe versie (NL en EN) de regel `Versie` / `Version` aan.
 3. Zet in `docs/<publicatie>/index.html` de doorverwijzing (`NIEUWSTE` en de `meta refresh`) op de nieuwe map en voeg de versie toe aan de lijst.
-4. Werk de tabel in `docs/index.html` bij.
+4. Voer `python tools/sync-overzicht.py` uit. Dat zet de nieuwe versie en eventuele nieuwe hoofdstukken in `docs/publicaties.json`.
+
+**Status en beheer**
+
+Het overzicht `docs/index.html` toont per publicatie en per hoofdstuk de status en de beheerder. Die gegevens staan in [`docs/publicaties.json`](docs/publicaties.json):
+
+- `status`: `nog te schrijven`, `concept`, `ter review`, `vastgesteld` of `vervallen`;
+- `beheerder`: naam of namen (komma-gescheiden). Leeg bij een hoofdstuk = de beheerder van de publicatie;
+- `opmerking`: vrije tekst.
+
+Pas die velden rechtstreeks aan, ook via GitHub. `tools/sync-overzicht.py` vult alleen titels, bestanden en nieuwe hoofdstukken aan en laat ingevulde statussen en beheerders staan.
 
 **Verwijzen naar bestanden**
 

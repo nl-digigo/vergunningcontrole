@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Zet de gedeelde tabelstijl in de statische leesversies.
 
-De ReSpec-pagina's laden assets/ils-tables.css en assets/ils-tables.js als los
-bestand. De statische leesversies (ils-omgevingsvergunning.html en
--en.html) blijven bewust een bestand: dit script plakt dezelfde stijl erin,
+De ReSpec-pagina's laden de gedeelde huisstijl docs/huisstijl/tabellen.css en
+tabellen.js als los bestand. De statische leesversies (archief/ils-omgevingsvergunning.html
+en -en.html) blijven bewust een bestand: dit script plakt dezelfde stijl erin,
 tussen markers, zodat het opnieuw uitvoeren de vorige versie vervangt.
 
 Gebruik (vanuit docs/ils-omgevingsvergunning):
@@ -16,9 +16,10 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CSS = os.path.join(ROOT, "assets", "ils-tables.css")
-JS = os.path.join(ROOT, "assets", "ils-tables.js")
-DOCS = ["ils-omgevingsvergunning.html", "ils-omgevingsvergunning-en.html"]
+HUISSTIJL = os.path.join(ROOT, "..", "..", "huisstijl")
+CSS = os.path.join(HUISSTIJL, "tabellen.css")
+JS = os.path.join(HUISSTIJL, "tabellen.js")
+DOCS = ["archief/ils-omgevingsvergunning.html", "archief/ils-omgevingsvergunning-en.html"]
 
 BEGIN = "<!-- ils-tabelstijl:begin -->"
 END = "<!-- ils-tabelstijl:einde -->"
@@ -44,7 +45,7 @@ def main():
         html = read(path)
 
         # donkere modus van de tabelstijl volgt de pagina zelf
-        html = re.sub(r"<html (lang=\"[a-z]+\")>", r"<html \1 data-ils-dark>", html, count=1)
+        html = re.sub(r"<html (lang=\"[a-z]+\")>", r"<html \1 data-hs-dark>", html, count=1)
 
         if BLOCK.search(html):
             # lambda: de stijl bevat backslashes die re anders als escape leest

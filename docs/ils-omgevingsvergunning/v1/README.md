@@ -21,7 +21,7 @@ Informatieleveringsspecificatie (ILS) voor het aanvragen van een omgevingsvergun
 - Statische leesversie zonder ReSpec: [`ils-omgevingsvergunning.html`](archief/ils-omgevingsvergunning.html), gegenereerd uit dezelfde hoofdstukken
 - Losse hoofdstukken: map [`hoofdstukken/`](hoofdstukken/)
 
-De opmaak van de tabellen staat in [`assets/ils-tables.css`](assets/ils-tables.css) en [`assets/ils-tables.js`](assets/ils-tables.js). De ReSpec-pagina's laden die bestanden; de statische leesversies hebben ze ingesloten. Na een wijziging in `assets/` zet `python tools/inline-tabelstijl.py` ze opnieuw in de statische leesversies.
+De opmaak van de tabellen is de gedeelde huisstijl in [`docs/huisstijl/`](../../huisstijl/) (`tabellen.css` en `tabellen.js`), die alle publicaties laden. De statische leesversies in `archief/` hebben een eigen, ingesloten kopie van de oude tabelstijl.
 
 | Nr | Hoofdstuk | Referentiesjabloon |
 |---|---|---|
@@ -55,7 +55,6 @@ De opmaak van de tabellen staat in [`assets/ils-tables.css`](assets/ils-tables.c
 ├── index.html              ReSpec-pagina (voegt de hoofdstukken samen)
 ├── ils-omgevingsvergunning.html  statische leesversie (alles in één bestand)
 ├── config.js               ReSpec-configuratie
-├── assets/                 tabelstijl (ils-tables.css en ils-tables.js)
 ├── tools/                  hulpscripts (tabelstijl in de statische leesversies zetten)
 ├── hoofdstukken/           één Markdown-bestand per hoofdstuk
 ├── en/                     Engelse vertaling (automatisch, NL is leidend)

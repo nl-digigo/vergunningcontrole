@@ -1,0 +1,606 @@
+{
+  "_toelichting": "Bron van het overzicht in docs/index.html. Pas status, beheerder en opmerking hier aan. Nieuwe publicaties, versies en hoofdstukken voeg je toe met: python tools/sync-overzicht.py (ingevulde waarden blijven staan). Een lege beheerder bij een hoofdstuk betekent: de beheerder van de publicatie.",
+  "statussen": [
+    "nog te schrijven",
+    "concept",
+    "ter review",
+    "vastgesteld",
+    "vervallen"
+  ],
+  "publicaties": [
+    {
+      "slug": "toolkit",
+      "titel": "Toolkit Vergunningverlening met GeoBIM",
+      "status": "concept",
+      "beheerder": "Siham El Yamani",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "abstract",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/abstract.md",
+          "titel": "Samenvatting",
+          "titel_en": "Summary"
+        },
+        {
+          "anker": "inleiding",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch01-inleiding.md",
+          "titel": "Inleiding",
+          "titel_en": "Introduction"
+        },
+        {
+          "anker": "aanpak",
+          "status": "nog te schrijven",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch03-Aanpak.md",
+          "titel": "Aanpak",
+          "titel_en": ""
+        },
+        {
+          "anker": "juridische-begrippen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch04-juridische-begrippen.md",
+          "titel": "Juridische begrippen per check",
+          "titel_en": "Legal terms per check"
+        },
+        {
+          "anker": "regelinterpretatie",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch05-regelinterpretatie.md",
+          "titel": "Regelinterpretatie per check",
+          "titel_en": "Rule interpretation per check"
+        },
+        {
+          "anker": "informatiebehoefte-geo-bim",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch06-informatiebehoefte-geo-bim.md",
+          "titel": "Informatiebehoefte: geo- en BIM-data",
+          "titel_en": ""
+        },
+        {
+          "anker": "pseudocode-en-functies",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch08-pseudocode-en-functies.md",
+          "titel": "Pseudocode en functies",
+          "titel_en": ""
+        },
+        {
+          "anker": "regelcodering",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch11-regelcodering.md",
+          "titel": "Regelcodering (laag 4)",
+          "titel_en": "Rule encoding (layer 4)"
+        },
+        {
+          "anker": "voorbeeld-regel-2",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/bijlage-a-voorbeeld-regel-2.md",
+          "titel": "Voorbeeld: regel #2 maximale bouwhoogte (Engelstalig)",
+          "titel_en": "Example: rule #2 maximum building height"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "bim-viewers",
+      "titel": "Softwarelijst BIM-viewers",
+      "status": "concept",
+      "beheerder": "",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "bim-viewers",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-bim-viewers.md",
+          "titel": "Softwarelijst van BIM-viewers",
+          "titel_en": "List of BIM viewer software"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "ils-omgevingsvergunning",
+      "titel": "ILS Omgevingsvergunning",
+      "status": "concept",
+      "beheerder": "Lex Ransijn",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "abstract",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/00-samenvatting.md",
+          "titel": "Samenvatting",
+          "titel_en": "Summary"
+        },
+        {
+          "anker": "leeswijzer",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-leeswijzer.md",
+          "titel": "Leeswijzer en introductie",
+          "titel_en": "Reading guide and introduction"
+        },
+        {
+          "anker": "scope",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/02-toepassingsgebied.md",
+          "titel": "Toepassings- en werkingsgebied",
+          "titel_en": "Scope and field of application"
+        },
+        {
+          "anker": "perspectieven",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/03-perspectieven-doelstellingen.md",
+          "titel": "Perspectieven en informatiedoelstellingen",
+          "titel_en": "Perspectives and information objectives"
+        },
+        {
+          "anker": "mijlpalen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/04-mijlpalen.md",
+          "titel": "Informatieproductiemijlpalen en -schema",
+          "titel_en": "Information production milestones and schedule"
+        },
+        {
+          "anker": "vereisten",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/05-tabel-met-vereisten.md",
+          "titel": "Tabel met vereisten",
+          "titel_en": "Table of requirements"
+        },
+        {
+          "anker": "loin",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/06-level-of-information-need.md",
+          "titel": "Level of Information Need",
+          "titel_en": "Level of Information Need"
+        },
+        {
+          "anker": "acceptatie",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/07-acceptatiecriteria.md",
+          "titel": "Acceptatiecriteria",
+          "titel_en": "Acceptance criteria"
+        },
+        {
+          "anker": "standaard",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/08-informatieproductiestandaard.md",
+          "titel": "Informatieproductiestandaard en -methoden",
+          "titel_en": "Information production standard and methods"
+        },
+        {
+          "anker": "modelleerrichtlijn",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/08a-modelleerrichtlijn-ifc.md",
+          "titel": "Modelleerrichtlijn: objecten in IFC",
+          "titel_en": "Modelling guideline: objects in IFC"
+        },
+        {
+          "anker": "geometrie",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/09-geometrische-controle.md",
+          "titel": "Geometrische controle",
+          "titel_en": "Geometric checking"
+        },
+        {
+          "anker": "referentie",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/10-referentie-informatie.md",
+          "titel": "Referentie-informatie en gedeelde bronnen",
+          "titel_en": "Reference information and shared resources"
+        },
+        {
+          "anker": "verantwoordelijkheden",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/11-verantwoordelijkheden.md",
+          "titel": "Verantwoordelijkheidsmatrix",
+          "titel_en": "Responsibility matrix"
+        },
+        {
+          "anker": "beheer",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/12-beheer.md",
+          "titel": "Beheer, versiebeheer en doorontwikkeling",
+          "titel_en": "Management, version control and further development"
+        },
+        {
+          "anker": "toetsing",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/13-verantwoording-toetsingskader.md",
+          "titel": "Verantwoording volgens het digiGO Toetsingskader ILS",
+          "titel_en": "Accountability under the digiGO Toetsingskader ILS (assessment framework)"
+        },
+        {
+          "anker": "open-punten",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/14-open-punten.md",
+          "titel": "Open punten en beslisvragen",
+          "titel_en": "Open issues and decisions"
+        },
+        {
+          "anker": "voorbeeldmodellen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/16-voorbeeldmodellen.md",
+          "titel": "Voorbeeldmodellen",
+          "titel_en": "Sample models"
+        },
+        {
+          "anker": "begrippen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/15-begrippen.md",
+          "titel": "Begrippen en afkortingen",
+          "titel_en": "Glossary and abbreviations"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "ils-omgevingsvergunning-specificaties",
+      "titel": "ILS Omgevingsvergunning – specificaties",
+      "status": "concept",
+      "beheerder": "Lex Ransijn",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "ils-omgevingsvergunning",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-specificaties.md",
+          "titel": "ILS voor omgevingsvergunning — specificaties",
+          "titel_en": "ILS for the environmental permit — specifications"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "regels-omgevingsvergunning",
+      "titel": "Machineleesbare regels Omgevingsvergunning",
+      "status": "concept",
+      "beheerder": "Peter Bonsma, Siham El Yamani",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "abstract",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/00-samenvatting.md",
+          "titel": "Samenvatting",
+          "titel_en": "Summary"
+        },
+        {
+          "anker": "leeswijzer",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-leeswijzer.md",
+          "titel": "Leeswijzer",
+          "titel_en": "Reading guide"
+        },
+        {
+          "anker": "uitvoeringsketen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/02-uitvoeringsketen.md",
+          "titel": "Uitvoeringsketen",
+          "titel_en": "Execution chain"
+        },
+        {
+          "anker": "sparql",
+          "status": "concept",
+          "beheerder": "Peter Bonsma",
+          "opmerking": "",
+          "bestand": "hoofdstukken/03-sparql-stappen.md",
+          "titel": "SPARQL-stappen",
+          "titel_en": "SPARQL steps"
+        },
+        {
+          "anker": "shacl",
+          "status": "concept",
+          "beheerder": "Peter Bonsma",
+          "opmerking": "",
+          "bestand": "hoofdstukken/04-shacl-shapes.md",
+          "titel": "SHACL-shapes",
+          "titel_en": "SHACL shapes"
+        },
+        {
+          "anker": "weergave",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/05-weergave.md",
+          "titel": "3D-weergave",
+          "titel_en": "3D view"
+        },
+        {
+          "anker": "regels",
+          "status": "concept",
+          "beheerder": "Siham El Yamani, Lex Ransijn, Gerlof de Haan",
+          "opmerking": "",
+          "bestand": "hoofdstukken/06-regels.md",
+          "titel": "Regels BM13-R01 t/m R17",
+          "titel_en": "Rules BM13-R01 to R17"
+        },
+        {
+          "anker": "workflowkoppeling",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/07-workflowkoppeling.md",
+          "titel": "Koppeling met de workflows",
+          "titel_en": "Linking to the workflows"
+        },
+        {
+          "anker": "open-punten",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/08-open-punten.md",
+          "titel": "Open punten",
+          "titel_en": "Open issues"
+        },
+        {
+          "anker": "begrippen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/09-begrippen.md",
+          "titel": "Begrippen",
+          "titel_en": "Glossary"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "regels-omgevingsvergunning-specificaties",
+      "titel": "Machineleesbare regels – specificaties",
+      "status": "concept",
+      "beheerder": "Peter Bonsma, Siham El Yamani",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "regels-omgevingsvergunning",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-specificaties.md",
+          "titel": "Machineleesbare regels omgevingsvergunning — specificaties",
+          "titel_en": ""
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "ils-geoinformatie",
+      "titel": "ILS Geo-informatie",
+      "status": "concept",
+      "beheerder": "",
+      "opmerking": "conceptstructuur; scope en redactie nog vast te stellen",
+      "hoofdstukken": [
+        {
+          "anker": "ils-geo-informatie",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/bijlage-d-ils-geo-informatie.md",
+          "titel": "ILS voor geo-informatie — specificaties",
+          "titel_en": ""
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "project-start-architectuur",
+      "titel": "Project Start Architectuur",
+      "status": "concept",
+      "beheerder": "",
+      "opmerking": "conceptstructuur; scope en redactie nog vast te stellen",
+      "hoofdstukken": [
+        {
+          "anker": "lagenmodel",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch02-lagenmodel.md",
+          "titel": "Lagenmodel",
+          "titel_en": "Layer model"
+        },
+        {
+          "anker": "begrippen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch03-begrippen.md",
+          "titel": "Begrippen",
+          "titel_en": "Terms and definitions"
+        },
+        {
+          "anker": "motivatielaag",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch04-motivatielaag.md",
+          "titel": "Motivatielaag",
+          "titel_en": "Motivation layer"
+        },
+        {
+          "anker": "organisatielaag",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch05-organisatielaag.md",
+          "titel": "Organisatielaag",
+          "titel_en": "Organisation layer"
+        },
+        {
+          "anker": "informatielaag",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch06-informatielaag.md",
+          "titel": "Informatielaag",
+          "titel_en": "Information layer"
+        },
+        {
+          "anker": "applicatielaag",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch07-applicatielaag.md",
+          "titel": "Applicatielaag",
+          "titel_en": "Application layer"
+        },
+        {
+          "anker": "infrastructuurlaag",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch08-infrastructuurlaag.md",
+          "titel": "Infrastructuurlaag (netwerk)",
+          "titel_en": "Infrastructure layer (network)"
+        },
+        {
+          "anker": "informatiebehoefte-geo-bim",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch10-informatiebehoefte-geo-bim.md",
+          "titel": "Informatiebehoefte: geo- en BIM-data",
+          "titel_en": "Information requirements: geo and BIM data"
+        },
+        {
+          "anker": "beslispunten-en-afwijkingen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/ch12-beslispunten-en-afwijkingen.md",
+          "titel": "Beslispunten en afwijkingen",
+          "titel_en": "Decision points and deviations"
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    },
+    {
+      "slug": "begrippenkader-ruimten",
+      "titel": "Begrippenkader ruimten voor vergunningcontrole",
+      "status": "concept",
+      "beheerder": "Rolf Jonker",
+      "opmerking": "",
+      "hoofdstukken": [
+        {
+          "anker": "inleiding",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/01-inleiding.md",
+          "titel": "Inleiding",
+          "titel_en": ""
+        },
+        {
+          "anker": "begrippen",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/02-begrippen.md",
+          "titel": "Ruimtelijke begrippen bij vergunningcontrole gebouwen",
+          "titel_en": ""
+        },
+        {
+          "anker": "toelichting",
+          "status": "concept",
+          "beheerder": "",
+          "opmerking": "",
+          "bestand": "hoofdstukken/03-toelichting.md",
+          "titel": "Toelichting op de ruimtelijke begrippen",
+          "titel_en": ""
+        }
+      ],
+      "versies": [
+        "v1"
+      ],
+      "nieuwste": "v1"
+    }
+  ]
+}

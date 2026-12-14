@@ -50,7 +50,6 @@ Voorbeeld: `https://raw.githubusercontent.com/nl-digigo/vergunningcontrole/main/
 ```
 ├── index.html            ReSpec-pagina
 ├── config.js             ReSpec-configuratie
-├── assets/               tabelstijl (regels-tables.css en regels-tables.js)
 ├── en/                   Engelse vertaling (NL is leidend)
 ├── hoofdstukken/         beschrijvingen (Markdown)
 ├── data/                 catalogus.csv en regels-workflows.csv

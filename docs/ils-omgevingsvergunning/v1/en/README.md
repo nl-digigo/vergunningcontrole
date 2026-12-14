@@ -21,7 +21,7 @@ Information Delivery Specification (ILS) for applying for an environmental permi
 - Dutch original: [`../index.html`](../index.html)
 - Individual chapters: folder [`hoofdstukken/`](hoofdstukken/)
 
-The table styling lives in [`../assets/ils-tables.css`](../assets/ils-tables.css) and [`../assets/ils-tables.js`](../assets/ils-tables.js); this page loads those files.
+The table styling is the shared house style in [`docs/huisstijl/`](../../../huisstijl/) (`tabellen.css` and `tabellen.js`), loaded by all publications.
 
 | No. | Chapter | Reference template |
 |---|---|---|

@@ -27,11 +27,11 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
 
 ### Bruto Vloer Oppervlak {#bruto-vloer-oppervlak}
 
-<table>ß
+<table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bruto Vloer Oppervlak</dfn></td>
-    <td rowspan="8" style="vertical-align: top; width: 320px;">
+    <td rowspan="8" class="afbeelding">
       <figure id="fig-bvo">
         <img src="../../media/Bruto_Vloer_Oppervlak_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Bruto Vloer Oppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -78,7 +78,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bruto Inhoud</dfn></td>
-    <td rowspan="8" style="vertical-align: top; width: 320px;">
+    <td rowspan="8" class="afbeelding">
       <figure id="fig-bi">
         <img src="../../media/Bruto_Inhoud_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Bruto Inhoud bepaalde eigendoms- en gebruikseenheid"
@@ -125,7 +125,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Netto Vloer Oppervlak</dfn></td>
-    <td rowspan="8" style="vertical-align: top; width: 320px;">
+    <td rowspan="8" class="afbeelding">
       <figure id="fig-nvo">
         <img src="../../media/Netto_vloer_oppervlak_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Netto Vloer Oppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -172,7 +172,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Netto Inhoud</dfn></td>
-    <td rowspan="9" style="vertical-align: top; width: 320px;">
+    <td rowspan="9" class="afbeelding">
       <figure id="fig-ni">
         <img src="../../media/Netto_Inhoud_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Netto Inhoud bepaalde eigendoms- en gebruikseenheid"
@@ -223,7 +223,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Tarra Oppervlak</dfn></td>
-    <td rowspan="8" style="vertical-align: top; width: 320px;">
+    <td rowspan="8" class="afbeelding">
       <figure id="fig-to">
         <img src="../../media/Tarra_Oppervlak_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Tarra Oppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -270,7 +270,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Tarra Inhoud</dfn></td>
-    <td rowspan="8" style="vertical-align: top; width: 320px;">
+    <td rowspan="8" class="afbeelding">
       <figure id="fig-ti">
         <img src="../../media/Tarra_Inhoud_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Tarra Inhoud bepaalde eigendoms- en gebruikseenheid"
@@ -317,7 +317,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebruiks Oppervlak</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-go">
         <img src="../../media/Gebruiks_Oppervlak_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Gebruiks Oppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -356,7 +356,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebruiks Inhoud</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-gi">
         <img src="../../media/Gebruiks_Inhoud_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Gebruiks Inhoud bepaalde eigendoms- en gebruikseenheid"
@@ -395,7 +395,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Verhuurbaar Vloeroppervlak</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-vvo">
         <img src="../../media/Verhuurbaar_Vloer_Oppervlak_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Verhuurbaar Vloer Oppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -434,7 +434,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Verhuurbare Inhoud</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-vi">
         <img src="../../media/Verhuurbare_Inhoud_van_een_eigendoms_en_gebruikseenheid.png"
              alt="Een conform Verhuurbare Inhoud bepaalde eigendoms- en gebruikseenheid"
@@ -473,7 +473,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebruiksbevoegdheidvolume</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-gbv">
         <img src="../../media/GebruiksBevoegdheidVolume.png"
              alt="Een conform Gebruiksbevoegdheidvolume bepaalde eigendoms- en gebruikseenheid"
@@ -512,7 +512,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>GebruiksbevoegdheidOppervlak</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-gbo">
         <img src="../../media/GebruiksBevoegdheidOppervlak.png"
              alt="Een conform GebruiksbevoegdheidOppervlak bepaalde eigendoms- en gebruikseenheid"
@@ -636,7 +636,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebruiksfunctie</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-twee_gebruiksfunctie_ruimten">
         <img src="../../media/Gebruiksfunctie_conform_GebruiksInhoud.png"
              alt="Twee gebruiksfunctieruimten, woonfunctie en overige gebruiksfunctie, conform gebruiksinhoud bepalingsmethode"
@@ -671,7 +671,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Nevengebruiksfunctie</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-nevengebruiksfuncties">
         <img src="../../media/Nevengebruiksfunctie.png"
              alt="Een woonfunctie met twee nevengebruiksfuncties; overige gebruiksfunctie (de garage) en een kantoorfunctie (kantoor aan huis)"
@@ -706,7 +706,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebruiksgebied</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-gebruiksgebied">
         <img src="../../media/Gebruiksgebied.png"
              alt="Een voorbeeld van een woning met 5 gebruiksgebieden."
@@ -741,7 +741,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Restgebied</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Restgebied">
         <img src="../../media/Restgebied.png"
              alt="Een voorbeeld van een woning met 2 restgebieden"
@@ -776,7 +776,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Restruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Restruimte">
         <img src="../../media/Restruimte.png"
              alt="Een voorbeeld van een woning met 4 restruimten"
@@ -815,7 +815,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Verblijfsgebied</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Verblijfsgebied">
         <img src="../../media/Verblijfsgebied.png"
              alt="Een voorbeeld van een woning met 4 verblijfsgebieden"
@@ -850,7 +850,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Verblijfsruimte</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Verblijfsruimte">
         <img src="../../media/Verblijfsruimte.png"
              alt="Een voorbeeld van een woning met 6 verblijfsruimten"
@@ -885,7 +885,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Functiegebied</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Functiegebied">
         <img src="../../media/functiegebied.png"
              alt="Een voorbeeld van een woning met 1 functiegebied bestaande uit 1 functieruimte"
@@ -920,7 +920,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Functieruimte</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Functieruimte">
         <img src="../../media/functieruimte.png"
              alt="Een voorbeeld van een woning met 1 functieruimte, een garage"
@@ -955,7 +955,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedgebied</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedgebied">
         <img src="../../media/Verblijfsgebied.png"
              alt="Een voorbeeld van bedgebied (hetzelfde voorbeeld als verblijfsgebied)"
@@ -990,7 +990,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedgebied voor niet-bedgebonden personen</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedgebied-voor-niet-bedgebonden-personen">
         <img src="../../media/Bedgebied_voor_niet_bedgebonden_personen.png"
              alt="Voorbeeld van bedgebieden voor niet-bedgebonden personen in een verpleegafdeling"
@@ -1025,7 +1025,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedgebied voor bedgebonden personen</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedgebied-voor-bedgebonden-personen">
         <img src="../../media/Bedgebied_voor_bedgebonden_personen.png"
              alt="Voorbeeld van bedgebieden voor bedgebonden personen in een verpleegafdeling"
@@ -1060,7 +1060,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedruimte">
         <img src="../../media/Bedruimte.png"
              alt="Voorbeeld van bedruimten in een verpleegafdeling: blauw voor niet-bedgebonden en oranje voor bedgebonden personen"
@@ -1095,7 +1095,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte voor niet-bedgebonden personen</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedruimte-voor-niet-bedgebonden-personen">
         <img src="../../media/Bedruimte_voor_niet_bedgebonden_personen.png"
              alt="Voorbeeld van bedruimten voor niet-bedgebonden personen in een verpleegafdeling"
@@ -1130,7 +1130,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bedruimte voor bedgebonden personen</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Bedruimte-voor-bedgebonden-personen">
         <img src="../../media/Bedruimte_voor_bedgebonden_personen.png"
              alt="Voorbeeld van bedruimten voor bedgebonden personen in een verpleegafdeling"
@@ -1237,7 +1237,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Vluchtroute</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
+    <td rowspan="5" class="afbeelding">
       <figure id="fig-Vluchtroute">
         <img src="../../media/Vluchtroute.png"
              alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
@@ -1300,7 +1300,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Eigendoms- en gebruikseenheid</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Eigendoms-gebruikseenheid">
         <img src="../../media/Eigendoms_en_gebruikseenheid.png"
              alt="Bruto Inhoud van vijf eigendoms- en gebruikseenheden in een rij woningen"
@@ -1338,7 +1338,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gemeenschappelijke ruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Gemeenschappelijke-ruimte">
         <img src="../../media/Gemeenschappelijke_ruimte.png"
              alt="Gemeenschappelijke ruimten in een portiekgebouw volgens Gebruiks Inhoud"
@@ -1375,7 +1375,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gemzamenlijke ruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Gezamenlijke-ruimte">
         <img src="../../media/Gezamenlijke_ruimte.png"
              alt="Gezamenlijke ruimte (woonkamer, verkeersruimte, badruimte en toilet) bij vier wooneenheden"
@@ -1412,7 +1412,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Wooneenheid</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Wooneenheid">
         <img src="../../media/Wooneenheid.png"
              alt="Vier wooneenheden binnen een woonfunctie"
@@ -1449,7 +1449,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Gebouw</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Gebouw">
         <img src="../../media/Gebouw.png"
              alt="Bruto Inhoud van het totale gebouw van een portiekflat"
@@ -1514,7 +1514,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Brandcompartiment</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Brandcompartiment">
         <img src="../../media/Brandcompartiment.png"
              alt="Twee brandcompartimenten gescheiden door de woningscheidende wand"
@@ -1577,7 +1577,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Vluchtroute</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Vluchtroute">
         <img src="../../media/Vluchtroute.png"
              alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
@@ -1612,7 +1612,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Extra beschermde vluchtroute</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Extra-beschermde-vluchtroute">
         <img src="../../media/Vluchtroute.png"
              alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
@@ -1648,7 +1648,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bouwwerkperceel</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Bouwwerkperceel">
         <img src="../../media/Bouwwerkperceel.png"
              alt="Bouwwerkperceel in 3D volgens bepalingsmethode Terreinvolume"
@@ -1685,7 +1685,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Bouwwerkperceel</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Kadastraal-perceel">
         <img src="../../media/Kadastraal_perceel.png"
              alt="Kadastraal perceel in 3D volgens bepalingsmethode Terreinvolume"
@@ -1722,7 +1722,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Buitenruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Buitenruimte">
         <img src="../../media/Buitenruimte.png"
              alt="Buitenruimte (tuin en dakruimte) in 3D volgens bepalingsmethode Terreinvolume"
@@ -1759,7 +1759,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Buitenruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Gebouwgebonden-buitenruimte">
         <img src="../../media/Gebouwgebonden_buitenruimte_terreinvolume.png"
              alt="Gebouwgebonden buitenruimte van een portiekgebouw"
@@ -1795,7 +1795,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Parkeergarage</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Parkeergarage">
         <img src="../../media/Parkeergarage.png"
              alt="Parkeergarage met tweebaans hellingbaan en opstelplaats"
@@ -1831,7 +1831,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Stallingruimte</dfn></td>
-    <td rowspan="6" style="vertical-align: top; width: 320px;">
+    <td rowspan="6" class="afbeelding">
       <figure id="fig-Stallingruimte">
         <img src="../../media/Stallingruimte.png"
              alt="Rij garageboxen: iedere box is een afzonderlijke stallingsruimte"

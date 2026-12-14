@@ -10,4 +10,4 @@
 - Volg de afspraken over bestandsnamen, ankers en afbeeldingen in [README.md](README.md#afspraken-over-bestandsnamen).
 - Nederlandse hoofdstukken staan in `hoofdstukken/`, Engelse in `en/`. Een nieuw hoofdstuk voeg je toe aan `index.html` én `en/index.html`.
 - Bronnen staan centraal in `js/biblio.js` (gedeeld door NL en EN).
-- De toolkit gebruikt het Geonovum NL-ReSpec-template (`js/config.js`), de andere publicaties het digiGO-template.
+- De toolkit gebruikt, net als de andere publicaties, het digiGO-template (`js/config.js`). De tabelopmaak komt uit de gedeelde huisstijl `docs/huisstijl/`; zet geen eigen tabelstijl in `css/toolkit-geobim.css`.

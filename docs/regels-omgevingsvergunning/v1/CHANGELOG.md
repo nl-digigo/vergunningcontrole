@@ -4,6 +4,9 @@ Dit project volgt [semantische versies](https://semver.org/lang/nl/). `0.x` = co
 
 ## [Niet uitgebracht]
 
+### Huisstijl (2026-12-14)
+- Tabelopmaak verplaatst naar de gedeelde huisstijl `docs/huisstijl/tabellen.css` en `tabellen.js`; de eigen map `assets/` (regels-tables.*) is vervallen. Klassen en attributen hebben nu het voorvoegsel `hs-`.
+
 ### Herindeling (2026-12-14)
 - Versiemap `v1/`; SPARQL, SHACL, regels en workflows verplaatst naar `code/` in de root van de repository. De vaste URI voor het VNG Portaal is nu `https://raw.githubusercontent.com/nl-digigo/vergunningcontrole/main/code/{map}/{bestand}.ttl`.
 - `tools/controleer-syntax.py` controleert nu de bestanden in `code/`.

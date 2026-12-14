@@ -4,6 +4,9 @@ Dit project volgt [semantische versies](https://semver.org/lang/nl/). `0.x` = co
 
 ## [Niet uitgebracht]
 
+### Huisstijl (2026-12-14)
+- Tabelopmaak verplaatst naar de gedeelde huisstijl `docs/huisstijl/tabellen.css` en `tabellen.js`; de eigen map `assets/` (ils-tables.*) is vervallen. Klassen en attributen hebben nu het voorvoegsel `hs-`.
+
 ### Herindeling (2026-12-14)
 - Versiemap `v1/`; IDS-bestanden en voorbeeldmodellen verplaatst naar `code/ids/` en `code/voorbeeldmodellen/` in de root van de repository. Links in de hoofdstukken verwijzen daar nu naar.
 - Bijlage B (BIM-viewers) en bijlage C (specificaties) zijn eigen publicaties geworden: `docs/bim-viewers/` en `docs/ils-omgevingsvergunning-specificaties/`.

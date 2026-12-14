@@ -7,20 +7,24 @@ Municipalities, software vendors and the VNG Portal use the same open set of rul
 ## Folder layout
 
 ```
-regels-omgevingsvergunning/
+docs/regels-omgevingsvergunning/v1/
 ├── index.html            ReSpec page (Dutch, authoritative)
 ├── config.js             ReSpec configuration
-├── assets/               table styling
 ├── en/                   this English translation
 ├── hoofdstukken/         descriptions (Markdown, ReSpec)
-├── sparql/               SPARQL queries and updates, one per file (.ttl)
-│   └── weergave/         queries for the 3D view after validation
-├── shacl/                SHACL shapes, one per file (.ttl)
-├── regels/               per rule BM13-R01 … R17 (tracker parts 4a–4d)
 ├── data/                 catalogus.csv and regels-workflows.csv
 ├── tools/                controleer-syntax.py
 ├── CHANGELOG.md
 └── CONTRIBUTING.md
+
+code/                     in the root of the repository (not on GitHub Pages)
+├── sparql/               SPARQL queries and updates, one per file (.ttl)
+│   └── weergave/         queries for the 3D view after validation
+├── shacl/                SHACL shapes, one per file (.ttl)
+├── regels/               per rule BM13-R01 … R17 (tracker parts 4a–4d)
+└── workflow/             VNG Portal workflows
+
+docs/huisstijl/           table styling, shared by all publications
 ```
 
 ## Code and description kept apart

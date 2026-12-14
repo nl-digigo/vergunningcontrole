@@ -2,6 +2,10 @@
 
 ## Werkversie — 2026-12-14
 
+### Huisstijl
+- Document terug omgezet van het Geonovum NL-ReSpec-template naar het **digiGO-template** (stichting-crow ReSpec, `imprint: "digigo"`, `specStatus: "DRAFT"`), gelijk aan de andere publicaties. De mermaid-plug-in, het Geonovum-favicon en de `organisationConfig`-koppeling zijn vervallen.
+- Tabellen gebruiken de gedeelde huisstijl `docs/huisstijl/tabellen.css` en `tabellen.js` (zoeken, sorteren, inklappen, kopiëren).
+
 ### Structuur
 - Versiemap `docs/toolkit/v1/`; Nederlandse hoofdstukken in `hoofdstukken/`, afbeeldingen in de gedeelde map `docs/media/`.
 - Hoofdstuk *Regelcodering*: de index laadt nu `ch11-regelcodering.md` (anker `#regelcodering`, gelijk aan de Engelse versie); `ch09-regelcodering.md` en `ch09-regelinterpretatie.md` zijn verwijderd.

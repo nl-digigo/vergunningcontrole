@@ -4,8 +4,9 @@ ReSpec-publicatie in de **digiGO-huisstijl**, uitgegeven door VNG, met een Neder
 
 | | |
 |---|---|
-| **Status** | Werkversie (`specStatus: "wv"`) |
-| **Type** | Handreiking (`specType: "handreiking"`) |
+| **Status** | Werkversie (`specStatus: "DRAFT"`) |
+| **Type** | Handreiking |
+| **Tabelopmaak** | Gedeelde huisstijl uit `docs/huisstijl/` |
 | **Huisstijl** | digiGO (`imprint: "digigo"`) |
 | **Licentie** | CC BY 4.0 voor de tekst |
 | **Redactie** | Siham El Yamani (VNG) |

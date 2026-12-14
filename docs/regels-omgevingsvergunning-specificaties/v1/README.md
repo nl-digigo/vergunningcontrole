@@ -18,7 +18,6 @@ docs/regels-omgevingsvergunning-specificaties/
 └── v1/
     ├── index.html        ReSpec-pagina
     ├── config.js         ReSpec-configuratie
-    ├── assets/           tabelstijl (kopie, zodat de versie op zichzelf staat)
     ├── hoofdstukken/     inhoud (Markdown)
     ├── en/               Engelse versie
     ├── CHANGELOG.md

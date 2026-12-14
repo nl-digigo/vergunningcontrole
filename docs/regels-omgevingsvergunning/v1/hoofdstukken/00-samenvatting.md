@@ -7,3 +7,5 @@ Stand van zaken (november 2026):
 - regel 1 en 2 draaien in het VNG Portaal met 7 SPARQL-stappen, 5 SHACL-shapes en 3 weergavequeries;
 - voor regel 1 en 2 staat een uitgebreider concept klaar (regelparameters, afleiding, validatie, verwacht resultaat);
 - regel 3 t/m 17 zijn nog te doen.
+
+test siham 

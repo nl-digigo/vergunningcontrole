@@ -1,4 +1,4 @@
-# ILS voor geo-informatie — specificaties {#ils-geo-informatie}
+# ILS voor geo-informatie — specificaties-test {#ils-geo-informatie}
 
 Dit hoofdstuk beschrijft de informatiebehoefte vereisten voor geo-informatie bij een omgevingsvergunningaanvraag.
 | | |

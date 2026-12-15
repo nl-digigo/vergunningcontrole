@@ -10,6 +10,11 @@
   <!-- Huisstijl tabellen (gedeeld door alle publicaties): docs/huisstijl/ -->
   <link rel="stylesheet" href="../../huisstijl/tabellen.css">
   <script src="../../huisstijl/tabellen.js" defer></script>
+  <style>
+    /* Lange bron-URL's (bijv. wetten.overheid.nl) mogen afbreken, zodat de
+       begripstabellen even breed blijven en de afbeelding rechts blijft staan. */
+    table td a[href^="http"] { overflow-wrap: anywhere; word-break: break-all; }
+  </style>
 </head>
 
 <body>

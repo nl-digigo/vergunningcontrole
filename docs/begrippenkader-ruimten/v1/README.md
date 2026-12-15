@@ -1,5 +1,9 @@
 # Begrippenkader ruimten voor vergunningcontrole
 
+
+https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/ <mark> Hier moet je nog wat mee </mark>
+
+
 Begrippenkader voor **ruimten die worden gebruikt bij de controle van gebouwmodellen in het kader van vergunningverlening**, beschreven volgens de [NL-SBB – Standaard voor het beschrijven van begrippen](https://docs.geostandaarden.nl/nl-sbb/nl-sbb/) van Geonovum.
 
 Opgesteld door Rolf Jonker als input voor VNG Beleidsmaatregel 13 (vergunningcontrole met BIM). Het begrippenkader is een zelfstandig document, zodat het los van de ILS Omgevingsvergunning kan worden vastgesteld.

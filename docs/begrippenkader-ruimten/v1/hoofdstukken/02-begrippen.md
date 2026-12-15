@@ -1,18 +1,18 @@
-# Ruimtelijke begrippen bij vergunningcontrole gebouwen
+# Ruimtelijke begrippen bij vergunningcontrole gebouwen {#begrippen}
 
 Bouwwerk Informatie Modellen (BIM) vormen een waardevolle bron voor digitaal ondersteunde vergunningscontroles. Voorwaarde is dat het BIM-model voorziet in informatie die nodig is voor de controle. Deze informatie moet voor mens én machine te begrijpen en gebruiken zijn. Een cruciaal aspect hierbij is de informatie over de ruimtelijke indeling. In Nederland gelden specifieke eisen voor specifieke ruimtes. Zo gelden er eisen over verwarming, lichtinval, toegankelijkheid, ventilatie en afmeting voor ruimtes die bedoeld zijn voor menselijk verblijf, die niet gelden voor ruimtes die ingedeeld zijn als technische of toiletruimte.  Bovendien leggen omgevingsplannen beperkingen op aan het gebruik van ruimte op specifieke locaties. Om een digitale controle op deze voorbeelden en op andere vergunningseisen uit te kunnen voeren is het van groot belang dat zowel mens als machine begrijpt welke beoogde functie of verblijf voor de ruimtes in en om een bouwwerk is bedacht voorgesteld en gemodelleerd. Dit vraagt om eenduidig begrip van ruimte. Dit begrippenkader 
 
-De uitgebreide toelichting bij de begrippen, met achtergronden, uitzonderingen en figuren over de grenzen van ruimten, staat in de [Toelichting op de ruimtelijke begrippen](toelichting.md).
+De uitgebreide toelichting bij de begrippen, met achtergronden, uitzonderingen en figuren over de grenzen van ruimten, staat in de [Toelichting op de ruimtelijke begrippen](#toelichting).
 
-## Bepalingsmethoden
+## Bepalingsmethoden {#bepalingsmethoden}
 
 Valt een gemeenschappelijk trappenhuis nu wel of niet onder de oppervlakte van een gebruiksgebied? En dat tussenmuurtje en de ruimte onder de trap? De ene rekent het wel mee en de ander niet. Dit levert problemen. De NEN2580 is een richtlijn om de oppervlakten en inhoud van onroerende zaken eenduidig en objectief te meten en bepalen. De norm is omarmd door de vastgoedsector. De norm stelt niet wat een ruimte is, maar wel hoe men deze bepaalt. Concepten als “BVO” “NVO” zijn bepalingsmethodes, geen oppervlaktes.  
 
-Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied waarop deze wordt toegepast, zoals een pand, een gebouw of een eigendoms- en gebruikseenheid. Zie [Bepalingsmethode en ruimtelijk gebied](toelichting.md#bepalingsmethode-en-ruimtelijk-gebied) in de toelichting.
+Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied waarop deze wordt toegepast, zoals een pand, een gebouw of een eigendoms- en gebruikseenheid. Zie [Bepalingsmethode en ruimtelijk gebied](#toelichting-bepalingsmethode-en-ruimtelijk-gebied) in de toelichting.
 
 De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IMWO-rapportage. zie [IMWO-rapport](https://nl-digigo.github.io/imwo/functional-doc-1-0/1.0/h/v1/imwo-rapport.html#bepalingsmethode)
 
-### Bepalingsmethode
+### Bepalingsmethode {#bepalingsmethode}
 
 <table>
   <tr>
@@ -27,7 +27,7 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
 
 <br> 
 
-### Bruto Vloer Oppervlak
+### Bruto Vloer Oppervlak {#bruto-vloer-oppervlak}
 
 <table>ß
   <tr>
@@ -64,17 +64,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Tussen binnenruimten wordt gemeten tot het hart van de scheidingsconstructie; bij meerdere verdiepingen worden de oppervlakken opgeteld. Zie <a href="toelichting.md#bruto-vloer-oppervlak">toelichting</a>.</td>
+    <td>Tussen binnenruimten wordt gemeten tot het hart van de scheidingsconstructie; bij meerdere verdiepingen worden de oppervlakken opgeteld. Zie <a href="#toelichting-bruto-vloer-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bruto Inhoud
+### Bruto Inhoud {#bruto-inhoud}
 
 <table>
   <tr>
@@ -111,17 +111,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Tussen binnenruimten wordt gemeten tot het hart van de scheidingsconstructie; in verticale richting wordt per verdieping de bruto hoogte aangehouden. Zie <a href="toelichting.md#bruto-inhoud">toelichting</a>.</td>
+    <td>Tussen binnenruimten wordt gemeten tot het hart van de scheidingsconstructie; in verticale richting wordt per verdieping de bruto hoogte aangehouden. Zie <a href="#toelichting-bruto-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Netto Vloer Oppervlak
+### Netto Vloer Oppervlak {#netto-vloer-oppervlak}
 
 <table>
   <tr>
@@ -158,17 +158,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Lage gedeelten (netto-hoogte kleiner dan 1,5 m), grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="toelichting.md#netto-vloer-oppervlak">toelichting</a>.</td>
+    <td>Lage gedeelten (netto-hoogte kleiner dan 1,5 m), grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="#toelichting-netto-vloer-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Netto Inhoud
+### Netto Inhoud {#netto-inhoud}
 
 <table>
   <tr>
@@ -205,21 +205,21 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/en15221-6">https://example.org/source/en15221-6</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-en15221-6">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-en15221-6</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Begrensd door de binnenzijde van de scheidingsconstructies en in verticale richting door het plafond; een zwevend verlaagd plafond is geen grens. Het hoogteconcept is gebaseerd op EN 15221-6. Zie <a href="toelichting.md#netto-inhoud">toelichting</a>.</td>
+    <td>Begrensd door de binnenzijde van de scheidingsconstructies en in verticale richting door het plafond; een zwevend verlaagd plafond is geen grens. Het hoogteconcept is gebaseerd op EN 15221-6. Zie <a href="#toelichting-netto-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Tarra Oppervlak
+### Tarra Oppervlak {#tarra-oppervlak}
 
 <table>
   <tr>
@@ -256,17 +256,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Omvat het oppervlak van verticale scheidingsconstructies, lage gedeelten, grote vides en schachten en vrijstaande constructies. Zie <a href="toelichting.md#tarra-oppervlak">toelichting</a>.</td>
+    <td>Omvat het oppervlak van verticale scheidingsconstructies, lage gedeelten, grote vides en schachten en vrijstaande constructies. Zie <a href="#toelichting-tarra-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Tarra Inhoud
+### Tarra Inhoud {#tarra-inhoud}
 
 <table>
   <tr>
@@ -303,17 +303,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Omvat de inhoud van verticale en horizontale scheidingsconstructies, lage gedeelten, grote vides en schachten en vrijstaande constructies. Zie <a href="toelichting.md#tarra-inhoud">toelichting</a>.</td>
+    <td>Omvat de inhoud van verticale en horizontale scheidingsconstructies, lage gedeelten, grote vides en schachten en vrijstaande constructies. Zie <a href="#toelichting-tarra-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Gebruiks Oppervlak
+### Gebruiks Oppervlak {#gebruiks-oppervlak}
 
 <table>
   <tr>
@@ -342,17 +342,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Lage gedeelten, grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="toelichting.md#gebruiks-oppervlak">toelichting</a>.</td>
+    <td>Lage gedeelten, grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="#toelichting-gebruiks-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Gebruiks Inhoud
+### Gebruiks Inhoud {#gebruiks-inhoud}
 
 <table>
   <tr>
@@ -381,17 +381,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Als de Netto Inhoud, maar inclusief niet-dragende scheidingswanden; lage gedeelten, grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="toelichting.md#gebruiks-inhoud">toelichting</a>.</td>
+    <td>Als de Netto Inhoud, maar inclusief niet-dragende scheidingswanden; lage gedeelten, grote vides en schachten en vrijstaande constructies tellen niet mee. Zie <a href="#toelichting-gebruiks-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verhuurbaar VloerOppervlak
+### Verhuurbaar VloerOppervlak {#verhuurbaar-vloeroppervlak}
 
 <table>
   <tr>
@@ -420,17 +420,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Als het Gebruiks Oppervlak, maar exclusief installatieruimten en trappenhuizen. Zie <a href="toelichting.md#verhuurbaar-vloeroppervlak">toelichting</a>.</td>
+    <td>Als het Gebruiks Oppervlak, maar exclusief installatieruimten en trappenhuizen. Zie <a href="#toelichting-verhuurbaar-vloeroppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verhuurbare Inhoud
+### Verhuurbare Inhoud {#verhuurbare-inhoud}
 
 <table>
   <tr>
@@ -459,17 +459,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Als de Gebruiks Inhoud, maar exclusief installatieruimten en trappenhuizen. Zie <a href="toelichting.md#verhuurbare-inhoud">toelichting</a>.</td>
+    <td>Als de Gebruiks Inhoud, maar exclusief installatieruimten en trappenhuizen. Zie <a href="#toelichting-verhuurbare-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Gebruiksbevoegdvolume
+### Gebruiksbevoegdvolume {#gebruiksbevoegdvolume}
 
 <table>
   <tr>
@@ -502,13 +502,13 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In het model begrensd door de maximale bouwhoogte uit het omgevingsplan en tot 5 meter onder onderkant gebouw, fundering of maaiveld; tussen binnenruimten van verschillende eigenaren gemeten tot het hart van de scheidingsconstructie. Zie <a href="toelichting.md#gebruiksbevoegdheidvolume">toelichting</a>.</td>
+    <td>In het model begrensd door de maximale bouwhoogte uit het omgevingsplan en tot 5 meter onder onderkant gebouw, fundering of maaiveld; tussen binnenruimten van verschillende eigenaren gemeten tot het hart van de scheidingsconstructie. Zie <a href="#toelichting-gebruiksbevoegdheidvolume">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### GebruiksbevoegdOppervlak
+### GebruiksbevoegdOppervlak {#gebruiksbevoegdoppervlak}
 
 <table>
   <tr>
@@ -541,13 +541,13 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Indien een binnenruimte aan een andere binnenruimte van ander eigendom grenst, moet worden gemeten tot het hart van de desbetreffende scheidingsconstructie. Zie <a href="toelichting.md#gebruiksbevoegd-oppervlak">toelichting</a>.</td>
+    <td>Indien een binnenruimte aan een andere binnenruimte van ander eigendom grenst, moet worden gemeten tot het hart van de desbetreffende scheidingsconstructie. Zie <a href="#toelichting-gebruiksbevoegd-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Vrije Inhoud
+### Vrije Inhoud {#vrije-inhoud}
 
 <table>
   <tr>
@@ -568,17 +568,17 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Afgeleid van de vrije hoogte uit NEN 2580; houdt, anders dan de Netto Inhoud, wél rekening met incidentele constructiedelen, verlaagde plafonds en plafondlampen. Zie <a href="toelichting.md#vrije-inhoud">toelichting</a>.</td>
+    <td>Afgeleid van de vrije hoogte uit NEN 2580; houdt, anders dan de Netto Inhoud, wél rekening met incidentele constructiedelen, verlaagde plafonds en plafondlampen. Zie <a href="#toelichting-vrije-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Constructie Inhoud
+### Constructie Inhoud {#constructie-inhoud}
 
 <table>
   <tr>
@@ -599,21 +599,21 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
-    <td><a href="https://example.org/source/nen2580">https://example.org/source/nen2580</a></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580</a></td>
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Afgesloten delen horen bij de Tarra Inhoud; niet-afgesloten delen tot 10% van het plafondvlak gelden als incidenteel. Zie <a href="toelichting.md#constructie-inhoud">toelichting</a>.</td>
+    <td>Afgesloten delen horen bij de Tarra Inhoud; niet-afgesloten delen tot 10% van het plafondvlak gelden als incidenteel. Zie <a href="#toelichting-constructie-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsnede staat in de toelichting onder [Samenvatting bepalingsmethoden](toelichting.md#samenvatting-bepalingsmethoden).
+Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsnede staat in de toelichting onder [Samenvatting bepalingsmethoden](#toelichting-samenvatting-bepalingsmethoden).
 
-## Ruimtelijke gebieden
+## Ruimtelijke gebieden {#ruimtelijke-gebieden}
 
-### Ruimtelijk gebied
+### Ruimtelijk gebied {#ruimtelijk-gebied}
 
 <table>
   <tr>
@@ -632,7 +632,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
 
 <br> 
 
-### Gebruiksfunctie
+### Gebruiksfunctie {#gebruiksfunctie}
 
 <table>
   <tr>
@@ -661,13 +661,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Het Bbl onderscheidt twaalf gebruiksfuncties; deze worden gebruikelijk bepaald volgens de bepalingsmethode Gebruiks Inhoud. Zie <a href="toelichting.md#gebruiksfunctie">toelichting</a>.</td>
+    <td>Het Bbl onderscheidt twaalf gebruiksfuncties; deze worden gebruikelijk bepaald volgens de bepalingsmethode Gebruiks Inhoud. Zie <a href="#toelichting-gebruiksfunctie">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Nevengebruiksfunctie
+### Nevengebruiksfunctie {#nevengebruiksfunctie}
 
 <table>
   <tr>
@@ -696,13 +696,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een garage bij een woning of een kantine in een kantoor. Zie <a href="toelichting.md#nevengebruiksfunctie">toelichting</a>.</td>
+    <td>Bijvoorbeeld een garage bij een woning of een kantine in een kantoor. Zie <a href="#toelichting-nevengebruiksfunctie">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Gebruiksgebied
+### Gebruiksgebied {#gebruiksgebied}
 
 <table>
   <tr>
@@ -731,13 +731,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Een gebruiksfunctie wordt opgedeeld in gebruiksgebied en restgebied; het gebruiksgebied omvat de verblijfsgebieden en functiegebieden. Zie <a href="toelichting.md#gebruiksgebied">toelichting</a>.</td>
+    <td>Een gebruiksfunctie wordt opgedeeld in gebruiksgebied en restgebied; het gebruiksgebied omvat de verblijfsgebieden en functiegebieden. Zie <a href="#toelichting-gebruiksgebied">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Restgebied
+### Restgebied {#restgebied}
 
 <table>
   <tr>
@@ -766,13 +766,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Omvat onder meer toiletruimten, badruimten, technische ruimten en verkeersruimten. Zie <a href="toelichting.md#restgebied">toelichting</a>.</td>
+    <td>Omvat onder meer toiletruimten, badruimten, technische ruimten en verkeersruimten. Zie <a href="#toelichting-restgebied">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Restruimte of onbenoemde ruimte
+### Restruimte of onbenoemde ruimte {#restruimte-of-onbenoemde-ruimte}
 
 <table>
   <tr>
@@ -805,13 +805,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een zolder in een woning die (nog) niet specifiek gebruikt wordt. Zie <a href="toelichting.md#restruimte-of-onbenoemde-ruimte">toelichting</a>.</td>
+    <td>Bijvoorbeeld een zolder in een woning die (nog) niet specifiek gebruikt wordt. Zie <a href="#toelichting-restruimte-of-onbenoemde-ruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verblijfsgebied
+### Verblijfsgebied {#verblijfsgebied}
 
 <table>
   <tr>
@@ -840,13 +840,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bestaat uit een of meer verblijfsruimten en eventueel bedgebieden of andere ruimten. Zie <a href="toelichting.md#verblijfsgebied">toelichting</a>.</td>
+    <td>Bestaat uit een of meer verblijfsruimten en eventueel bedgebieden of andere ruimten. Zie <a href="#toelichting-verblijfsgebied">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verblijfsruimte
+### Verblijfsruimte {#verblijfsruimte}
 
 <table>
   <tr>
@@ -875,13 +875,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bij bijvoorbeeld een kantoorfunctie moeten de werkvertrekken voor administratieve werkzaamheden als verblijfsruimten worden aangemerkt. En bij een school de klaslokalen. Zie <a href="toelichting.md#verblijfsruimte">toelichting</a>.</td>
+    <td>Bij bijvoorbeeld een kantoorfunctie moeten de werkvertrekken voor administratieve werkzaamheden als verblijfsruimten worden aangemerkt. En bij een school de klaslokalen. Zie <a href="#toelichting-verblijfsruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Functiegebied
+### Functiegebied {#functiegebied}
 
 <table>
   <tr>
@@ -910,13 +910,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een sanitairgebouw, een garage of een gebied met opslag-, technische of productieruimten. Zie <a href="toelichting.md#functiegebied">toelichting</a>.</td>
+    <td>Bijvoorbeeld een sanitairgebouw, een garage of een gebied met opslag-, technische of productieruimten. Zie <a href="#toelichting-functiegebied">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Functieruimte
+### Functieruimte {#functieruimte}
 
 <table>
   <tr>
@@ -945,13 +945,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld de toiletruimte binnen een sanitairgebouw, een garage, een opslagruimte of een technische ruimte. Zie <a href="toelichting.md#functieruimte">toelichting</a>.</td>
+    <td>Bijvoorbeeld de toiletruimte binnen een sanitairgebouw, een garage, een opslagruimte of een technische ruimte. Zie <a href="#toelichting-functieruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedgebied
+### Bedgebied {#bedgebied}
 
 <table>
   <tr>
@@ -980,13 +980,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bevat minstens één bedruimte; personen verblijven er normaal gesproken in bed. Zie <a href="toelichting.md#bedgebied">toelichting</a>.</td>
+    <td>Bevat minstens één bedruimte; personen verblijven er normaal gesproken in bed. Zie <a href="#toelichting-bedgebied">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedgebied voor niet-bedgebonden personen
+### Bedgebied voor niet-bedgebonden personen {#bedgebied-voor-niet-bedgebonden-personen}
 
 <table>
   <tr>
@@ -1015,13 +1015,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In woningen zijn bedgebieden over het algemeen voor niet-bedgebonden personen. Zie <a href="toelichting.md#bedgebied-voor-bedgebonden-en-niet-bedgebonden-personen">toelichting</a>.</td>
+    <td>In woningen zijn bedgebieden over het algemeen voor niet-bedgebonden personen. Zie <a href="#toelichting-bedgebied-voor-bedgebonden-en-niet-bedgebonden-personen">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedgebied voor bedgebonden personen
+### Bedgebied voor bedgebonden personen {#bedgebied-voor-bedgebonden-personen}
 
 <table>
   <tr>
@@ -1050,13 +1050,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Hiervoor gelden zwaardere brandveiligheidseisen, omdat bedgebonden personen zich bij brand niet zonder hulp in veiligheid kunnen brengen. Zie <a href="toelichting.md#bedgebied-voor-bedgebonden-en-niet-bedgebonden-personen">toelichting</a>.</td>
+    <td>Hiervoor gelden zwaardere brandveiligheidseisen, omdat bedgebonden personen zich bij brand niet zonder hulp in veiligheid kunnen brengen. Zie <a href="#toelichting-bedgebied-voor-bedgebonden-en-niet-bedgebonden-personen">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedruimte
+### Bedruimte {#bedruimte}
 
 <table>
   <tr>
@@ -1085,13 +1085,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een slaapruimte in een crèche, een hotelkamer of een verpleegruimte; niet een ruimte voor de opslag van bedden of een behandelruimte. Zie <a href="toelichting.md#bedruimte">toelichting</a>.</td>
+    <td>Bijvoorbeeld een slaapruimte in een crèche, een hotelkamer of een verpleegruimte; niet een ruimte voor de opslag van bedden of een behandelruimte. Zie <a href="#toelichting-bedruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedruimte voor niet-bedgebonden personen
+### Bedruimte voor niet-bedgebonden personen {#bedruimte-voor-niet-bedgebonden-personen}
 
 <table>
   <tr>
@@ -1120,13 +1120,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een hotelkamer of een slaapruimte in een crèche. Zie <a href="toelichting.md#bedruimte">toelichting</a>.</td>
+    <td>Bijvoorbeeld een hotelkamer of een slaapruimte in een crèche. Zie <a href="#toelichting-bedruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Bedruimte voor bedgebonden personen
+### Bedruimte voor bedgebonden personen {#bedruimte-voor-bedgebonden-personen}
 
 <table>
   <tr>
@@ -1155,24 +1155,13 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Niet een ruimte met een rustbed voor een middagslaapje, of een behandel- of operatieruimte. Zie <a href="toelichting.md#bedruimte-voor-bedgebonden-personen">toelichting</a>.</td>
+    <td>Niet een ruimte met een rustbed voor een middagslaapje, of een behandel- of operatieruimte. Zie <a href="#toelichting-bedruimte-voor-bedgebonden-personen">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verkeersruimte
-|                       |                                       |
-|-----------------------|---------------------------------------|
-| **voorkeursterm**   | <dfn>Verkeersruimte</dfn> |
-| **is specialisatie van** | ruimte voor het bereiken van een andere ruimte, die niet ligt in een verblijfsgebied of in een functiegebied, een toiletruimte, een badruimte of een technische ruimte; |
-| **definitie**        |   Bedruimte bestemd voor het verblijf van bedgebonden personen in die ruimte; |
-| **heeft bron** | https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24 |
-| **toelichting** | Denk bijvoorbeeld aan een hal, gang, overloop, trappenhuis of galerij. Onder verkeersruimte valt niet een: <ul><li> ruimte in een verblijfsgebied of een functiegebied</li>
-<li>toiletruimte </li>
-<li>badruimte  </li>
-<li>technische ruimte </li></ul>
-Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een verkeersruimte (wel van een 'ruimte waardoor een verkeersroute voert'). De exacte definitie staat in bijlage I onder A van het Bbl. |
+### Verkeersruimte {#verkeersruimte}
 
 <table>
   <tr>
@@ -1193,20 +1182,13 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld een hal, gang, overloop, trappenhuis of galerij. Zie <a href="toelichting.md#verkeersruimte">toelichting</a>.</td>
+    <td>Bijvoorbeeld een hal, gang, overloop, trappenhuis of galerij. Zie <a href="#toelichting-verkeersruimte">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Verkeersroute
-|                       |                                       |
-|-----------------------|---------------------------------------|
-| **voorkeursterm**   | <dfn>Verkeersroute</dfn> |
-| **is specialisatie van** | Ruimte |
-| **definitie**        |   route die begint bij een doorgang van een ruimte, alleen voert over vloeren, trappen of hellingbanen en eindigt bij de doorgang van een andere ruimte; |
-| **heeft bron** | https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24 |
-| **toelichting** | ... |
+### Verkeersroute {#verkeersroute}
 
 <table>
   <tr>
@@ -1227,13 +1209,13 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#verkeersroute">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-verkeersroute">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
-### Ruimte waardoor een verkeersroute voert
+### Ruimte waardoor een verkeersroute voert {#ruimte-waardoor-een-verkeersroute-voert}
 
 <table>
   <tr>
@@ -1254,14 +1236,14 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#ruimte-waardoor-een-verkeersroute-voert">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-ruimte-waardoor-een-verkeersroute-voert">toelichting</a>.</td>
   </tr>
 </table>
 
 <br> 
 
 
-### Eigendoms- & gebruikseenheid
+### Eigendoms- & gebruikseenheid {#eigendoms---gebruikseenheid}
 
 <table>
   <tr>
@@ -1294,12 +1276,12 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>De eenheid volgt artikel 16 van de Wet WOZ. Een gebouwd of ongebouwd eigendom vormt een eenheid (eigendom). Een gedeelte met een eigen indeling, zoals een appartement of een verhuurde winkel in een pand, is een afzonderlijke eenheid. Eigendommen of gedeelten die bij dezelfde gebruiker in gebruik zijn en bij elkaar horen, zoals een woning met berging en tuin, vormen samen één eenheid (gebruik). Bijzondere gevallen zijn een als geheel geëxploiteerd terrein voor verblijfsrecreatie en het binnen de gemeente gelegen deel van een eigendom. Zie het voorbeeld van de rijwoningen in <a href="toelichting.md#bepalingsmethode-en-ruimtelijk-gebied">Bepalingsmethode en ruimtelijk gebied</a>: elke woning met berging en kavel is één eenheid, de brandgang is een afzonderlijke eenheid.</td>
+    <td>De eenheid volgt artikel 16 van de Wet WOZ. Een gebouwd of ongebouwd eigendom vormt een eenheid (eigendom). Een gedeelte met een eigen indeling, zoals een appartement of een verhuurde winkel in een pand, is een afzonderlijke eenheid. Eigendommen of gedeelten die bij dezelfde gebruiker in gebruik zijn en bij elkaar horen, zoals een woning met berging en tuin, vormen samen één eenheid (gebruik). Bijzondere gevallen zijn een als geheel geëxploiteerd terrein voor verblijfsrecreatie en het binnen de gemeente gelegen deel van een eigendom. Zie het voorbeeld van de rijwoningen in <a href="#toelichting-bepalingsmethode-en-ruimtelijk-gebied">Bepalingsmethode en ruimtelijk gebied</a>: elke woning met berging en kavel is één eenheid, de brandgang is een afzonderlijke eenheid.</td>
   </tr>
 </table>
 
 
-### Gemeenschappelijke ruimte
+### Gemeenschappelijke ruimte {#gemeenschappelijke-ruimte}
 
 <table>
   <tr>
@@ -1332,11 +1314,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#gemeenschappelijke-ruimte">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-gemeenschappelijke-ruimte">toelichting</a>.</td>
   </tr>
 </table>
 
-### Gezamenlijke ruimte
+### Gezamenlijke ruimte {#gezamenlijke-ruimte}
 
 <table>
   <tr>
@@ -1369,11 +1351,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#gezamenlijke-ruimte">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-gezamenlijke-ruimte">toelichting</a>.</td>
   </tr>
 </table>
 
-### Wooneenheid
+### Wooneenheid {#wooneenheid}
 
 <table>
   <tr>
@@ -1406,11 +1388,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#wooneenheid">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-wooneenheid">toelichting</a>.</td>
   </tr>
 </table>
 
-### Gebouw
+### Gebouw {#gebouw}
 
 <table>
   <tr>
@@ -1443,11 +1425,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>(in de toelichting verwijzen naar miniBIM)... Zie <a href="toelichting.md#gebouw">toelichting</a>.</td>
+    <td>(in de toelichting verwijzen naar miniBIM)... Zie <a href="#toelichting-gebouw">toelichting</a>.</td>
   </tr>
 </table>
 
-### Woongebouw
+### Woongebouw {#woongebouw}
 
 <table>
   <tr>
@@ -1471,11 +1453,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#woongebouw">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-woongebouw">toelichting</a>.</td>
   </tr>
 </table>
 
-### Brandcompartiment
+### Brandcompartiment {#brandcompartiment}
 
 <table>
   <tr>
@@ -1507,11 +1489,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#brandcompartiment">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-brandcompartiment">toelichting</a>.</td>
   </tr>
 </table>
 
-### Subbrandcompartiment
+### Subbrandcompartiment {#subbrandcompartiment}
 
 <table>
   <tr>
@@ -1535,11 +1517,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#subbrandcompartiment">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-subbrandcompartiment">toelichting</a>.</td>
   </tr>
 </table>
 
-### Vluchtroute
+### Vluchtroute {#vluchtroute}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1570,12 +1552,12 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#vluchtroute">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-vluchtroute">toelichting</a>.</td>
   </tr>
 </table>
 
 
-### Extra beschermde vluchtroute
+### Extra beschermde vluchtroute {#extra-beschermde-vluchtroute}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1606,11 +1588,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#extra-beschermde-vluchtroute">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-extra-beschermde-vluchtroute">toelichting</a>.</td>
   </tr>
 </table>
 
-### Bouwwerkperceel
+### Bouwwerkperceel {#bouwwerkperceel}
 
 <table>
   <tr>
@@ -1642,17 +1624,17 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#bouwwerkperceel">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-bouwwerkperceel">toelichting</a>.</td>
   </tr>
 </table>
 
 
-### Kadastraal perceel 
+### Kadastraal perceel {#kadastraal-perceel}
 
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
-    <td><dfn>Bouwwerkperceel</dfn></td>
+    <td><dfn>Kadastraal perceel</dfn></td>
     <td rowspan="6" style="vertical-align: top; width: 320px;">
       <figure id="fig-Kadastraal-perceel">
         <img src="../../media/Begrippen/Kadastraal_perceel.png"
@@ -1679,12 +1661,12 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1">https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Een perceel is een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied. Het gehele Nederlandse grondgebied is aaneengesloten kadastraal geïdentificeerd Zie <a href="toelichting.md#kadastraal-perceel">toelichting</a>.</td>
+    <td>Een perceel is een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied. Het gehele Nederlandse grondgebied is aaneengesloten kadastraal geïdentificeerd Zie <a href="#toelichting-kadastraal-perceel">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
-### Buitenruimte
+### Buitenruimte {#buitenruimte}
 
 <table>
   <tr>
@@ -1716,7 +1698,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#buitenruimte">toelichting</a>.</td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="#toelichting-buitenruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
@@ -1725,11 +1707,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
 
 
 
-### Gebouwgebonden buitenruimte 
+### Gebouwgebonden buitenruimte {#gebouwgebonden-buitenruimte}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
-    <td><dfn>Buitenruimte</dfn></td>
+    <td><dfn>Gebouwgebonden buitenruimte</dfn></td>
     <td rowspan="6" style="vertical-align: top; width: 320px;">
       <figure id="fig-Gebouwgebonden-buitenruimte">
         <img src="../../media/Begrippen/Gebouwgebonden_buitenruimte_terreinvolume.png"
@@ -1756,17 +1738,17 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#gebouwgebonden-buitenruimte">toelichting</a>.</td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="#toelichting-gebouwgebonden-buitenruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
 
-### Parkeergelegenheid
+### Parkeergelegenheid {#parkeergelegenheid}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
-    <td><dfn>Parkeergarage</dfn></td>
+    <td><dfn>Parkeergelegenheid</dfn></td>
     <td rowspan="6" style="vertical-align: top; width: 320px;">
       <figure id="fig-Parkeergelegenheid">
         <img src="../../media/Begrippen/Parkeren_3_1_1_Parkeergelegenheid.png"
@@ -1793,14 +1775,14 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Dit kan daarmee en parkeerterrein zijn of een parkeergarage. Zie <a href="toelichting.md#parkeergelegenheid">toelichting</a>.</td>
+    <td>Dit kan daarmee en parkeerterrein zijn of een parkeergarage. Zie <a href="#toelichting-parkeergelegenheid">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
 
 
-### Parkeergarage
+### Parkeergarage {#parkeergarage}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1831,12 +1813,12 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#parkeergarage">toelichting</a>.</td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="#toelichting-parkeergarage">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
-### Overige gebruiksfunctie - voor het stallen van motorvoertuigen
+### Overige gebruiksfunctie - voor het stallen van motorvoertuigen {#overige-gebruiksfunctie---voor-het-stallen-van-motorvoertuigen}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1870,13 +1852,13 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     4</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#overige-gebruiksfunctie-voor-het-stallen-van-motorvoertuigen">toelichting</a>.</td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="#toelichting-overige-gebruiksfunctie-voor-het-stallen-van-motorvoertuigen">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
 
-### Stallingruimte
+### Stallingruimte {#stallingruimte}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1907,13 +1889,13 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#stallingsruimte">toelichting</a>.</td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="#toelichting-stallingsruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
 
-### Parkeerterrein
+### Parkeerterrein {#parkeerterrein}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1944,11 +1926,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://www.coraveraonline.nl/index.php/Id-7532fbe5-3e24-82f1-2329-d240f246a420">https://www.coraveraonline.nl/index.php/Id-7532fbe5-3e24-82f1-2329-d240f246a420</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#parkeerterrein">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-parkeerterrein">toelichting</a>.</td>
   </tr>
 </table>
 
-### Parkeervak
+### Parkeervak {#parkeervak}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -1979,11 +1961,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://www.coraveraonline.nl/index.php/Id-095b00ee-50f3-4250-862e-90376ce24cdb">https://www.coraveraonline.nl/index.php/Id-095b00ee-50f3-4250-862e-90376ce24cdb</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Afhankelijk van het zakelijk recht, het huurrecht of de parkeervergunning (bijvoorbeeld voor invalliden) dat rust op de parkeerplaats kan een parkeerplaats bedoeld zijn voor privé gebruik in plaats van algemeen gebruik. Wordt benoemd in het BBL op:<a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24</a> Zie <a href="toelichting.md#parkeervak">toelichting</a>.</td>
+    <td>Afhankelijk van het zakelijk recht, het huurrecht of de parkeervergunning (bijvoorbeeld voor invalliden) dat rust op de parkeerplaats kan een parkeerplaats bedoeld zijn voor privé gebruik in plaats van algemeen gebruik. Wordt benoemd in het BBL op:<a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24</a> Zie <a href="#toelichting-parkeervak">toelichting</a>.</td>
   </tr>
 </table>
 
-### Parkeerweg
+### Parkeerweg {#parkeerweg}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -2013,11 +1995,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#parkeerweg">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-parkeerweg">toelichting</a>.</td>
   </tr>
 </table>
 
-### Buitenberging
+### Buitenberging {#buitenberging}
 
 <table>
   <tr>
@@ -2056,12 +2038,12 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.5&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.5&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#bergruimte-en-garage">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-bergruimte">toelichting</a>.</td>
     <td> Het verschil tussen een berging en garage is onderwerp van discussie. zie: http://www.bouwhelp.nl/vraag/41973_berging_of_garage
   </tr>
 </table>
 
-### Parkeerstrook 
+### Parkeerstrook {#parkeerstrook}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -2077,7 +2059,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>alternatieve term</strong></td>
-    <td><dfn></dfn></td>
+    <td></td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -2092,11 +2074,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Zie <a href="toelichting.md#parkeerstrook">toelichting</a>.</td>
+    <td>Zie <a href="#toelichting-parkeerstrook">toelichting</a>.</td>
   </tr>
 </table>
 
-### Parkeervlak
+### Parkeervlak {#parkeervlak}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -2135,11 +2117,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#bgt">https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#bgt</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>  Aaneengesloten parkeervakken die zijn bedoeld voor één voertuig, worden ingewonnen als één aaneengesloten wegdeel waarbij functieWeg de waarde ‘parkeervlak’ heeft. Uitsparingen in wegdelen, meestal van het type voetpad, voor stedelijk groen worden niet afzonderlijk ingwonnen indien minder dan 5 m2. Het parkeervlak wordt daarbij geacht door te lopen. Zie <a href="toelichting.md#parkeervlak">toelichting</a>.</td>
+    <td>  Aaneengesloten parkeervakken die zijn bedoeld voor één voertuig, worden ingewonnen als één aaneengesloten wegdeel waarbij functieWeg de waarde ‘parkeervlak’ heeft. Uitsparingen in wegdelen, meestal van het type voetpad, voor stedelijk groen worden niet afzonderlijk ingwonnen indien minder dan 5 m2. Het parkeervlak wordt daarbij geacht door te lopen. Zie <a href="#toelichting-parkeervlak">toelichting</a>.</td>
   </tr>
 </table>
 
-### Parkeereenheid
+### Parkeereenheid {#parkeereenheid}
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
@@ -2155,7 +2137,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>alternatieve term</strong></td>
-    <td><dfn></dfn></td>
+    <td></td>
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
@@ -2170,18 +2152,20 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Om de verhouding tussen parkeervak- en parkeerwegbreedte te toetsen kijkt men naar een parkeereenheid. Zie <a href="toelichting.md#parkeereenheid">toelichting</a>.</td>
+    <td>Om de verhouding tussen parkeervak- en parkeerwegbreedte te toetsen kijkt men naar een parkeereenheid. Zie <a href="#toelichting-parkeereenheid">toelichting</a>.</td>
   </tr>
 </table>
 
 
 
 
-## Bronnen (dct:source)
+## Bronnen (dct:source) {#bronnen-dct-source}
+
+### NEN 2580 {#bron-nen2580}
 
 |                       |                                       |
 |-----------------------|---------------------------------------|
-| **URI**   | https://example.org/source/nen2580 |
+| **URI**   | https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2580 |
 | **rdf.type**        | foaf:Document |
 | **dcterms.title** | "NEN 2580 - Oppervlakten en inhouden van gebouwen"@nl |
 | **rdfs.comment** | "NEN 2580 is een Nederlandse norm die termen, definities en bepalingsmethoden vastlegt voor het bepalen van oppervlakten en inhouden van gebouwen."@nl |
@@ -2191,9 +2175,11 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
 
 <br> 
 
+### NEN-EN 15221-6 {#bron-en15221-6}
+
 |                       |                                       |
 |-----------------------|---------------------------------------|
-| **URI**   | https://example.org/source/en15221-6 |
+| **URI**   | https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-en15221-6 |
 | **rdf.type**        | foaf:Document |
 | **dcterms.title** | "NEN-EN 15221-6 - Facility Management - Deel 6: Metingen van gebied en ruimte in Facility Management"@nl |
 | **rdfs.comment** | "EN 15221-6 is een Europese norm die een gemeenschappelijk kader geeft voor het meten van vloeroppervlakten en ruimten binnen gebouwen en van oppervlakten buiten gebouwen, ten behoeve van planning, ontwerp, ruimtebeheer, financiële beoordeling en benchmarking in facility management. Voor Nederland geldt een A-afwijking, waardoor NEN 2580 hier de leidende norm blijft."@nl |

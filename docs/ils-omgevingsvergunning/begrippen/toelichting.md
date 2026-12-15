@@ -227,6 +227,14 @@ Begrip: [Gebruiksbevoegdheidvolume](begrippen.md#gebruiksbevoegdvolume)
 
 <br> 
 
+### Gebruiksbevoegd Oppervlak
+
+Begrip: [GebruiksbevoegdOppervlak](begrippen.md#gebruiksbevoegdoppervlak)
+
+Het Gebruiksbevoegd Oppervlak is de oppervlakte-variant van het [Gebruiksbevoegdheidvolume](#gebruiksbevoegdheidvolume). Het is het perceel of de vloer waarop het gebruiks- en eigendomsrecht van toepassing is. Voor een grondgebonden woning is dat bijvoorbeeld het kadastrale perceel; voor een appartement de vloer van het appartementsrecht. Grenst een binnenruimte aan een binnenruimte van een andere eigenaar, dan wordt gemeten tot het hart van de scheidingsconstructie, net als bij de Bruto Vloer Oppervlak.
+
+<br> 
+
 ### Vrije Inhoud
 
 Begrip: [Vrije Inhoud](begrippen.md#vrije-inhoud)
@@ -287,6 +295,16 @@ De onderstaande detaildoorsnede vat samen waar de grenzen van de verschillende b
 <br> 
 
 ## Ruimtelijke gebieden
+
+### Ruimtelijk gebied
+
+Begrip: [Ruimtelijk gebied](begrippen.md#ruimtelijk-gebied)
+
+Een ruimtelijk gebied zegt wát een ruimte is, bijvoorbeeld een woning, een woonkamer, een verdieping, een perceel of een bouwwerk. Zo'n gebied heeft pas een vorm en een maat als bekend is met welke [bepalingsmethode](#bepalingsmethode-en-ruimtelijk-gebied) het wordt bepaald. De Bruto Inhoud van een bouwwerk is iets heel anders dan de Netto Inhoud van hetzelfde bouwwerk. Eén ruimtelijk gebied kan daarom meerdere uitwerkingen hebben, elk volgens een andere bepalingsmethode en elk met een eigen geometrie.
+
+De ruimtelijke gebieden in dit begrippenkader zijn gebaseerd op het Bbl en de basisregistraties; de bepalingsmethoden op NEN 2580. Dit modelleerpatroon sluit aan op GeoSPARQL, NEN 2660 en NPR 4660.
+
+<br> 
 
 ### Gebruiksfunctie
 
@@ -370,6 +388,14 @@ Verblijfsgebieden kunnen naast verblijfsruimten, ook bestaan uit een bedgebied m
 
 <br> 
 
+### Verblijfsruimte
+
+Begrip: [Verblijfsruimte](begrippen.md#verblijfsruimte)
+
+Een verblijfsruimte ligt altijd in een verblijfsgebied. Voorbeelden zijn een woonkamer, slaapkamer of keuken, een werkkamer in een kantoor of een klaslokaal in een school. Verblijfsruimten kunnen gescheiden zijn door een dragende of niet-dragende wand, maar dat hoeft niet: een open keuken naast een woonkamer of een receptie naast een ontvangsthal zijn aangrenzende verblijfsruimten zonder fysieke scheiding. Verblijfsruimten worden meestal bepaald volgens Gebruiks Inhoud of Netto Inhoud.
+
+<br> 
+
 ### Functiegebied
 
 Begrip: [Functiegebied](begrippen.md#functiegebied)
@@ -383,6 +409,14 @@ Voorbeelden van een functiegebied zijn:
 - een gebied met productieruimte(n)
 
 Functiegebieden kunnen worden onderverdeeld in functieruimten of andere ruimten. In het voorbeeld van een sanitairgebouw kan dit toilet- en doucheruimten zijn.
+
+<br> 
+
+### Functieruimte
+
+Begrip: [Functieruimte](begrippen.md#functieruimte)
+
+Een functieruimte ligt in een functiegebied: een gebied waar activiteiten plaatsvinden die kenmerkend zijn voor de gebruiksfunctie, maar dat niet bedoeld is voor het verblijven van personen. Een sanitairgebouw op een camping is een functiegebied; de toilet- en doucheruimten daarin zijn functieruimten. Andere voorbeelden zijn een garage, een opslagruimte of een technische ruimte. Functieruimten worden meestal bepaald volgens Gebruiks Inhoud of Netto Inhoud.
 
 <br> 
 
@@ -430,3 +464,566 @@ Denk bijvoorbeeld aan een hal, gang, overloop, trappenhuis of galerij. Onder ver
 - technische ruimte
 
 Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een verkeersruimte (wel van een 'ruimte waardoor een verkeersroute voert'). De exacte definitie staat in bijlage I onder A van het Bbl.
+
+<br> 
+
+### Verkeersroute
+
+Begrip: [Verkeersroute](begrippen.md#verkeersroute)
+
+Een verkeersroute is de route die mensen gebruiken om zich door een bouwwerk te verplaatsen: van de doorgang van de ene ruimte naar de doorgang van een andere ruimte. De route loopt alleen over vloeren, trappen en hellingbanen; een lift hoort er niet bij. Het Bbl stelt eisen aan verkeersroutes, bijvoorbeeld aan de breedte en de vrije hoogte. Wordt een verkeersroute door meer dan één gebruiksfunctie gebruikt, zoals een centrale hal of een galerij in een woongebouw, dan is het een gemeenschappelijke verkeersroute. Een vluchtroute is een bijzondere route die eindigt op een veilige plaats.
+
+<br> 
+
+### Ruimte waardoor een verkeersroute voert
+
+Begrip: [Ruimte waardoor een verkeersroute voert](begrippen.md#ruimte-waardoor-een-verkeersroute-voert)
+
+Een verkeersroute loopt niet altijd door een verkeersruimte. Gaat de route door een ruimte die zelf geen verkeersruimte is, zoals een woonkamer die je doorloopt om bij een slaapkamer te komen, dan is die ruimte een 'ruimte waardoor een verkeersroute voert'. Het Bbl gebruikt dit onderscheid om eisen aan de verkeersroute ook te laten gelden voor het deel van zo'n ruimte waar de route doorheen loopt. Zie ook [Verkeersruimte](#verkeersruimte).
+
+<br> 
+
+### Eigendoms- & gebruikseenheid
+
+Begrip: [Eigendoms- & gebruikseenheid](begrippen.md#eigendoms---gebruikseenheid)
+
+De eigendoms- en gebruikseenheid volgt het WOZ-object uit artikel 16 van de Wet WOZ: de grootste eenheid die bij dezelfde eigenaar in eigendom en bij dezelfde gebruiker in gebruik is, zelfstandig te gebruiken is en naar de omstandigheden beoordeeld één geheel vormt. In bijna alle gevallen is dat wat men in de praktijk een 'gebruikseenheid' noemt. Voorbeelden:
+
+- een woning met tuin en losse schuur;
+- een vrijstaande woning met losse garage, tuin en aangrenzend weiland;
+- een verdieping van een bedrijfsverzamelgebouw die bij één organisatie in gebruik is.
+
+Een eenheid kan uit losse volumes bestaan, bijvoorbeeld een appartement met een eigen berging of parkeerplaats in de gemeenschappelijke tuin van de VvE. Eigendoms- en gebruikseenheden worden meestal bepaald volgens Bruto Inhoud voor de binnenruimten en Terreinvolume voor de buitenruimten. Zie ook [Bepalingsmethode en ruimtelijk gebied](#bepalingsmethode-en-ruimtelijk-gebied).
+
+<br> 
+
+### Gemeenschappelijke ruimte
+
+Begrip: [Gemeenschappelijke ruimte](begrippen.md#gemeenschappelijke-ruimte)
+
+Wordt een ruimte door meer dan één gebruiksfunctie gebruikt, dan noemt het Bbl die ruimte gemeenschappelijk. Een voorbeeld is een trappenhuis dat zowel bij twee woonfuncties als bij een kantoorfunctie hoort. De gemeenschappelijke ruimte maakt deel uit van al die gebruiksfuncties, zodat de regels van elk van die gebruiksfuncties erop van toepassing zijn. In een model overlappen de gebruiksfuncties daarom op de gemeenschappelijke delen. Hoe gebruik of eigendom van een gemeenschappelijke ruimte is verdeeld, kan worden vastgelegd als aandeel per gebruiker, bijvoorbeeld 30% en 70%. 
+
+Een gemeenschappelijke ruimte kan op twee manieren worden gemodelleerd.
+
+**1. Overlappende gebruiksfuncties.** Elke gebruiksfunctie wordt als geheel gemodelleerd, inclusief de gemeenschappelijke delen. In het voorbeeld zijn dat drie gebruiksfuncties: twee woonfuncties en een kantoorfunctie. Ze overlappen elkaar op het gemeenschappelijke deel, zoals het trappenhuis en de entree. De gebruiksfunctie is zo direct het totaal van het gemeenschappelijke en het niet-gemeenschappelijke deel.
+
+<figure id="fig-gemeenschappelijk-overlap-1">
+  <img src="./afbeeldingen/Gebruiksfunctie_woonfunctie_gemeenschappelijk_en_niet_gemeenschappelijk_samen_1.png"
+       alt="Woonfunctie inclusief het gemeenschappelijke deel (overlappende gebruiksfuncties)"
+       width="600">
+  <figcaption>Woonfunctie inclusief het gemeenschappelijke deel (overlappende gebruiksfuncties)</figcaption>
+</figure>
+
+<figure id="fig-gemeenschappelijk-overlap-3">
+  <img src="./afbeeldingen/Gebruiksfunctie_woonfunctie_gemeenschappelijk_en_niet_gemeenschappelijk_samen_3.png"
+       alt="Een tweede woonfunctie, die op het gemeenschappelijke deel overlapt met de andere gebruiksfuncties"
+       width="600">
+  <figcaption>Een tweede woonfunctie, die op het gemeenschappelijke deel overlapt met de andere gebruiksfuncties</figcaption>
+</figure>
+
+**2. Losse delen samengevoegd met een zone.** Per gebruiksfunctie wordt het niet-gemeenschappelijke deel als afzonderlijke gebruiksfunctie gemodelleerd, en het gemeenschappelijke deel als een eigen, losse gebruiksfunctie. Deze delen overlappen elkaar niet. Met een "Zone (aggregatie)", in IFC een IfcZone, worden het niet-gemeenschappelijke deel en het gemeenschappelijke deel daarna samengevoegd tot de totale gebruiksfunctie.
+
+<figure id="fig-gemeenschappelijk-los-niet-gemeenschappelijk">
+  <img src="./afbeeldingen/Niet_gemeenschappelijke_deel_Gebruiksfunctie.png"
+       alt="Niet-gemeenschappelijke delen van de gebruiksfuncties (woonfuncties en kantoorfunctie)"
+       width="600">
+  <figcaption>Niet-gemeenschappelijke delen van de gebruiksfuncties (woonfuncties en kantoorfunctie)</figcaption>
+</figure>
+
+<figure id="fig-gemeenschappelijk-los-gemeenschappelijk">
+  <img src="./afbeeldingen/Gemeenschappelijke_deel_Gebruiksfuncties.png"
+       alt="Gemeenschappelijke delen: woonfunctie + woonfunctie, en woonfunctie + woonfunctie + kantoorfunctie"
+       width="600">
+  <figcaption>Gemeenschappelijke delen: woonfunctie + woonfunctie, en woonfunctie + woonfunctie + kantoorfunctie</figcaption>
+</figure>
+
+<br> 
+
+### Gezamenlijke ruimte
+
+Begrip: [Gezamenlijke ruimte](begrippen.md#gezamenlijke-ruimte)
+
+Een gezamenlijke ruimte ligt binnen één woon-, cel- of logiesfunctie en wordt gebruikt door meer dan één wooneenheid, celeenheid of logiesverblijf daarin. Denk aan een woonkamer, keuken, toilet of badkamer die door vier studentenkamers wordt gedeeld. Het verschil met een [gemeenschappelijke ruimte](#gemeenschappelijke-ruimte) is dat een gezamenlijke ruimte binnen één gebruiksfunctie blijft, terwijl een gemeenschappelijke ruimte bij meerdere gebruiksfuncties hoort.
+
+In het voorbeeld hieronder delen vier studentenkamers een woonkamer, een berging, een badruimte, een toilet en de verkeersruimte. De gedeelde delen kunnen als ruimte of als gebied worden vastgelegd.
+
+<figure id="fig-gezamenlijke-ruimte-woonkamer">
+  <img src="./afbeeldingen/Gezamenlijke_ruimte_woonkamer_berging_verkeersruimte.png"
+       alt="Gezamenlijke ruimten: woonkamer en berging, en verkeersruimte"
+       width="600">
+  <figcaption>Gezamenlijke ruimte: woonkamer en berging, en verkeersruimte</figcaption>
+</figure>
+
+<figure id="fig-gezamenlijke-ruimte-sanitair">
+  <img src="./afbeeldingen/Gezamenlijke_ruimte.png"
+       alt="Gezamenlijke ruimten: woonkamer, badruimte, toilet en verkeersruimte"
+       width="600">
+  <figcaption>Gezamenlijke ruimte: woonkamer, badruimte, toilet en verkeersruimte</figcaption>
+</figure>
+
+<figure id="fig-gezamenlijk-gebied">
+  <img src="./afbeeldingen/Gezamenlijk_gebied.png"
+       alt="Gezamenlijke gebieden: verblijfsgebied (woonkamer) en restgebied (verkeersruimte, toilet en badruimte), elk inclusief de niet-dragende wanden"
+       width="600">
+  <figcaption>Gezamenlijk gebied: de woonkamer vormt één verblijfsgebied en verkeersruimte, toilet en badruimte vormen per laag één restgebied; ruimten die alleen door niet-dragende wanden gescheiden zijn, horen bij hetzelfde gebied</figcaption>
+</figure>
+
+<br> 
+
+### Wooneenheid
+
+Begrip: [Wooneenheid](begrippen.md#wooneenheid)
+
+Binnen een woonfunctie kunnen delen zijn voor kamergewijze verhuur voor afzonderlijke bewoning, bijvoorbeeld studentenkamers. Zo'n deel is een wooneenheid. Liggen er vijf of meer wooneenheden in een woonfunctie, dan is het een 'woonfunctie voor kamergewijze verhuur', een subtype van de woonfunctie. Een wooneenheid met eigen keuken, toilet en badkamer is zelfstandig; een wooneenheid die deze voorzieningen deelt in een [gezamenlijke ruimte](#gezamenlijke-ruimte) is onzelfstandig.
+
+<figure id="fig-wooneenheden-studentenkamers">
+  <img src="./afbeeldingen/Wooneenheden_studentenkamers.png"
+       alt="Vier wooneenheden (studentenkamers) binnen één woonfunctie"
+       width="600">
+  <figcaption>Vier wooneenheden (studentenkamers) binnen één woonfunctie</figcaption>
+</figure>
+
+<br> 
+
+### Gebouw
+
+Begrip: [Gebouw](begrippen.md#gebouw)
+
+Woningen, kantoren en bedrijven die tegelijk zijn gebouwd, aan elkaar vastzitten en een fundering delen, vormen samen één bouwwerk. Een rij woningen is dus één gebouw, en een losse garage is een eigen gebouw. Bij hoogbouw met een gezamenlijke onderbouw, zoals een parkeergarage met twee torens erop, wordt de gemeenschappelijke onderbouw als afzonderlijk gebouw gezien, en elke toren ook. Een gebouw is iets anders dan een pand uit de BAG: bij een vrijstaande woning vallen ze samen, maar in een gebouw met meerdere woningen of bedrijven niet. Zie [Bepalingsmethode en ruimtelijk gebied](#bepalingsmethode-en-ruimtelijk-gebied). Gebouwen worden meestal bepaald volgens Bruto Inhoud.
+
+<br> 
+
+### Woongebouw
+
+Begrip: [Woongebouw](begrippen.md#woongebouw)
+
+Een woongebouw is een gebouw, of een deel daarvan, met alleen woonfuncties en hun nevengebruiksfuncties, waarin meer dan één woonfunctie is aangewezen op een gemeenschappelijke verkeersroute. Voorbeelden van zo'n gemeenschappelijke verkeersroute zijn de centrale hal en gang van een appartementencomplex of de galerij van een flat. Een rij grondgebonden woningen met elk een eigen voordeur is dus geen woongebouw.
+
+<br> 
+
+### Brandcompartiment
+
+Begrip: [Brandcompartiment](begrippen.md#brandcompartiment)
+
+Een brandcompartiment is het gebied waarbinnen een brand zich maximaal mag uitbreiden. De basisregel van het Bbl is dat iedere besloten ruimte in een brandcompartiment ligt; enkele ruimten, zoals een toilet- of badruimte, hoeven dat niet. Bij nieuwbouw is een brandcompartiment in de basis niet groter dan 1.000 m² gebruiksoppervlakte. Een woning ligt altijd in een eigen brandcompartiment, en een brandcompartiment ligt nooit op meer dan één bouwwerkperceel.
+
+Een brandcompartiment werkt alleen als de scheiding naar andere ruimten voldoende weerstand biedt tegen branddoorslag en brandoverslag (WBDBO). De wanden en vloeren die die weerstand leveren, horen zelf niet bij het brandcompartiment. Een brandcompartiment wordt bepaald volgens Bruto Inhoud; de gebruiksoppervlakte erbinnen is daardoor gelijk aan of kleiner dan de bruto vloeroppervlakte.
+
+<figure id="fig-brandcompartiment-woningen">
+  <img src="./afbeeldingen/Brandcompartiment.png"
+       alt="Twee gespiegelde woningen, elk een eigen brandcompartiment, gescheiden door de woningscheidende wand"
+       width="600">
+  <figcaption>Twee gespiegelde woningen, elk een eigen brandcompartiment, gescheiden door de woningscheidende wand</figcaption>
+</figure>
+
+Een badruimte of toiletruimte hoeft niet in een brandcompartiment te liggen, maar het mag wel. Bij twee gespiegelde woningen met aangrenzende badruimten kan de WBDBO tussen de twee brandcompartimenten in theorie in de woningscheidende wand zitten of in de wand van de badruimte. In de praktijk is dat de woningscheidende wand.
+
+<figure id="fig-brandcompartiment-badruimten">
+  <img src="./afbeeldingen/Brandcompartiment_badruimten_aan_woningscheidende_wand.png"
+       alt="Twee badruimten aan weerszijden van de woningscheidende wand, bepaald volgens Bruto Inhoud"
+       width="600">
+  <figcaption>Badruimten aan weerszijden van de woningscheidende wand (Bruto Inhoud)</figcaption>
+</figure>
+
+De badruimten mogen ook buiten het brandcompartiment blijven. Het brandcompartiment van elke woning bestaat dan uit de woning zonder de badruimte.
+
+<figure id="fig-brandcompartiment-zonder-badruimten">
+  <img src="./afbeeldingen/Brandcompartiment_zonder_badruimten.png"
+       alt="Brandcompartimenten 1 en 2 waarbij de badruimten buiten het brandcompartiment liggen"
+       width="600">
+  <figcaption>Brandcompartimenten 1 en 2, met de badruimten buiten het brandcompartiment</figcaption>
+</figure>
+
+De WBDBO tussen de twee brandcompartimenten kan op twee plekken worden gerealiseerd: in de woningscheidende wand, of in de wanden van de badruimten.
+
+<figure id="fig-wbdbo-woningscheidende-wand">
+  <img src="./afbeeldingen/WBDBO_in_woningscheidende_wand.png"
+       alt="De woningscheidende wand levert de weerstand tegen branddoorslag en brandoverslag voor woning 1 en woning 2"
+       width="600">
+  <figcaption>WBDBO in de woningscheidende wand: de wand met weerstandstijd voor woning 1 en woning 2</figcaption>
+</figure>
+
+<figure id="fig-wbdbo-wand-badruimte">
+  <img src="./afbeeldingen/WBDBO_in_wand_badruimte.png"
+       alt="De wanden van de badruimten leveren de weerstand tegen branddoorslag en brandoverslag voor woning 1 en woning 2"
+       width="600">
+  <figcaption>WBDBO in de wanden van de badruimten: de wanden met weerstandstijd voor woning 1 en woning 2</figcaption>
+</figure>
+
+In een portiekgebouw liggen meerdere brandcompartimenten en een extra beschermde vluchtroute in één bouwwerk. Elke woning (A tot en met D) is een brandcompartiment, en het trappenhuis (E) is de extra beschermde vluchtroute.
+
+<figure id="fig-brandcompartiment-portiek">
+  <img src="./afbeeldingen/Brandcompartiment%20en%20Vluchtroute.png"
+       alt="Portiekgebouw met de brandcompartimenten A tot en met D en de extra beschermde vluchtroute E"
+       width="600">
+  <figcaption>Portiekgebouw met de brandcompartimenten A tot en met D en de extra beschermde vluchtroute E, bepaald volgens Bruto Inhoud</figcaption>
+</figure>
+
+
+Figuur: 
+
+
+
+
+
+
+
+
+
+
+
+
+In het portiekgebouw leveren zowel de vloeren als de wanden de WBDBO. De eigendomsgrens ligt in het midden van die vloeren en wanden, zodat verschillende eigenaren samen zorgen voor de totale WBDBO. Waar een brandcompartiment aan de extra beschermde vluchtroute grenst, levert de scheiding naar de vluchtroute de WBDBO.
+
+<figure id="fig-brandcompartiment-wbdbo">
+  <img src="./afbeeldingen/WBDBO-ruimte.png"
+       alt="De vloeren en wanden die de WBDBO van de brandcompartimenten A tot en met D in het portiekgebouw leveren"
+       width="600">
+  <figcaption>De vloeren en wanden die de WBDBO van de brandcompartimenten A tot en met D leveren</figcaption>
+</figure>
+
+<br> 
+
+### Subbrandcompartiment
+
+Begrip: [Subbrandcompartiment](begrippen.md#subbrandcompartiment)
+
+Een subbrandcompartiment ligt binnen een brandcompartiment of valt ermee samen. Het beperkt de verspreiding van rook, of beperkt het gebied waarin een brand zich kan uitbreiden nog verder. Zo kunnen mensen in de rest van het brandcompartiment langer veilig vluchten. Het Bbl kent ook het beschermd subbrandcompartiment, waarvoor zwaardere eisen gelden. Een subbrandcompartiment wordt net als een brandcompartiment bepaald volgens Bruto Inhoud.
+
+In een woongebouw is elke woning een brandcompartiment. De verblijfsgebieden van de woning liggen in een subbrandcompartiment; de hal van de woning kan als verkeersruimte binnen het brandcompartiment maar buiten het subbrandcompartiment liggen. Het trappenhuis ligt buiten de brandcompartimenten.
+
+<figure id="fig-vluchten-compartimenten">
+  <img src="./afbeeldingen/Vluchten_1_brand_en_subbrandcompartiment.png"
+       alt="Portiekgebouw: per woning een brandcompartiment met een subbrandcompartiment, het trappenhuis buiten de brandcompartimenten"
+       width="600">
+  <figcaption>Portiekgebouw: per woning een brandcompartiment met een subbrandcompartiment, het trappenhuis buiten de brandcompartimenten</figcaption>
+</figure>
+
+<br> 
+
+### Vluchtroute
+
+Begrip: [Vluchtroute](begrippen.md#vluchtroute)
+
+Een vluchtroute begint in een ruimte waar personen zijn, loopt alleen over vloeren, trappen en hellingbanen, en eindigt op een veilige plaats, meestal buiten op het maaiveld. Een lift hoort er niet bij, en een route via een raam ook niet. Het Bbl kent verschillende soorten vluchtroutes met oplopende bescherming tegen brand en rook: vluchtroute, beschermde vluchtroute, extra beschermde vluchtroute en veiligheidsvluchtroute.
+
+<figure id="fig-vluchtroute">
+  <img src="./afbeeldingen/Vluchtroute.png"
+       alt="Portiekgebouw met de brandcompartimenten A tot en met D en de extra beschermde vluchtroute E"
+       width="600">
+  <figcaption>Portiekgebouw met de brandcompartimenten A tot en met D; de bewoners vluchten via het trappenhuis (E) naar buiten</figcaption>
+</figure>
+
+De figuren hieronder volgen één vluchtroute in een portiekgebouw, van de woonkamer van een woning op de bovenste laag via het trappenhuis naar het aansluitend terrein. De lagen zijn uit elkaar getrokken, zodat de trap zichtbaar is.
+
+<figure id="fig-vluchten-vluchtroute">
+  <img src="./afbeeldingen/Vluchten_2_vluchtroute.png"
+       alt="Vluchtroute: van een punt in een verblijfsruimte over vloeren, trappen en bordessen naar een veilige plaats"
+       width="600">
+  <figcaption>Vluchtroute: van een punt in een verblijfsruimte over vloeren, trappen en bordessen naar een veilige plaats</figcaption>
+</figure>
+
+Een beschermde vluchtroute is het deel van een vluchtroute dat buiten een subbrandcompartiment ligt en alleen door verkeersruimten voert, zoals de hal van de woning en het trappenhuis.
+
+<figure id="fig-vluchten-beschermd">
+  <img src="./afbeeldingen/Vluchten_3_beschermde_vluchtroute.png"
+       alt="Beschermde vluchtroute: buiten het subbrandcompartiment, alleen door verkeersruimten"
+       width="600">
+  <figcaption>Beschermde vluchtroute: buiten het subbrandcompartiment, alleen door verkeersruimten</figcaption>
+</figure>
+
+<br> 
+
+### Extra beschermde vluchtroute
+
+Begrip: [Extra beschermde vluchtroute](begrippen.md#extra-beschermde-vluchtroute)
+
+Een extra beschermde vluchtroute is het deel van een beschermde vluchtroute dat buiten een brandcompartiment ligt. Een voorbeeld is het trappenhuis van een portiekgebouw: de woningen zijn elk een brandcompartiment, en de bewoners vluchten via het gemeenschappelijke trappenhuis naar buiten. Waar een brandcompartiment aan de extra beschermde vluchtroute grenst, moet de scheiding de vereiste weerstand tegen branddoorslag en brandoverslag (WBDBO) leveren.
+
+<figure id="fig-extra-beschermde-vluchtroute">
+  <img src="./afbeeldingen/Vluchtroute.png"
+       alt="Portiekgebouw met de brandcompartimenten A tot en met D en de extra beschermde vluchtroute E"
+       width="600">
+  <figcaption>Het trappenhuis (E) van het portiekgebouw is de extra beschermde vluchtroute, buiten de brandcompartimenten A tot en met D</figcaption>
+</figure>
+
+<figure id="fig-vluchten-extra-beschermd">
+  <img src="./afbeeldingen/Vluchten_4_extra_beschermde_vluchtroute.png"
+       alt="Extra beschermde vluchtroute: het deel van de beschermde vluchtroute buiten het brandcompartiment van de woning"
+       width="600">
+  <figcaption>Extra beschermde vluchtroute: het deel van de beschermde vluchtroute buiten het brandcompartiment van de woning</figcaption>
+</figure>
+
+Een veiligheidsvluchtroute is het deel van een extra beschermde vluchtroute dat door een niet-besloten ruimte voert, en aansluitend door een ruimte die alleen vanuit niet-besloten ruimten bereikbaar is. In het voorbeeld komen de voordeuren uit op open bordessen met een borstwering, en is het trappenhuis alleen via die bordessen bereikbaar. Zo'n route beperkt het risico dat rook de route blokkeert.
+
+<figure id="fig-vluchten-veiligheid">
+  <img src="./afbeeldingen/Vluchten_5_veiligheidsvluchtroute.png"
+       alt="Veiligheidsvluchtroute: via open bordessen (niet-besloten ruimte) naar een trappenhuis dat alleen daarvandaan bereikbaar is"
+       width="600">
+  <figcaption>Veiligheidsvluchtroute: via open bordessen (niet-besloten ruimte) naar een trappenhuis dat alleen daarvandaan bereikbaar is</figcaption>
+</figure>
+
+<br> 
+
+### Bouwwerkperceel
+
+Begrip: [Bouwwerkperceel](begrippen.md#bouwwerkperceel)
+
+Het bouwwerkperceel is het perceel dat het Bbl als uitgangspunt neemt bij het toetsen van een bouwwerk. Het kan samenvallen met het kadastrale perceel, maar dat hoeft niet. De eigenaar van een bestaand bouwwerk of de aanvrager van een omgevingsvergunning geeft de grens aan, en houdt daarbij rekening met de belangen van de eigenaren van het perceel en de buurpercelen. De grens is van belang bij regels waarbij de ligging van het bouwwerk op het perceel een rol speelt, zoals de regels over daglichttoetreding.
+
+Een bouwwerkperceel wordt bepaald volgens Terreinvolume. De hoogte is minimaal wat voor normaal gebruik nodig is; deze begrippen gaan uit van de hoogste elementen op het perceel, zoals de nok, een schoorsteen, een vlaggenmast of een boom.
+
+<br> 
+
+### Kadastraal perceel
+
+Begrip: [Kadastraal perceel](begrippen.md#kadastraal-perceel)
+
+Het kadastrale perceel legt vast wie eigenaar is van de grond. Het is nodig wanneer eigendom van ruimten verschillend is verdeeld, bijvoorbeeld wanneer de grond van een gemeenschappelijke tuin of brandgang van een VvE is. Zonder kadastraal perceel kan een model niet worden gekoppeld aan de Basisregistratie Kadaster (BRK) en de BAG. Het lijkt op de [eigendoms- & gebruikseenheid](#eigendoms---gebruikseenheid), maar is iets anders: op één perceel kunnen meerdere eenheden liggen, en één eenheid kan meerdere percelen overlappen. Een kadastraal perceel wordt bepaald volgens Terreinvolume.
+
+<br> 
+
+### Buitenruimte
+
+Begrip: [Buitenruimte](begrippen.md#buitenruimte)
+
+Een buitenruimte ligt in de open lucht, buiten de thermische schil van een gebouw. Een tuin en een terras zijn voorbeelden. Ook de ruimte boven een dak kan als buitenruimte worden gemodelleerd: de dakruimte. Alle buitenruimten en gebouwgebonden buitenruimten van een eenheid samen vormen het buitengebied. Delen die over- of onderbouwd zijn, of die bij een andere gebruikseenheid horen, worden als afzonderlijk gebied gezien. Buitenruimten worden meestal bepaald volgens Terreinvolume.
+
+<figure id="fig-buitengebied-terreinvolume">
+  <img src="./afbeeldingen/Buitengebied_terreinvolume.png"
+       alt="Buitengebied van een woning in 3D, bepaald volgens Terreinvolume"
+       width="600">
+  <figcaption>Buitengebied van een woning in 3D, bepaald volgens Terreinvolume</figcaption>
+</figure>
+
+<br> 
+
+### Gebouwgebonden buitenruimte
+
+Begrip: [Gebouwgebonden buitenruimte](begrippen.md#gebouwgebonden-buitenruimte)
+
+Een gebouwgebonden buitenruimte ligt naast, op, tegen of aan het hoofdgebouw en is niet of maar gedeeltelijk omsloten door vaste wanden. Voorbeelden zijn een balkon, een carport, een patio en een dakterras. Een losse tuin is geen gebouwgebonden buitenruimte, maar een [buitenruimte](#buitenruimte). Gebouwgebonden buitenruimten worden meestal bepaald volgens Gebruiks Inhoud.
+
+<br> 
+
+## Parkeren
+
+Begrippen: [Parkeergelegenheid](begrippen.md#parkeergelegenheid), [Parkeergarage](begrippen.md#parkeergarage), [Overige gebruiksfunctie - voor het stallen van motorvoertuigen](begrippen.md#overige-gebruiksfunctie---voor-het-stallen-van-motorvoertuigen), [Stallingruimte](begrippen.md#stallingruimte), [Parkeerterrein](begrippen.md#parkeerterrein), [Parkeervak](begrippen.md#parkeervak), [Parkeerweg](begrippen.md#parkeerweg), [Bergruimte](begrippen.md#buitenberging), [Parkeerstrook](begrippen.md#parkeerstrook), [Parkeervlak](begrippen.md#parkeervlak), [Parkeereenheid](begrippen.md#parkeereenheid)
+
+Voor parkeergelegenheden gelden specifieke eisen, bijvoorbeeld voor ventilatie, brandveiligheid en afmetingen. Om die digitaal te kunnen toetsen, moeten mens en machine allebei begrijpen welke ruimten in en om een bouwwerk voor parkeren bedoeld zijn. De parkeerbegrippen volgen daarom dezelfde opzet als de andere ruimtelijke begrippen: elk begrip is een ruimtelijk gebied, en de omvang ervan wordt bepaald met een [bepalingsmethode](#bepalingsmethoden), zoals Bruto Inhoud, Netto Inhoud, Gebruiks Inhoud of Terreinvolume.
+
+De uitleg hieronder gebruikt twee voorbeelden: een parkeergarage met een tweebaans hellingbaan en een parkeerterrein bij een gebouw. De figuren tonen de ruimten tot een snijhoogte van 1,2 m boven de vloer, tenzij anders vermeld.
+
+<figure id="fig-parkeren-voorbeeld-garage">
+  <img src="./afbeeldingen/Parkeren_parkeergarage_hellingbaan_opstelplaats.png"
+       alt="Parkeergarage met tweebaans hellingbaan, opstelplaats, parkeervakken, rijbaan, trappenhuis en lift"
+       width="600">
+  <figcaption>Voorbeeld 1: parkeergarage met tweebaans hellingbaan en opstelplaats</figcaption>
+</figure>
+
+<br> 
+
+### Parkeergelegenheid
+
+Begrip: [Parkeergelegenheid](begrippen.md#parkeergelegenheid)
+
+Met parkeergelegenheid bedoelt het Bbl zowel een parkeergelegenheid binnen als buiten een gebouw. Een parkeergelegenheid is dus een parkeergarage of een parkeerterrein.
+
+<figure id="fig-parkeren-parkeergelegenheid">
+  <img src="./afbeeldingen/Parkeren_3_1_1_Parkeergelegenheid.png"
+       alt="Parkeergelegenheid in een gebouw (parkeergarage) en buiten een gebouw (parkeerterrein)"
+       width="600">
+  <figcaption>Parkeergelegenheid binnen of buiten een gebouw: een parkeergarage of een parkeerterrein</figcaption>
+</figure>
+
+<br> 
+
+### Parkeergarage
+
+Begrip: [Parkeergarage](begrippen.md#parkeergarage)
+
+Volgens de Gemeentelijke Model Architectuur (GEMMA) is een parkeergarage een open constructie die geheel of gedeeltelijk in gebruik is als voorziening voor het parkeren van voertuigen. De woningcorporatie-referentiearchitectuur (CORA) maakt onderscheid tussen een afsluitbare en een niet-afsluitbare parkeergarage:
+
+- Een **niet-afsluitbare parkeergarage** is een overig gebouwd object of verblijfsobject met als primaire functie het parkeren van meerdere voertuigen.
+- Een **afsluitbare parkeergarage** is een verblijfsobject met als primaire functie het parkeren van meerdere voertuigen, en heeft een uniek adres. Dat adres kan in de administratie worden gecombineerd met een parkeervaknummer.
+
+Parkeervakken, rijbanen, in- en uitgangen, looproutes, trappenhuizen, liften, roltrappen en technische ruimten kunnen allemaal onderdeel zijn van de parkeergarage. De ruimte van de parkeergarage kan met verschillende bepalingsmethoden worden gemodelleerd. In het voorbeeld is dat de Bruto Inhoud: de gehele ruimte, inclusief hellingbaan en opstelplaats tot aan de slagboom.
+
+<figure id="fig-parkeren-parkeergarageruimte">
+  <img src="./afbeeldingen/Parkeren_3_1_2_Parkeergarageruimte.png"
+       alt="Parkeergarageruimte volgens Bruto Inhoud, inclusief hellingbaan en opstelplaats"
+       width="600">
+  <figcaption>Parkeergarageruimte bepaald volgens Bruto Inhoud, inclusief hellingbaan en opstelplaats tot de slagboom</figcaption>
+</figure>
+
+<br> 
+
+### Overige gebruiksfunctie voor het stallen van motorvoertuigen
+
+Begrip: [Overige gebruiksfunctie - voor het stallen van motorvoertuigen](begrippen.md#overige-gebruiksfunctie---voor-het-stallen-van-motorvoertuigen)
+
+Binnen een parkeergarage liggen één of meer gebruiksfuncties. Een parkeergarage heeft de gebruiksfunctie 'overige gebruiksfunctie', met de subgebruiksfunctie 'overige gebruiksfunctie voor het stallen van motorvoertuigen'. Hieronder vallen ook parkeerkelders onder een kantoor- of appartementencomplex.
+
+Een gebruiksfunctie wordt normaal bepaald volgens [Gebruiks Inhoud](#gebruiks-inhoud). De dragende wanden, de kolommen en de liftschacht horen er dan niet bij. Lichte scheidingswanden binnen de gebruiksfunctie, zoals die van een technische ruimte of een berging, horen er wel bij.
+
+<figure id="fig-parkeren-gebruiksfunctie">
+  <img src="./afbeeldingen/Parkeren_3_1_3_Overige_gebruiksfunctie_stallen_motorvoertuigen.png"
+       alt="Overige gebruiksfunctie voor het stallen van motorvoertuigen volgens Gebruiks Inhoud, zonder dragende wanden, kolommen en liftschacht"
+       width="600">
+  <figcaption>Overige gebruiksfunctie voor het stallen van motorvoertuigen, bepaald volgens Gebruiks Inhoud</figcaption>
+</figure>
+
+<br> 
+
+### Stallingsruimte
+
+Begrip: [Stallingruimte](begrippen.md#stallingruimte)
+
+Met de zogenaamde krijtstreepmethode kan de initiatiefnemer alleen het deel van de garage dat voor motorvoertuigen bedoeld is, aanwijzen als 'stallingsruimte voor motorvoertuigen'. De rest van de vloeroppervlakte, zoals het trappenhuis, de lift, de technische ruimte en een berging, is dan geen stallingsruimte. Die oppervlakte hoeft bijvoorbeeld niet te worden meegerekend bij het bepalen van de minimaal benodigde ventilatiecapaciteit.
+
+<figure id="fig-parkeren-stallingsruimte">
+  <img src="./afbeeldingen/Parkeren_3_1_4_Stallingsruimte_motorvoertuigen.png"
+       alt="Stallingsruimte voor motorvoertuigen volgens de krijtstreepmethode"
+       width="600">
+  <figcaption>Stallingsruimte voor motorvoertuigen volgens de krijtstreepmethode: trappenhuis, lift, techniek en berging vallen erbuiten</figcaption>
+</figure>
+
+Een stallingsruimte kan ook een afzonderlijke garagebox zijn. In een rij garageboxen is iedere box een eigen stallingsruimte; de rijweg ervoor is verkeersruimte.
+
+<figure id="fig-parkeren-garageboxen">
+  <img src="./afbeeldingen/Parkeren_garageboxen.png"
+       alt="Rij garageboxen; iedere box is een afzonderlijke stallingsruimte"
+       width="600">
+  <figcaption>Rij garageboxen: iedere box is een afzonderlijke stallingsruimte</figcaption>
+</figure>
+
+<br> 
+
+### Parkeerterrein
+
+Begrip: [Parkeerterrein](begrippen.md#parkeerterrein)
+
+CORA definieert een parkeerterrein als een benoemd terrein met de functie parkeren, dat kan zijn opgedeeld in afzonderlijke parkeerplaatsen. In de definitie van het CROW is een parkeerplaats een tot de weg behorende, maar niet direct aan de hoofdrijbaan grenzende parkeergelegenheid, inclusief de bijbehorende verharde en onverharde banen. Het CORA-begrip 'parkeerterrein' en het CROW-begrip 'parkeerplaats' komen dus overeen. Omdat 'parkeerplaats' ook een parkeervak kan betekenen, gebruiken deze begrippen niet het woord parkeerplaats, maar 'parkeerterrein' en 'parkeervak'.
+
+Parkeervakken, parkeerwegen, in- en uitgangen, looproutes en hagen kunnen onderdeel zijn van een parkeerterrein. Een parkeerterrein is in de hoogte onbegrensd. De ruimte wordt daarom bepaald volgens Terreinvolume, met een hoogte naar gebruik, bijvoorbeeld 4,60 m.
+
+<figure id="fig-parkeren-parkeerterrein">
+  <img src="./afbeeldingen/Parkeren_3_1_5_Parkeerterrein.png"
+       alt="Parkeerterrein volgens Terreinvolume, met hagen, gemodelleerd tot 4,60 m"
+       width="600">
+  <figcaption>Parkeerterrein bepaald volgens Terreinvolume, gemodelleerd tot een hoogte van 4,60 m</figcaption>
+</figure>
+
+<br> 
+
+### Parkeervak
+
+Begrip: [Parkeervak](begrippen.md#parkeervak)
+
+Een parkeervak is een gemarkeerde ruimte voor het stallen van één voertuig. Ook een parkeervak dat in de hoogte onbegrensd is, krijgt een hoogte naar gebruik, bijvoorbeeld 4,60 m. In het voorbeeld is iedere parkeervakruimte afzonderlijk bepaald volgens Netto Inhoud.
+
+<figure id="fig-parkeren-parkeervak">
+  <img src="./afbeeldingen/Parkeren_3_1_6_Parkeervak.png"
+       alt="Parkeervakruimten in de parkeergarage, ieder afzonderlijk volgens Netto Inhoud"
+       width="600">
+  <figcaption>Parkeervakruimten, ieder afzonderlijk bepaald volgens Netto Inhoud</figcaption>
+</figure>
+
+In de x-y-richting vallen de bepalingsmethoden voor een parkeervak vaak samen. Staan er kolommen in of tegen het vak, dan is er een verschil: de bruto ruimte wordt gemeten tot de stramienlijnen (het hart van de kolommen), de tarra ruimte is het deel van de kolommen binnen de bruto ruimte, en de netto ruimte is de bruto ruimte min de tarra ruimte.
+
+<figure id="fig-parkeren-bruto-tarra-netto">
+  <img src="./afbeeldingen/Parkeren_bruto_tarra_netto.png"
+       alt="Bruto, tarra en netto ruimte van een parkeervak tussen kolommen"
+       width="600">
+  <figcaption>Bruto, tarra en netto ruimte van een parkeervak tussen kolommen</figcaption>
+</figure>
+
+<br> 
+
+### Parkeerweg
+
+Begrip: [Parkeerweg](begrippen.md#parkeerweg)
+
+Een parkeerweg is een rijbaan op een parkeerterrein of in een parkeergarage. De weg is alleen bedoeld om de parkeervakken te bereiken, niet als doorgaande weg. De parkeerweg begint waar de doorgaande weg normaal gesproken zou ophouden, of bijvoorbeeld bij een slagboom. In het voorbeeld is de hellingbaan niet meegenomen in de parkeerwegruimte.
+
+<figure id="fig-parkeren-parkeerweg">
+  <img src="./afbeeldingen/Parkeren_3_1_7_Parkeerwegruimte.png"
+       alt="Parkeerwegruimte in de parkeergarage volgens Netto Inhoud"
+       width="600">
+  <figcaption>Parkeerwegruimte: rijbaan om de parkeervakken te bereiken, bepaald volgens Netto Inhoud</figcaption>
+</figure>
+
+<br> 
+
+### Bergruimte
+
+Begrip: [Bergruimte](begrippen.md#buitenberging)
+
+Het Bbl gebruikt bergruimte (berging) en garage (stallingruimte) als afzonderlijke begrippen. Een garageruimte is in principe niet anders dan een parkeergarage, maar dan voor één of enkele voertuigen. Een berging is een afsluitbare bergruimte om fietsen of scootmobielen beschermd tegen weer en wind op te bergen. Omdat het Bbl de begrippen los gebruikt, worden ze ook als losse ruimtetypen gemodelleerd. Het verschil tussen een berging en een garage is in de praktijk niet altijd scherp.
+
+<figure id="fig-parkeren-berging">
+  <img src="./afbeeldingen/Parkeren_berging.png"
+       alt="Rij afsluitbare bergingen met fietsen en een scootmobiel aan een gang"
+       width="600">
+  <figcaption>Afsluitbare bergingen voor fietsen en scootmobielen; de gang is verkeersruimte</figcaption>
+</figure>
+
+<br> 
+
+### Parkeerstrook
+
+Begrip: [Parkeerstrook](begrippen.md#parkeerstrook)
+
+De NEN 2443 'Parkeren en stallen van personenauto's op terreinen en in garages' kent het begrip parkeerstrook: een over een grotere lengte uitgestrekte verharde strook voor het parkeren van voertuigen. Kolommen, hagen, bomen en kleine scheidende trottoirs kunnen onderdeel zijn van een parkeerstrook.
+
+<figure id="fig-parkeren-parkeerstrook">
+  <img src="./afbeeldingen/Parkeren_3_1_9_Parkeerstrook.png"
+       alt="Parkeerstroken in de parkeergarage; de kolommen horen bij de strook"
+       width="600">
+  <figcaption>Parkeerstroken in een parkeergarage; de kolommen horen bij de strook</figcaption>
+</figure>
+
+<br> 
+
+### Parkeervlak
+
+Begrip: [Parkeervlak](begrippen.md#parkeervlak)
+
+Een parkeervlak lijkt op een parkeerstrook. Het verschil is dat een parkeervlak alleen de ruimte is van direct aaneengesloten parkeervakken voor één voertuig. Scheidende onderdelen zoals kolommen, hagen en bomen horen er niet bij. Een parkeerstrook kan dus meerdere parkeervlakken bevatten. Parkeervlak is een begrip uit het Informatiemodel Geografie (IMGeo): het wordt ingewonnen als één aaneengesloten wegdeel met functieWeg 'parkeervlak'.
+
+<figure id="fig-parkeren-parkeervlak">
+  <img src="./afbeeldingen/Parkeren_3_1_10_Parkeervlak.png"
+       alt="Parkeervlakken in de parkeergarage, zonder de kolommen"
+       width="600">
+  <figcaption>Parkeervlakken in een parkeergarage: aaneengesloten parkeervakken zonder de kolommen</figcaption>
+</figure>
+
+Het verschil tussen parkeerstrook en parkeervlak is goed te zien op een parkeerterrein. De parkeerstrook langs de straat loopt door over de boomeilanden; de parkeervlakken zijn de groepen aaneengesloten vakken daartussen.
+
+<figure id="fig-parkeren-buitenruimte">
+  <img src="./afbeeldingen/Parkeren_buitenruimte.png"
+       alt="Parkeerterrein bij een gebouw met parkeerterrein, parkeerstroken, parkeervlakken, parkeervakken en parkeerweg als ruimten"
+       width="600">
+  <figcaption>Voorbeeld 2: parkeerterrein bij een gebouw, met parkeerstroken, parkeervlakken, parkeervakken en parkeerweg</figcaption>
+</figure>
+
+<br> 
+
+### Parkeereenheid
+
+Begrip: [Parkeereenheid](begrippen.md#parkeereenheid)
+
+Om de verhouding tussen de breedte van parkeervakken en parkeerweg te toetsen, kijkt men naar een parkeereenheid. Een parkeereenheid bestaat uit een parkeervak, eventueel een parkeervak daartegenover, de parkeerweg daartussen, en aan weerszijden één parkeervakbreedte extra ruimte van de parkeerweg.
+
+<figure id="fig-parkeren-parkeereenheid">
+  <img src="./afbeeldingen/Parkeren_3_1_11_Parkeereenheid.png"
+       alt="Parkeereenheid in de parkeergarage"
+       width="600">
+  <figcaption>Parkeereenheid: parkeervak, tegenoverliggend parkeervak, parkeerweg daartussen en één vakbreedte extra aan weerszijden</figcaption>
+</figure>
+
+<br> 
+
+### Begrenzing van parkeerruimte
+
+Voor de grenzen van parkeerruimten gelden dezelfde principes als voor de andere ruimten. De grens van de Bruto Inhoud ligt in het midden van een vloer of wand waar twee bruto ruimten elkaar raken. Bij ruimten die aan de buitenzijde grenzen, ligt de grens aan de buitenzijde. Dit komt overeen met de principes van NEN 2580 en wijkt af van de methode van NEN-EN 15221-6.

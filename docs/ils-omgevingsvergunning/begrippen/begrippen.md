@@ -10,6 +10,8 @@ Valt een gemeenschappelijk trappenhuis nu wel of niet onder de oppervlakte van e
 
 Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied waarop deze wordt toegepast, zoals een pand, een gebouw of een eigendoms- en gebruikseenheid. Zie [Bepalingsmethode en ruimtelijk gebied](toelichting.md#bepalingsmethode-en-ruimtelijk-gebied) in de toelichting.
 
+De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IMWO-rapportage. zie [IMWO-rapport](https://nl-digigo.github.io/imwo/functional-doc-1-0/1.0/h/v1/imwo-rapport.html#bepalingsmethode)
+
 ### Bepalingsmethode
 
 <table>
@@ -539,7 +541,7 @@ Welke uitkomst een bepalingsmethode geeft, hangt af van het ruimtelijk gebied wa
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Indien een binnenruimte aan een andere binnenruimte van ander eigendom grenst, moet worden gemeten tot het hart van de desbetreffende scheidingsconstructie.</td>
+    <td>Indien een binnenruimte aan een andere binnenruimte van ander eigendom grenst, moet worden gemeten tot het hart van de desbetreffende scheidingsconstructie. Zie <a href="toelichting.md#gebruiksbevoegd-oppervlak">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -873,7 +875,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bij bijvoorbeeld een kantoorfunctie moeten de werkvertrekken voor administratieve werkzaamheden als verblijfsruimten worden aangemerkt. En bij een school de klaslokalen.</td>
+    <td>Bij bijvoorbeeld een kantoorfunctie moeten de werkvertrekken voor administratieve werkzaamheden als verblijfsruimten worden aangemerkt. En bij een school de klaslokalen. Zie <a href="toelichting.md#verblijfsruimte">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -943,7 +945,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Bijvoorbeeld de toiletruimte binnen een sanitairgebouw, een garage, een opslagruimte of een technische ruimte.</td>
+    <td>Bijvoorbeeld de toiletruimte binnen een sanitairgebouw, een garage, een opslagruimte of een technische ruimte. Zie <a href="toelichting.md#functieruimte">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1225,42 +1227,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
-  </tr>
-</table>
-
-<br> 
-
-### Vluchtroute
-
-<table>
-  <tr>
-    <td><strong>voorkeursterm</strong></td>
-    <td><dfn>Vluchtroute</dfn></td>
-    <td rowspan="5" style="vertical-align: top; width: 320px;">
-      <figure id="fig-Vluchtroute">
-        <img src="./afbeeldingen/Vluchtroute.png"
-             alt="Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw"
-             width="300">
-        <figcaption>Brandcompartimenten en een extra beschermde vluchtroute in een portiekgebouw</figcaption>
-      </figure>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>is specialisatie van</strong></td>
-    <td>Ruimte</td>
-  </tr>
-  <tr>
-    <td><strong>definitie</strong></td>
-    <td>route die begint in een ruimte voor personen, alleen voert over vloeren, trappen of hellingbanen en eindigt op een veilige plaats;</td>
-  </tr>
-  <tr>
-    <td><strong>heeft bron</strong></td>
-    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
-  </tr>
-  <tr>
-    <td><strong>toelichting</strong></td>
-    <td>Bij een vluchtroute mag geen lift gebruikt worden. Een vluchtroute kan ook niet via een raam lopen.</td>
+    <td>Zie <a href="toelichting.md#verkeersroute">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1287,7 +1254,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#ruimte-waardoor-een-verkeersroute-voert">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1365,7 +1332,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#gemeenschappelijke-ruimte">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1402,7 +1369,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#gezamenlijke-ruimte">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1439,7 +1406,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#wooneenheid">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1476,7 +1443,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>(in de toelichting verwijzen naar miniBIM)...</td>
+    <td>(in de toelichting verwijzen naar miniBIM)... Zie <a href="toelichting.md#gebouw">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1504,7 +1471,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#woongebouw">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1540,7 +1507,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#brandcompartiment">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1568,7 +1535,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#subbrandcompartiment">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1603,9 +1570,10 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#vluchtroute">toelichting</a>.</td>
   </tr>
 </table>
+
 
 ### Extra beschermde vluchtroute
 <table>
@@ -1638,7 +1606,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#extra-beschermde-vluchtroute">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1674,7 +1642,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>...</td>
+    <td>Zie <a href="toelichting.md#bouwwerkperceel">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -1711,7 +1679,7 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1">https://wetten.overheid.nl/BWBR0004541/2026-01-01/#Hoofdstuk1_Artikel1</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Een perceel is een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied. Het gehele Nederlandse grondgebied is aaneengesloten kadastraal geïdentificeerd</td>
+    <td>Een perceel is een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied. Het gehele Nederlandse grondgebied is aaneengesloten kadastraal geïdentificeerd Zie <a href="toelichting.md#kadastraal-perceel">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
@@ -1748,10 +1716,13 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#buitenruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
+
+
+
 
 
 ### Gebouwgebonden buitenruimte 
@@ -1785,22 +1756,23 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#gebouwgebonden-buitenruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
-### Parkeergarage
+
+### Parkeergelegenheid
 <table>
   <tr>
     <td><strong>voorkeursterm</strong></td>
     <td><dfn>Parkeergarage</dfn></td>
     <td rowspan="6" style="vertical-align: top; width: 320px;">
-      <figure id="fig-Parkeergarage">
-        <img src="./afbeeldingen/Parkeergarage.png"
-             alt="Parkeergarage met tweebaans hellingbaan en opstelplaats"
+      <figure id="fig-Parkeergelegenheid">
+        <img src="./afbeeldingen/Parkeren_3_1_1_Parkeergelegenheid.png"
+             alt="Parkeergelegenheid binnen of buiten een gebouw: een parkeergarage of een parkeerterrein"
              width="300">
-        <figcaption>Parkeergarage met tweebaans hellingbaan en opstelplaats</figcaption>
+        <figcaption>Parkeergelegenheid binnen of buiten een gebouw: een parkeergarage of een parkeerterrein</figcaption>
       </figure>
     </td>
   </tr>
@@ -1814,6 +1786,44 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
+    <td> Een parkeergelegenheid binnen of buiten een gebouw.  </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Dit kan daarmee en parkeerterrein zijn of een parkeergarage. Zie <a href="toelichting.md#parkeergelegenheid">toelichting</a>.</td>
+    <td></td>
+  </tr>
+</table>
+
+
+
+### Parkeergarage
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeergarage</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeergarage">
+        <img src="./afbeeldingen/Parkeren_3_1_2_Parkeergarageruimte.png"
+             alt="De gehele ruimte van de parkeergarage, inclusief hellingbaan en opstelplaats tot de slagboom (Bruto Inhoud)"
+             width="300">
+        <figcaption>De gehele ruimte van de parkeergarage, inclusief hellingbaan en opstelplaats tot de slagboom (Bruto Inhoud)</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Parkeergelegenheid</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
     <td> Al dan niet open bebouwing, geheel of gedeeltelijk (het dak of een van de onderliggende etages) in gebruik als openbare voorziening voor het parkeren van motorvoertuigen </td>
   </tr>
   <tr>
@@ -1821,10 +1831,50 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.6&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#parkeergarage">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
+
+### Overige gebruiksfunctie - voor het stallen van motorvoertuigen
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Overige gebruiksfunctie - voor het stallen van motorvoertuigen</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Overige-gebruiksfunctie-stallen">
+        <img src="./afbeeldingen/Parkeren_3_1_3_Overige_gebruiksfunctie_stallen_motorvoertuigen.png"
+             alt="Overige gebruiksfunctie voor het stallen van motorvoertuigen, bepaald volgens Gebruiks Inhoud: dragende wanden, kolommen en liftschacht vallen erbuiten"
+             width="300">
+        <figcaption>Overige gebruiksfunctie voor het stallen van motorvoertuigen, bepaald volgens Gebruiks Inhoud: dragende wanden, kolommen en liftschacht vallen erbuiten</figcaption>
+      </figure>
+    </td>
+
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> Een 'overige gebruiksfunctie' is een gebruiksfunctie voor activiteiten waarbij het verblijven van personen een ondergeschikte rol speelt. Onder de subgebruiksfunctie voor het stallen van motorvoertuigen vallen parkeerkelders onder een kantoor- of appartementencomplex, en parkeergarages.  </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&z=2026-09-24&g=2026-09-24
+    ">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&z=2026-09-24&g=2026-09-24
+    4</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#overige-gebruiksfunctie-voor-het-stallen-van-motorvoertuigen">toelichting</a>.</td>
+    <td></td>
+  </tr>
+</table>
+
 
 ### Stallingruimte
 <table>
@@ -1857,13 +1907,275 @@ Als een verkeersroute door zo’n ruimte loopt, dan is er geen sprake van een ve
     <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.68&z=2026-09-24&g=2026-09-24</a></td>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. </td>
+    <td>In de wet Besluit bouwwerken leefomgeving wordt de term gebruikt. De definitie van het begrip is hier niet in te vinden. Zie <a href="toelichting.md#stallingsruimte">toelichting</a>.</td>
     <td></td>
   </tr>
 </table>
 
 
-https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.2&artikel=3.69&z=2026-09-24&g=2026-09-24
+### Parkeerterrein
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeerterrein</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeerterrein">
+        <img src="./afbeeldingen/Parkeren_3_1_5_Parkeerterrein.png"
+             alt="Parkeerterrein, bepaald volgens Terreinvolume; in de hoogte onbegrensd, gemodelleerd tot 4,60 m"
+             width="300">
+        <figcaption>Parkeerterrein, bepaald volgens Terreinvolume; in de hoogte onbegrensd, gemodelleerd tot 4,60 m</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Parkeergelegenheid</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een parkeerplaats is een benoemd terrein met de functie parkeren die op gedeeld kan zijn in afzonderlijke parkeerplaatsen" </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://www.coraveraonline.nl/index.php/Id-7532fbe5-3e24-82f1-2329-d240f246a420">https://www.coraveraonline.nl/index.php/Id-7532fbe5-3e24-82f1-2329-d240f246a420</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Zie <a href="toelichting.md#parkeerterrein">toelichting</a>.</td>
+  </tr>
+</table>
+
+### Parkeervak
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeervak</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeervak">
+        <img src="./afbeeldingen/Parkeren_3_1_6_Parkeervak.png"
+             alt="Iedere parkeervakruimte afzonderlijk, bepaald volgens Netto Inhoud"
+             width="300">
+        <figcaption>Iedere parkeervakruimte afzonderlijk, bepaald volgens Netto Inhoud</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td>Parkeerplaats</td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een parkeerplaats is een benoemd terrein (of een deel van een parkeerterrein) met de functie parkeren." </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://www.coraveraonline.nl/index.php/Id-095b00ee-50f3-4250-862e-90376ce24cdb">https://www.coraveraonline.nl/index.php/Id-095b00ee-50f3-4250-862e-90376ce24cdb</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Afhankelijk van het zakelijk recht, het huurrecht of de parkeervergunning (bijvoorbeeld voor invalliden) dat rust op de parkeerplaats kan een parkeerplaats bedoeld zijn voor privé gebruik in plaats van algemeen gebruik. Wordt benoemd in het BBL op:<a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=3&afdeling=3.4&paragraaf=3.4.2&artikel=3.87b&z=2026-09-24&g=2026-09-24</a> Zie <a href="toelichting.md#parkeervak">toelichting</a>.</td>
+  </tr>
+</table>
+
+### Parkeerweg
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeerweg</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeerweg">
+        <img src="./afbeeldingen/Parkeren_3_1_7_Parkeerwegruimte.png"
+             alt="Parkeerwegruimte: rijbaan om de parkeervakken te bereiken, bepaald volgens Netto Inhoud"
+             width="300">
+        <figcaption>Parkeerwegruimte: rijbaan om de parkeervakken te bereiken, bepaald volgens Netto Inhoud</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een parkeerweg is een rijbaan op een parkeerterrein of in parkeergarage. Deze weg is singulier bedoeld om de parkeervakken te bereiken. En is niet bedoeld als doorgaande weg. De parkeerweg begint waar de doorgaande weg normaliter zijn grens zou hebben of bijvoorbeeld bij een slagboom." </td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Zie <a href="toelichting.md#parkeerweg">toelichting</a>.</td>
+  </tr>
+</table>
+
+### Buitenberging
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Bergruimte</dfn></td>
+    <td rowspan="8" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Bergruimte">
+        <img src="./afbeeldingen/Parkeren_berging.png"
+             alt="Afsluitbare bergingen om fietsen en scootmobielen beschermd tegen weer en wind op te bergen"
+             width="300">
+        <figcaption>Afsluitbare bergingen om fietsen en scootmobielen beschermd tegen weer en wind op te bergen</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td><dfn>Berging</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term 2</strong></td>
+    <td><dfn>Garage</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term 2</strong></td>    <td><dfn>Schuur</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een afsluitbare bergruimte om fietsen of scootmobielen beschermd tegen weer en wind te kunnen opbergen." 
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.5&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&hoofdstuk=4&afdeling=4.5&paragraaf=4.5.5&z=2026-09-24&g=2026-09-24</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Zie <a href="toelichting.md#bergruimte-en-garage">toelichting</a>.</td>
+    <td> Het verschil tussen een berging en garage is onderwerp van discussie. zie: http://www.bouwhelp.nl/vraag/41973_berging_of_garage
+  </tr>
+</table>
+
+### Parkeerstrook 
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeerstrook</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeerstrook">
+        <img src="./afbeeldingen/Parkeren_3_1_9_Parkeerstrook.png"
+             alt="Parkeerstrook in een parkeergarage; kolommen horen erbij"
+             width="300">
+        <figcaption>Parkeerstrook in een parkeergarage; kolommen horen erbij</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td><dfn></dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een parkeerstrook is een over een grotere lengte uitgestrekte verharde strook bestemd voor het parkeren van voertuigen. Kolommen, hagen, kleine scheidende trottoirs kunnen onderdeel zijn van een parkeerstrook." 
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Zie <a href="toelichting.md#parkeerstrook">toelichting</a>.</td>
+  </tr>
+</table>
+
+### Parkeervlak
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeervlak</dfn></td>
+    <td rowspan="8" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeervlak-buiten">
+        <img src="./afbeeldingen/Parkeren_buitenruimte.png"
+             alt="Parkeervlakken op een parkeerterrein: aaneengesloten parkeervakken, zonder de boomeilanden"
+             width="300">
+        <figcaption>Parkeervlakken op een parkeerterrein: aaneengesloten parkeervakken, zonder de boomeilanden</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td><dfn>Parkeerplaats</dfn></td>
+  </tr>
+    <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td><dfn>Parking</dfn></td>
+  </tr>
+      <tr>
+  <td><strong>alternatieve term</strong></td>
+    <td><dfn>P</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Aaneengesloten parkeervakken die zijn bedoeld voor één voertuig zijn een ‘parkeervlak’. 
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#bgt">https://geonovum.github.io/IMGeo-objectenhandboek/wegdeel#bgt</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>  Aaneengesloten parkeervakken die zijn bedoeld voor één voertuig, worden ingewonnen als één aaneengesloten wegdeel waarbij functieWeg de waarde ‘parkeervlak’ heeft. Uitsparingen in wegdelen, meestal van het type voetpad, voor stedelijk groen worden niet afzonderlijk ingwonnen indien minder dan 5 m2. Het parkeervlak wordt daarbij geacht door te lopen. Zie <a href="toelichting.md#parkeervlak">toelichting</a>.</td>
+  </tr>
+</table>
+
+### Parkeereenheid
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Parkeereenheid</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-Parkeereenheid">
+        <img src="./afbeeldingen/Parkeren_3_1_11_Parkeereenheid.png"
+             alt="Parkeereenheid: parkeervak, tegenoverliggend parkeervak, parkeerweg daartussen en één vakbreedte extra links en rechts"
+             width="300">
+        <figcaption>Parkeereenheid: parkeervak, tegenoverliggend parkeervak, parkeerweg daartussen en één vakbreedte extra links en rechts</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td><dfn></dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td> "Een parkeereenheid bevat een parkeervak, eventueel een daartegenover gepositioneerd parkeervak, de parkeerweg daartussen en één parkeervakbreedte links en rechts als extra ruimte van de parkeerweg. " 
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://www.nen.nl/nen-2443-2013-nl-175451">https://www.nen.nl/nen-2443-2013-nl-175451</a></td>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Om de verhouding tussen parkeervak- en parkeerwegbreedte te toetsen kijkt men naar een parkeereenheid. Zie <a href="toelichting.md#parkeereenheid">toelichting</a>.</td>
+  </tr>
+</table>
+
+
+
 
 ## Bronnen (dct:source)
 

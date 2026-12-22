@@ -595,7 +595,7 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
-    <td>De constructie inhoud van een ruimte of een groep van ruimten is de inhoud binnen de begrenzende scheidingsconstructies die wordt ingenomen door verwijderbare of incidentele constructies, zoals verlaagde plafonds, omkastingen, spantbenen en moerbalken.</td>
+    <td>De constructie inhoud van een ruimte of een groep van ruimten is de inhoud die door constructies wordt ingenomen.</td>
   </tr>
   <tr>
     <td><strong>heeft bron</strong></td>
@@ -603,7 +603,7 @@ De manier van modelleren en definiëren van bepalingsmethoden sluit aan op de IM
   </tr>
   <tr>
     <td><strong>toelichting</strong></td>
-    <td>Afgesloten delen horen bij de Tarra Inhoud; niet-afgesloten delen tot 10% van het plafondvlak gelden als incidenteel. Zie <a href="#toelichting-constructie-inhoud">toelichting</a>.</td>
+    <td>Constructie Inhoud = Tarra Inhoud + incidentele Constructie Inhoud. Afgesloten delen, zoals een gesloten verlaagd plafond, horen bij de Tarra Inhoud; niet-afgesloten delen tot 10% van het plafondvlak zijn incidenteel. Zie <a href="#toelichting-constructie-inhoud">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -621,12 +621,136 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
     <td><dfn>Ruimtelijk gebied</dfn></td>
   </tr>
   <tr>
-    <td><strong>is specialisatie van</strong></td>
-    <td>Virtuele Ruimte</td>
+    <td><strong>is gelijk aan</strong></td>
+    <td><a href="https://w3id.org/nen2660/def#SpatialRegion">nen2660:SpatialRegion</a></td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
-    <td>"Een virtuele ruimte die een bepaald gebied omsluit zoals  en dat wordt begrensd door of ruimte geeft aan reële objecten of andere ruimtelijke gebieden"</td>
+    <td>Fysiek object dat een bepaald gebied omsluit, zoals een vertrek, een rijbaan of een rivier, en dat wordt begrensd door reële objecten of door andere ruimtelijke gebieden.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2660">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2660</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Topconcept van dit begrippenkader. Elk ruimtelijk gebied is een <a href="#ruimte">ruimte</a> of een <a href="#gebied">gebied</a>. Zie <a href="#toelichting-ruimte-en-gebied">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Ruimte {#ruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Ruimte</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ruimtelijk gebied in of aan een bouwwerk waarvan de grens wordt bepaald door fysieke objecten.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><em>Nog te bepalen: bron moet nog worden vastgesteld.</em></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Abstract begrip: een ruimte is altijd een <a href="#ingenomen-ruimte">ingenomen ruimte</a> of een <a href="#onbezette-ruimte">onbezette ruimte</a>. Zie <a href="#toelichting-ruimte-en-gebied">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Ingenomen ruimte {#ingenomen-ruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Ingenomen ruimte</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td>Bezette ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ruimte die door een fysiek object wordt ingenomen.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-citygml3">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-citygml3</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Abstract begrip. De belangrijkste specialisatie is de <a href="#constructieruimte">constructieruimte</a>. Ook installaties en inventaris, zoals een hanglamp, nemen ruimte in. Vergelijk CityGML <i>occupied space</i>. Zie <a href="#toelichting-ruimte-en-gebied">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Onbezette ruimte {#onbezette-ruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Onbezette ruimte</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>alternatieve term</strong></td>
+    <td>Niet-ingenomen ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ruimte die niet door fysieke objecten wordt ingenomen, die hoofdzakelijk door constructies wordt begrensd en die bedoeld is voor een activiteit van mensen of voor apparatuur.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-citygml3">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-citygml3</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Abstract begrip: een onbezette ruimte komt alleen voor als specialisatie, zoals een verblijfsruimte, functieruimte, verkeersruimte of buitenruimte. De ruimtesoort (woonkamer, berging, ...) en de Bbl-rol zijn eigenschappen ervan. Vergelijk de gebouwde ruimte (<i>built space</i>) uit ISO 12006-2 en CityGML <i>unoccupied space</i>. Zie <a href="#toelichting-ruimte-en-gebied">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Gebied {#gebied}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Gebied</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ruimtelijk gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ruimtelijk gebied waarvan de grens volgt uit een regel, norm of afspraak, en dat is samengesteld uit ruimten en delen van ruimten.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><em>Nog te bepalen: bron moet nog worden vastgesteld.</em></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Abstract begrip: een gebied komt alleen voor als specialisatie, zoals een gebruiksfunctie, gebruiksgebied, verblijfsgebied, brandcompartiment of wooneenheid. Gebieden mogen elkaar overlappen en over bouwlagen heen lopen. Omdat een constructieruimte ook een ruimte is, kan een gebied ook (delen van) constructieruimten bevatten. Zie <a href="#toelichting-ruimte-en-gebied">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -649,7 +773,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -684,7 +808,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebruiksfunctie</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -719,7 +843,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -754,7 +878,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -793,7 +917,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -828,7 +952,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -841,6 +965,41 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   <tr>
     <td><strong>toelichting</strong></td>
     <td>Bestaat uit een of meer verblijfsruimten en eventueel bedgebieden of andere ruimten. Zie <a href="#toelichting-verblijfsgebied">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Leefzone {#leefzone}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Leefzone</dfn></td>
+    <td rowspan="5" style="vertical-align: top; width: 320px;">
+      <figure id="fig-leefzone">
+        <img src="../../media/Begrippen/Leefzone.png"
+             alt="Leefzone binnen een verblijfsgebied in 3D-model, plattegrond en doorsnede"
+             width="300">
+        <figcaption>Leefzone binnen een verblijfsgebied</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Gebied</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Gedeelte van een verblijfsgebied waarbij de ruimte gelegen binnen 1 m van een uitwendige scheidingsconstructie, binnen 0,2 m van een inwendige scheidingsconstructie en hoger gelegen dan 1,8 m boven de vloer buiten beschouwing blijft.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Het verblijfsgebied zonder een strook van 1 m langs uitwendige en 0,2 m langs inwendige scheidingsconstructies, en zonder alles boven 1,8 m. Zie <a href="#toelichting-leefzone">toelichting</a>.</td>
   </tr>
 </table>
 
@@ -863,7 +1022,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -898,7 +1057,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -933,7 +1092,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1170,7 +1329,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimte</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1197,7 +1356,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimte</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1224,7 +1383,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimte</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1264,7 +1423,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1302,7 +1461,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1339,7 +1498,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1376,7 +1535,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1400,7 +1559,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
     <td><dfn>Gebouw</dfn></td>
     <td rowspan="6" style="vertical-align: top; width: 320px;">
       <figure id="fig-Gebouw">
-        <img src="../../media/Begrippen/Gebouw.png"
+        <img src="../../media/Begrippen/Bruto_Inhoud_gebouw_Portiek.png"
              alt="Bruto Inhoud van het totale gebouw van een portiekflat"
              width="300">
         <figcaption>Bruto Inhoud van het totale gebouw van een portiekflat</figcaption>
@@ -1413,7 +1572,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1442,7 +1601,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Gebouw of Pand</td>
+    <td>Gebouw</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1478,7 +1637,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1506,7 +1665,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1541,7 +1700,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied?</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1577,7 +1736,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied?</td>
+    <td>Vluchtroute</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1613,7 +1772,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied?</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1650,7 +1809,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied?</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1687,7 +1846,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1727,7 +1886,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Buitenruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1743,6 +1902,228 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
 </table>
 
+
+### Constructieruimte {#constructieruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Constructieruimte</dfn></td>
+    <td rowspan="6" style="vertical-align: top; width: 320px;">
+      <figure id="fig-constructieruimte">
+        <img src="../../media/Begrippen/Constructieruimte_3D_delen.png"
+             alt="Uitwendige en inwendige constructieruimte, Netto en Bruto Inhoud en constructieruimtedelen"
+             width="300">
+        <figcaption>Constructieruimte: uitwendig en inwendig, Netto en Bruto Inhoud en de delen per ruimte</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ingenomen ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ingenomen ruimte die door een constructieonderdeel wordt ingenomen.</td>
+  </tr>
+  <tr>
+    <td><strong>wordt ingenomen door</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">constructieonderdeel</a> (Bbl): onderdeel van een bouwwerk voor het voldoen van het bouwwerk aan de technische eisen van de hoofdstukken 3 tot en met 5.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-iso12006-2">https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-iso12006-2</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Een spouw is geen ruimte en hoort bij de constructieruimte. Netto Inhoud: zonder openingen; Bruto Inhoud: met openingen. Zie <a href="#toelichting-constructieruimte">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Uitwendige constructieruimte {#uitwendige-constructieruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Uitwendige constructieruimte</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Constructieruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Constructieruimte die wordt ingenomen door een uitwendige scheidingsconstructie.</td>
+  </tr>
+  <tr>
+    <td><strong>wordt ingenomen door</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">uitwendige scheidingsconstructie</a> (Bbl): constructie die de scheiding vormt tussen een voor personen toegankelijke besloten ruimte van een gebouw en de buitenlucht, de grond of het water, inclusief de op die constructie aansluitende delen van andere constructies, voor zover die delen van invloed zijn op het voldoen van die scheidingsconstructie aan een in dit besluit gestelde eis.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Grenst aan één ruimte en aan buiten; hoort over de volle dikte bij de Bruto Inhoud van die ruimte. Zie <a href="#toelichting-uitwendige-constructieruimte">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Inwendige constructieruimte {#inwendige-constructieruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Inwendige constructieruimte</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Constructieruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Constructieruimte die wordt ingenomen door een inwendige scheidingsconstructie.</td>
+  </tr>
+  <tr>
+    <td><strong>wordt ingenomen door</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">inwendige scheidingsconstructie</a> (Bbl): constructie die de scheiding vormt tussen twee voor personen toegankelijke besloten ruimten van een gebouw, inclusief de op die constructie aansluitende delen van andere constructies, voor zover die delen van invloed zijn op het voldoen van die scheidingsconstructie aan een in dit besluit gestelde eis.</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><a href="https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24">https://wetten.overheid.nl/jci1.3:c:BWBR0041297&bijlage=I&z=2026-09-24&g=2026-09-24</a></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Grenst aan twee ruimten; wordt bij het hart gesplitst in een deel per ruimte. Zie <a href="#toelichting-inwendige-constructieruimte">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Constructieruimtedeel {#constructieruimtedeel}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Constructieruimtedeel</dfn></td>
+    <td rowspan="7" style="vertical-align: top; width: 320px;">
+      <figure id="fig-constructieruimtedeel">
+        <img src="../../media/Begrippen/Constructieruimte_3D_delen.png"
+             alt="Constructieruimtedelen per ruimte bij een gevel, een vloer en een tussenwand"
+             width="300">
+        <figcaption>Constructieruimtedelen: per ruimte een deel van de constructieruimte</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ingenomen ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Deel van een constructieruimte dat binnen de Bruto Inhoud van één onbezette ruimte valt.</td>
+  </tr>
+  <tr>
+    <td><strong>is deel van</strong></td>
+    <td><a href="#constructieruimte">Constructieruimte</a></td>
+  </tr>
+  <tr>
+    <td><strong>hoort bij</strong></td>
+    <td><a href="#onbezette-ruimte">Onbezette ruimte</a></td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><em>Nog te bepalen: bron moet nog worden vastgesteld.</em></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Een uitwendige constructieruimte hoort over de volle dikte bij één ruimte; een inwendige wordt bij het hart gesplitst. De delen van een constructieruimte overlappen niet en vormen samen de hele constructieruimte. Bruto Inhoud ruimte = Netto Inhoud ruimte + Σ Bruto Inhoud constructieruimtedelen van die ruimte. Zie <a href="#toelichting-constructieruimtedeel">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Elementruimte {#elementruimte}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Elementruimte</dfn></td>
+    <td rowspan="7" style="vertical-align: top; width: 320px;">
+      <figure id="fig-elementruimte">
+        <img src="../../media/Begrippen/Constructieruimte_3D_elementen.png"
+             alt="Constructieruimte en elementruimten voor een spouwmuur en een kanaalplaatvloer met sparing"
+             width="300">
+        <figcaption>Constructieruimte en elementruimten</figcaption>
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ingenomen ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Ingenomen ruimte die door één element van een constructieonderdeel wordt ingenomen.</td>
+  </tr>
+  <tr>
+    <td><strong>is deel van</strong></td>
+    <td><a href="#constructieruimte">Constructieruimte</a></td>
+  </tr>
+  <tr>
+    <td><strong>wordt ingenomen door</strong></td>
+    <td>element: onderdeel van een constructieonderdeel, zoals een buitenblad, isolatielaag, binnenblad of kanaalplaat (IFC <code>IfcBuildingElementPart</code> of <code>IfcMaterialLayer</code>).</td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><em>Nog te bepalen: bron moet nog worden vastgesteld.</em></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Netto Inhoud elementruimte: alleen het materiaal, zonder openingen en holten. Bruto Inhoud elementruimte: de hele omhullende van het element. Een holte, zoals een spouw, is geen element en heeft geen elementruimte. Zie <a href="#toelichting-elementruimte">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
+
+### Elementruimtedeel {#elementruimtedeel}
+
+<table>
+  <tr>
+    <td><strong>voorkeursterm</strong></td>
+    <td><dfn>Elementruimtedeel</dfn></td>
+  </tr>
+  <tr>
+    <td><strong>is specialisatie van</strong></td>
+    <td>Ingenomen ruimte</td>
+  </tr>
+  <tr>
+    <td><strong>definitie</strong></td>
+    <td>Deel van een elementruimte dat binnen één constructieruimtedeel valt.</td>
+  </tr>
+  <tr>
+    <td><strong>is deel van</strong></td>
+    <td><a href="#elementruimte">Elementruimte</a> en <a href="#constructieruimtedeel">Constructieruimtedeel</a></td>
+  </tr>
+  <tr>
+    <td><strong>hoort bij</strong></td>
+    <td><a href="#onbezette-ruimte">Onbezette ruimte</a></td>
+  </tr>
+  <tr>
+    <td><strong>heeft bron</strong></td>
+    <td><em>Nog te bepalen: bron moet nog worden vastgesteld.</em></td>
+  </tr>
+  <tr>
+    <td><strong>toelichting</strong></td>
+    <td>Ontstaat waar een constructieruimte in delen wordt opgedeeld: het element wordt op dezelfde grens gesplitst. Zo is per ruimte te bepalen welke elementen, zoals isolatie of binnenblad, in de Bruto Inhoud liggen. Zie <a href="#toelichting-elementruimtedeel">toelichting</a>.</td>
+  </tr>
+</table>
+
+<br> 
 
 ### Parkeergelegenheid {#parkeergelegenheid}
 <table>
@@ -1764,7 +2145,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1839,7 +2220,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebruiksfunctie</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1878,7 +2259,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1950,7 +2331,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -1984,7 +2365,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -2027,7 +2408,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Onbezette ruimte</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -2063,7 +2444,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -2106,7 +2487,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -2141,7 +2522,7 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
   </tr>
   <tr>
     <td><strong>is specialisatie van</strong></td>
-    <td>Ruimtelijk gebied</td>
+    <td>Gebied</td>
   </tr>
   <tr>
     <td><strong>definitie</strong></td>
@@ -2172,6 +2553,48 @@ Een samenvatting van de grenzen van alle bepalingsmethoden in één detaildoorsn
 | **dcterms:publisher** | <https://www.nen.nl/> |
 | **foaf:page** | <https://www.nen.nl/nen-2580-2007-nl-113982> |
 | **dcterms:identifier** | "NEN 2580" |
+
+<br> 
+
+### NEN 2660-2 {#bron-nen2660}
+
+|                       |                                       |
+|-----------------------|---------------------------------------|
+| **URI**   | https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-nen2660 |
+| **rdf.type**        | foaf:Document |
+| **dcterms.title** | "NEN 2660-2:2022 - Regels voor informatiemodellering van de gebouwde omgeving - Deel 2: Praktische configuratie, uitbreiding en implementatie van NEN 2660-1"@nl |
+| **rdfs.comment** | "NEN 2660-2 geeft een ontologie voor de gebouwde omgeving, met onder meer het ruimtelijk gebied (SpatialRegion), het reëel object (RealObject) en de relaties isBoundBy en contains."@nl |
+| **dcterms:publisher** | <https://www.nen.nl/> |
+| **foaf:page** | <https://w3id.org/nen2660/def#SpatialRegion> |
+| **dcterms:identifier** | "NEN 2660-2:2022" |
+
+<br> 
+
+### ISO 12006-2 {#bron-iso12006-2}
+
+|                       |                                       |
+|-----------------------|---------------------------------------|
+| **URI**   | https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-iso12006-2 |
+| **rdf.type**        | foaf:Document |
+| **dcterms.title** | "ISO 12006-2:2015 - Building construction - Organization of information about construction works - Part 2: Framework for classification"@en |
+| **rdfs.comment** | "ISO 12006-2 is het internationale kader voor classificatie in de bouw, met onder meer ruimte, gebouwde ruimte en constructieruimte."@nl |
+| **dcterms:publisher** | <https://www.iso.org/> |
+| **foaf:page** | <https://www.iso.org/standard/61753.html> |
+| **dcterms:identifier** | "ISO 12006-2:2015" |
+
+<br> 
+
+### CityGML 3.0 {#bron-citygml3}
+
+|                       |                                       |
+|-----------------------|---------------------------------------|
+| **URI**   | https://nl-digigo.github.io/vergunningcontrole/begrippenkader-ruimten/v1/#bron-citygml3 |
+| **rdf.type**        | foaf:Document |
+| **dcterms.title** | "OGC City Geography Markup Language (CityGML) 3.0 Part 1: Conceptual Model Standard"@en |
+| **rdfs.comment** | "CityGML 3.0 is de internationale standaard van het Open Geospatial Consortium voor 3D-stadsmodellen. Het conceptueel model deelt elke space in logical, occupied en unoccupied space."@nl |
+| **dcterms:publisher** | <https://www.ogc.org/> |
+| **foaf:page** | <https://docs.ogc.org/is/20-010/20-010.html> |
+| **dcterms:identifier** | "OGC 20-010" |
 
 <br> 
 

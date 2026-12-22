@@ -113,7 +113,7 @@ Het volgende volume is geen onderdeel van de Netto Inhoud:
 
 Bij de Netto Inhoud ligt de grens van een ruimte aan de binnenzijde van de omringende scheidingsconstructies. De inhoud van wanden, vloeren en plafonds hoort daardoor bij geen enkele ruimte. Waar twee ruimten aan elkaar grenzen, zit tussen hun Netto Inhoud dus altijd de volledige scheidingsconstructie. De som van de Netto Inhoud van de afzonderlijke ruimten is daarom kleiner dan de Bruto Inhoud van het geheel.
 
-In verticale richting loopt de Netto Inhoud door tot het plafond, dus tot de onderzijde van de bovenliggende vloer of het dak. Een verlaagd plafond dat aan alle kanten open is en vrij in de ruimte "zweeft", zoals in ruimte 2 in de doorsnede, geldt niet als grens. De Netto Inhoud loopt daar dus door tot het plafond erboven. NEN 2580 zegt niets over hoe de hoogte moet worden bepaald. Het hoogteconcept in dit model is daarom gebaseerd op EN 15221-6, ook al is die norm in Nederland niet de leidende norm.
+In verticale richting loopt de Netto Inhoud door tot het plafond, dus tot de onderzijde van de bovenliggende vloer of het dak. Een verlaagd plafond dat aan alle kanten open is, vrij in de ruimte "zweeft" en niet meer dan 10% van het plafondvlak beslaat, zoals in ruimte 2 in de doorsnede, geldt niet als grens. De Netto Inhoud loopt daar dus door tot het plafond erboven. NEN 2580 zegt niets over hoe de hoogte moet worden bepaald. Het hoogteconcept in dit model is daarom gebaseerd op EN 15221-6, ook al is die norm in Nederland niet de leidende norm.
 
 <figure id="fig-ni-grens">
   <img src="../../media/Begrippen/Netto_Inhoud_grens.png"
@@ -246,11 +246,13 @@ Begrip: [Vrije Inhoud](#vrije-inhoud)
 
 Bij de Vrije Inhoud ligt de grens in horizontale richting, net als bij de Netto Inhoud, aan de binnenzijde van de omringende scheidingsconstructies. In verticale richting is het verschil met de Netto Inhoud dat de Vrije Inhoud stopt aan de onderkant van het laagste bouwdeel boven de vloer. Een verlaagd plafond dat vrij in de ruimte "zweeft", zoals in ruimte 2 in de doorsnede, telt bij de Netto Inhoud niet mee als grens, maar begrenst de Vrije Inhoud wel.
 
+In de figuur stopt de Vrije Inhoud in ruimte 2 aan de onderkant van het zwevende plafond en in ruimte 1 aan de onderkant van de hanglamp. Wat daarboven ligt, is *niet vrije ruimte* (grijs), behalve de ruimte die de lamp inneemt en de ruimte die het zwevende plafond inneemt van plaat tot plafond.
+
 <figure id="fig-vi-grens">
   <img src="../../media/Begrippen/Vrije_Inhoud_grens.png"
        alt="Grens van de Vrije Inhoud tussen twee aangrenzende ruimten in 3D-model, plattegrond en doorsnede"
        width="500">
-  <figcaption>De grens van de Vrije Inhoud ligt aan de binnenzijde van de scheidingsconstructies en aan de onderkant van het laagste bouwdeel</figcaption>
+  <figcaption>De grens van de Vrije Inhoud ligt aan de binnenzijde van de scheidingsconstructies en aan de onderkant van het laagste bouwdeel of de laagste lamp; grijs is niet vrije ruimte</figcaption>
 </figure>
 
 <br> 
@@ -259,18 +261,22 @@ Bij de Vrije Inhoud ligt de grens in horizontale richting, net als bij de Netto 
 
 Begrip: [Constructie Inhoud](#constructie-inhoud)
 
-- Een afgesloten deel van de Constructie Inhoud, zoals een gesloten verlaagd plafond of een omkasting, is onderdeel van de Tarra Inhoud.
-- Een niet-afgesloten deel, zoals een open of "zwevend" verlaagd plafond, spantbenen of moerbalken, geldt volgens NEN 2580 als incidenteel zolang het niet meer dan 10% van de oppervlakte van het dak- of plafondvlak beslaat. Een incidenteel deel blijft onderdeel van de Netto Inhoud; beslaat het meer, dan begrenst het ook de Netto Inhoud.
-- De Constructie Inhoud is altijd onderdeel van de Gebruiks Inhoud, maar niet altijd van de Netto Inhoud.
+De Constructie Inhoud is alle inhoud binnen de Bruto Inhoud die door constructies wordt ingenomen:
+
+> Constructie Inhoud = Tarra Inhoud + incidentele Constructie Inhoud
+
+- Een afgesloten constructie, zoals een gesloten verlaagd plafond of een omkasting, begrenst de Netto Inhoud. Ze hoort bij de Tarra Inhoud en daarmee bij de Constructie Inhoud.
+- Een niet-afgesloten constructie, zoals een open of "zwevend" verlaagd plafond met ophanging, spantbenen of moerbalken, is volgens NEN 2580 incidenteel zolang ze niet meer dan 10% van de oppervlakte van het dak- of plafondvlak beslaat. Ze blijft in de Netto Inhoud liggen, maar hoort wel bij de Constructie Inhoud. Beslaat ze meer, dan begrenst ze de Netto Inhoud en hoort ze bij de Tarra Inhoud.
+- De Constructie Inhoud valt samen met de [constructieruimte](#toelichting-constructieruimte) binnen de Bruto Inhoud.
 - De Constructie Inhoud is geen onderdeel van de Vrije Inhoud, omdat de Vrije Inhoud stopt aan de onderkant van het laagste bouwdeel.
 
-De figuur toont beide situaties. In ruimte 1 zijn de constructies afgesloten: het gesloten verlaagde plafond en de omkasting onderin zijn Constructie Inhoud en horen bij de Tarra Inhoud. In ruimte 2 hangt een open verlaagd plafond dat vrij in de ruimte "zweeft". Dat is incidentele Constructie Inhoud, en de Netto Inhoud loopt daar door tot het plafond erboven.
+In de figuur is lichtgeel de Constructie Inhoud van de scheidingsconstructies (de Tarra Inhoud), in ruimte 1 met het gesloten verlaagde plafond en de omkasting. Donkergeel is de incidentele Constructie Inhoud, de *incidentele constructieruimte*: de ruimte die het zwevende plafond in ruimte 2 inneemt, van de onderkant van de plaat tot het plafond erboven, met de ophanging erin. De plaat beslaat 10% van het plafondvlak. De Netto Inhoud loopt daar door tot het plafond erboven.
 
 <figure id="fig-ci-grens">
   <img src="../../media/Begrippen/Constructie_Inhoud_grens.png"
        alt="Constructie Inhoud van twee aangrenzende ruimten in 3D-model, plattegrond en doorsnede"
        width="500">
-  <figcaption>Afgesloten Constructie Inhoud (ruimte 1) en incidentele Constructie Inhoud (ruimte 2)</figcaption>
+  <figcaption>Constructie Inhoud: scheidingsconstructies (lichtgeel) en incidentele Constructie Inhoud (donkergeel, incidentele constructieruimte)</figcaption>
 </figure>
 
 <br> 
@@ -303,6 +309,44 @@ Begrip: [Ruimtelijk gebied](#ruimtelijk-gebied)
 Een ruimtelijk gebied zegt wát een ruimte is, bijvoorbeeld een woning, een woonkamer, een verdieping, een perceel of een bouwwerk. Zo'n gebied heeft pas een vorm en een maat als bekend is met welke [bepalingsmethode](#toelichting-bepalingsmethode-en-ruimtelijk-gebied) het wordt bepaald. De Bruto Inhoud van een bouwwerk is iets heel anders dan de Netto Inhoud van hetzelfde bouwwerk. Eén ruimtelijk gebied kan daarom meerdere uitwerkingen hebben, elk volgens een andere bepalingsmethode en elk met een eigen geometrie.
 
 De ruimtelijke gebieden in dit begrippenkader zijn gebaseerd op het Bbl en de basisregistraties; de bepalingsmethoden op NEN 2580. Dit modelleerpatroon sluit aan op GeoSPARQL, NEN 2660 en NPR 4660.
+
+Het ruimtelijk gebied is het topconcept van dit begrippenkader en is gelijk aan `nen2660:SpatialRegion`. Eerder was het een specialisatie van de virtuele ruimte uit NEN 3610; in NEN 2660 is een ruimtelijk gebied echter een fysiek object. Elk ruimtelijk gebied is een ruimte of een gebied, zie [Ruimte en gebied](#toelichting-ruimte-en-gebied).
+
+<br> 
+
+### Ruimte en gebied {#toelichting-ruimte-en-gebied}
+
+Begrippen: [Ruimtelijk gebied](#ruimtelijk-gebied), [Ruimte](#ruimte), [Ingenomen ruimte](#ingenomen-ruimte), [Onbezette ruimte](#onbezette-ruimte), [Gebied](#gebied)
+
+In de praktijk wordt het woord *ruimte* voor heel verschillende dingen gebruikt: een woonkamer, een verblijfsgebied, een brandcompartiment, een bruto vloeroppervlak en de ruimte die een muur inneemt. Dit begrippenkader haalt die betekenissen uit elkaar. Het topconcept is het ruimtelijk gebied uit NEN 2660-2 (`nen2660:SpatialRegion`). Daaronder staan twee abstracte begrippen, die elk op een andere manier worden begrensd:
+
+| Begrip | Grens | Specialisaties |
+| --- | --- | --- |
+| [Ruimte](#ruimte) | Fysiek: bepaald door fysieke objecten | zie hieronder |
+| &nbsp;&nbsp;&nbsp;[Ingenomen ruimte](#ingenomen-ruimte) | Het oppervlak van het object dat de ruimte inneemt | Constructieruimte (uitwendig en inwendig); ook installaties en inventaris nemen ruimte in |
+| &nbsp;&nbsp;&nbsp;[Onbezette ruimte](#onbezette-ruimte) | Hoofdzakelijk de constructies eromheen | Verblijfsruimte, functieruimte, verkeersruimte, restruimte, buitenruimte, stallingruimte, buitenberging, parkeervak |
+| [Gebied](#gebied) | Volgt uit een regel, norm of afspraak | Gebruiksfunctie, gebruiksgebied, verblijfsgebied, leefzone, functiegebied, brandcompartiment, vluchtroute, wooneenheid, eigendoms- & gebruikseenheid, gebouw, perceel, parkeerterrein, parkeerweg |
+
+```
+Ruimtelijk gebied  (≡ nen2660:SpatialRegion)
+├── Ruimte                 grens fysiek
+│   ├── Ingenomen ruimte   door een fysiek object ingenomen
+│   │   └── Constructieruimte ── Uitwendige / Inwendige constructieruimte
+│   └── Onbezette ruimte   niet ingenomen, bedoeld voor mensen of apparatuur
+│       └── Verblijfsruimte, Functieruimte, Verkeersruimte, Buitenruimte, ...
+└── Gebied                 grens uit regel, norm of afspraak
+    └── Gebruiksfunctie, Gebruiksgebied, Verblijfsgebied, Brandcompartiment, Gebouw, ...
+```
+
+**Abstracte begrippen.** Ruimte, ingenomen ruimte, onbezette ruimte en gebied zijn abstract: een object is nooit "alleen" een ruimte of een gebied, maar altijd een specialisatie ervan, zoals een verblijfsruimte, een constructieruimte of een gebruiksgebied. De abstracte begrippen leggen vast wat al die specialisaties gemeen hebben: de manier van begrenzen, en daarmee ook hoe ze in een model en in IFC worden vastgelegd.
+
+**Ruimte: ingenomen of onbezet.** Bij een ruimte bepalen fysieke objecten de grens. Dat kan op twee manieren. Een *ingenomen ruimte* is de ruimte die een object zelf inneemt: de constructieruimte van een wand of vloer, en ook de ruimte die een installatie of een hanglamp inneemt. Een *onbezette ruimte* is de ruimte tussen de objecten: de lucht tussen vloeren en wanden, bedoeld voor een activiteit van mensen of voor apparatuur. Deze driedeling (ingenomen ruimte, onbezette ruimte en gebied) is dezelfde als in CityGML 3.0 (*occupied*, *unoccupied* en *logical space*). Een ingenomen en een onbezette ruimte raken elkaar in een raakvlak; zo wordt een verblijfsruimte begrensd door de constructieruimten eromheen.
+
+Het begrip *ruimte* in de *Analyse begrip ruimte* (v0.3) en de gebouwde ruimte (*built space*) uit ISO 12006-2 komen overeen met de onbezette ruimte. Wat voor onbezette ruimte het is (woonkamer, berging, hal) is een eigenschap: de *ruimtesoort*. De Bbl-rol (verblijfsruimte, functieruimte, verkeersruimte) wijst de aanvrager zelf aan; dezelfde fysieke ruimte kan in het ene plan een verblijfsruimte zijn en in het andere een functieruimte. Voor de ruimtesoort kan worden aangesloten bij de woonobjectruimten uit IMWO en bij OmniClass tabel 13 (*Spaces by Function*) en tabel 14 (*Spaces by Form*).
+
+**Gebied.** Bij een gebied bepaalt een regel waar de grens ligt, niet één fysiek object. Een gebied bestaat uit ruimten en delen van ruimten. Omdat een constructieruimte ook een ruimte is, kan een gebied dus ook (een deel van) een constructieruimte bevatten. Een verblijfsgebied omvat bijvoorbeeld de ruimte die de niet-dragende wand tussen twee verblijfsruimten inneemt, en een brandcompartiment loopt tot het hart van de brandwerende scheiding. Gebieden mogen elkaar overlappen en over bouwlagen heen lopen: één woonkamer ligt tegelijk in een verblijfsgebied, een gebruiksfunctie en een brandcompartiment. De aanvrager of modelleur bakent de gebieden af; dat past bij de vrije indeelbaarheid in het Bbl. Ook begrippen met "ruimte" in de naam kunnen een gebied zijn: een gemeenschappelijke ruimte is volgens de definitie een gedeelte van een bouwwerk dat als gemeenschappelijk is aangemerkt. Het gebouw en de percelen zijn ook gebieden: hun grens volgt uit een regel of een bepalingsmethode. Bij parkeren is het parkeervak een onbezette ruimte: de gemarkeerde plek voor één voertuig. De parkeergelegenheid, het parkeerterrein, de parkeerweg, de parkeerstrook, het parkeervlak en de parkeereenheid zijn gebieden: hun grens volgt uit een afspraak of een toetsregel.
+
+**Gebiedsoort.** Net als de ruimtesoort bij een onbezette ruimte, legt de *gebiedsoort* vast om welk gebied het gaat. De waarden zijn de begrippen onder Gebied in dit begrippenkader, elk met een eigen URI.
 
 <br> 
 
@@ -385,6 +429,29 @@ De regels voor een verblijfsgebied en een verblijfsruimte zijn afgestemd op de k
 Met het stellen van eisen aan een verblijfsgebied, is een minimumniveau voor de verblijfsruimte gewaarborgd. Op deze manier wordt ook zoveel mogelijk recht gedaan aan de vrije indeelbaarheid van het verblijfsgebied.
 
 Verblijfsgebieden kunnen naast verblijfsruimten, ook bestaan uit een bedgebied met bedruimte of andere ruimten, waaronder onbenoemde ruimten.
+
+<br> 
+
+### Leefzone {#toelichting-leefzone}
+
+Begrip: [Leefzone](#leefzone)
+
+De leefzone is het deel van een verblijfsgebied waar personen normaal verblijven. Het Bbl gebruikt de leefzone bij de eisen voor thermisch comfort: daar mag de luchtsnelheid niet hoger zijn dan 0,2 m/s, bepaald volgens NEN 1087.
+
+De leefzone volgt uit het verblijfsgebied door drie stukken weg te laten:
+
+- een strook van 1 m langs een uitwendige scheidingsconstructie;
+- een strook van 0,2 m langs een inwendige scheidingsconstructie;
+- alles hoger dan 1,8 m boven de vloer.
+
+Om de leefzone af te leiden moet het model dus per begrenzing van het verblijfsgebied weten of die uitwendig of inwendig is. Dat volgt uit de aangrenzende [uitwendige](#uitwendige-constructieruimte) of [inwendige constructieruimte](#inwendige-constructieruimte).
+
+<figure id="fig-leefzone">
+  <img src="../../media/Begrippen/Leefzone.png"
+       alt="Leefzone binnen een verblijfsgebied in 3D-model, plattegrond en doorsnede"
+       width="700">
+  <figcaption>Leefzone binnen een verblijfsgebied</figcaption>
+</figure>
 
 <br> 
 
@@ -803,6 +870,159 @@ Een buitenruimte ligt in de open lucht, buiten de thermische schil van een gebou
 Begrip: [Gebouwgebonden buitenruimte](#gebouwgebonden-buitenruimte)
 
 Een gebouwgebonden buitenruimte ligt naast, op, tegen of aan het hoofdgebouw en is niet of maar gedeeltelijk omsloten door vaste wanden. Voorbeelden zijn een balkon, een carport, een patio en een dakterras. Een losse tuin is geen gebouwgebonden buitenruimte, maar een [buitenruimte](#toelichting-buitenruimte). Gebouwgebonden buitenruimten worden meestal bepaald volgens Gebruiks Inhoud.
+
+<br> 
+
+### Constructieruimte {#toelichting-constructieruimte}
+
+Begrip: [Constructieruimte](#constructieruimte)
+
+Dit begrippenkader gaat over ruimten. Een uitwendige of inwendige scheidingsconstructie is een fysiek ding en is daarom geen begrip in dit kader. De ruimte die zo'n constructie inneemt wel: de constructieruimte. Via de relatie *wordt ingenomen door* verwijst die naar de begrippen uit het Bbl.
+
+| Niveau | Ding (`nen2660:PhysicalObject`) | Ruimte (`nen2660:SpatialRegion`) |
+|---|---|---|
+| Constructieonderdeel | gevel, tussenwand, vloer | constructieruimte |
+| Element | binnenblad, isolatie, buitenblad, kanaalplaat | elementruimte |
+
+De term komt uit ISO 12006-2: de ruimte die door bouwdelen zelf wordt ingenomen. In CityGML heet dit *occupied space*. De Tarra Inhoud uit de ILS komt er grotendeels mee overeen: alle constructieve elementen, en ook verhoogde vloeren en verlaagde plafonds.
+
+**Netto en Bruto Inhoud.** We sluiten aan bij IFC. Volgens `Qto_WallBaseQuantities.NetVolume` is de netto inhoud van een wand het *"volume of the wall, after subtracting the openings and after considering the connection geometry. The exact definition and calculation rules depend on the method of measurement used."*
+
+| | Constructieruimte | Ruimte |
+|---|---|---|
+| **Netto Inhoud** | Constructieruimte zonder de openingen (raam- en deuropening, sparing), met de aansluitingen verwerkt (IFC `NetVolume`) | Tot de begrenzende scheidingsconstructies (NEN 2580) |
+| **Bruto Inhoud** | Netto Inhoud plus de openingen (IFC `GrossVolume`) | Netto Inhoud plus de Bruto Inhoud van de constructieruimtedelen |
+
+- **Opening en vulling.** Een opening of sparing is het gat in het constructieonderdeel. Het kozijn, de deur of het kruipluik is de vulling (IFC `IfcOpeningElement` en `IfcRelFillsElement`). In de Bruto Inhoud hoort de opening bij het geheel.
+- **Holten**, zoals een spouw of de kanalen van een kanaalplaat, zijn geen ruimte. Ze horen bij de constructieruimte, zowel in de Netto als in de Bruto Inhoud. Poriën in het materiaal zelf, zoals in cellenbeton of isolatie, tellen als materiaal. Een holte die toegankelijk is of bedoeld voor leidingen of apparatuur, zoals een schacht of kruipruimte, is een ruimte en geen holte.
+
+**Constructieruimte en de bepalingsmethoden.** Alles wat Tarra Inhoud is, is ook constructieruimte: de scheidingsconstructies tot het hart of de buitenzijde, en afgesloten Constructie Inhoud zoals het gesloten verlaagde plafond en de omkasting in ruimte 1. Daarnaast kan er constructieruimte binnen de Netto Inhoud liggen. Het zwevende plafond in ruimte 2 neemt ruimte in van de onderkant van de plaat tot het plafond erboven, met de ophanging erin. Dat is *(incidentele) constructieruimte*: ze ligt binnen de Netto Inhoud en begrenst de ruimte niet. Wat ernaast tussen de Vrije Inhoud en het plafond ligt, en niet door de lamp wordt ingenomen, is niet vrije ruimte. Zo geldt per ruimte:
+
+> Bruto Inhoud = Vrije Inhoud + niet vrije ruimte + Constructie Inhoud (Tarra en incidenteel) + ruimte van installaties zoals de lamp
+
+<figure id="fig-constructieruimte-grens">
+  <img src="../../media/Begrippen/Constructieruimte_grens.png"
+       alt="Constructieruimte, incidentele constructieruimte en niet vrije ruimte van twee aangrenzende ruimten in 3D-model, plattegrond en doorsnede"
+       width="500">
+  <figcaption>Constructieruimte (oranje), incidentele constructieruimte van het zwevende plafond van plaat tot plafond (geel) en niet vrije ruimte (grijs)</figcaption>
+</figure>
+
+**Constructieruimtedelen.** Eén constructieonderdeel kan langs meer ruimten lopen. Een gevel achter twee ruimten is als constructie één geheel en heeft één constructieruimte. Voor de Bruto Inhoud van de ruimten wordt die constructieruimte opgedeeld in delen, zodat elk deel precies binnen de Bruto Inhoud van één ruimte valt, de opening inbegrepen (ILS 7.3). Samen vormen de delen de hele constructieruimte. Daarvoor geldt:
+
+> Bruto Inhoud ruimte = Netto Inhoud ruimte + Σ Bruto Inhoud constructieruimtedelen van die ruimte
+
+Een aansluiting, zoals een hoek tussen gevels, wordt één keer toegewezen, zodat niets dubbel telt. Daarin wijkt de Bruto Inhoud af van IFC `GrossVolume`, dat de aansluitingen niet verwerkt. Waar de grens tussen de delen ligt, hangt af van het soort constructieruimte; zie [uitwendige](#toelichting-uitwendige-constructieruimte) en [inwendige constructieruimte](#toelichting-inwendige-constructieruimte).
+
+In de figuur zijn de gevels en de vloer uitwendige constructieruimte (oranje) en is de tussenwand inwendige constructieruimte (paars).
+
+<figure id="fig-constructieruimte-delen">
+  <img src="../../media/Begrippen/Constructieruimte_3D_delen.png"
+       alt="Constructieruimte in 3D: uitwendig en inwendig, Netto en Bruto Inhoud en de constructieruimtedelen per ruimte"
+       width="700">
+  <figcaption>Constructieruimte: uitwendig en inwendig, Netto en Bruto Inhoud, delen per ruimte</figcaption>
+</figure>
+
+**Elementruimte.** Een niveau dieper bestaat een constructieonderdeel uit elementen: een spouwmuur uit buitenblad, isolatie en binnenblad, een vloer uit kanaalplaten (IFC `IfcBuildingElementPart` of `IfcMaterialLayer`). Het element is het ding; de elementruimte is de ruimte die het inneemt.
+
+- **Netto Inhoud elementruimte**: alleen de ruimte die het materiaal inneemt, zonder openingen en zonder de holten in het element.
+- **Bruto Inhoud elementruimte**: de hele omhullende van het element.
+
+Een holte is geen element en heeft geen elementruimte. Daarom:
+
+> Netto Inhoud constructieruimte = Bruto Inhoud constructieruimte − openingen  
+> Σ Netto Inhoud elementruimten = Netto Inhoud constructieruimte − holten
+
+Op het niveau van de constructieruimte hoort de spouw dus bij de Netto Inhoud, op het niveau van de elementen niet.
+
+<figure id="fig-constructieruimte-elementen">
+  <img src="../../media/Begrippen/Constructieruimte_3D_elementen.png"
+       alt="Constructieruimte en elementruimte voor een spouwmuur en een kanaalplaatvloer met sparing"
+       width="700">
+  <figcaption>Constructieruimte en elementruimte</figcaption>
+</figure>
+
+<figure id="fig-constructieruimte-holten">
+  <img src="../../media/Begrippen/Constructieruimte_holten.png"
+       alt="Holten in de constructieruimte in doorsnede, met Netto, Tarra en Bruto Inhoud"
+       width="700">
+  <figcaption>Holten in de constructieruimte</figcaption>
+</figure>
+
+<figure id="fig-constructieruimte-voorbeelden">
+  <img src="../../media/Begrippen/Constructieruimte_voorbeelden_holten.png"
+       alt="Voorbeelden van holten in een constructieruimte"
+       width="700">
+  <figcaption>Voorbeelden van holten</figcaption>
+</figure>
+
+<br> 
+
+### Uitwendige constructieruimte {#toelichting-uitwendige-constructieruimte}
+
+Begrip: [Uitwendige constructieruimte](#uitwendige-constructieruimte)
+
+Een uitwendige scheidingsconstructie scheidt een besloten ruimte van de buitenlucht, de grond of het water. Aan de andere kant ligt dus geen ruimte van het gebouw. Daarom hoort de uitwendige constructieruimte over de volle dikte bij de Bruto Inhoud van de ruimte erachter. Loopt de gevel langs meer ruimten, dan wordt hij opgedeeld waar de inwendige scheidingsconstructie erop aansluit (in de figuur: gevel-deel 1 en 2, voorgevel-deel 1 en 2).
+
+In IFC komt dit overeen met een `IfcRelSpaceBoundary` met `InternalOrExternalBoundary` = `EXTERNAL`, `EXTERNAL_EARTH` of `EXTERNAL_WATER`. De begane-grondvloer in de figuur is uitwendig, omdat hij grenst aan de grond of een kruipruimte buiten de besloten ruimten.
+
+<br> 
+
+### Inwendige constructieruimte {#toelichting-inwendige-constructieruimte}
+
+Begrip: [Inwendige constructieruimte](#inwendige-constructieruimte)
+
+Een inwendige scheidingsconstructie scheidt twee besloten ruimten. De inwendige constructieruimte wordt daarom bij het hart gesplitst: elke helft hoort bij de Bruto Inhoud van de ruimte aan die kant (in de figuur: tussenwand-deel 1 en 2). Een verdiepingsvloer tussen twee ruimten wordt op dezelfde manier gesplitst.
+
+In IFC komt dit overeen met een `IfcRelSpaceBoundary` met `InternalOrExternalBoundary` = `INTERNAL`.
+
+Of een begrenzing uitwendig of inwendig is, doet er ook toe voor de [leefzone](#toelichting-leefzone): die houdt 1 m afstand van een uitwendige en 0,2 m van een inwendige scheidingsconstructie.
+
+<br> 
+
+### Constructieruimtedeel {#toelichting-constructieruimtedeel}
+
+Begrip: [Constructieruimtedeel](#constructieruimtedeel)
+
+Eén constructieonderdeel loopt vaak langs meer ruimten. Een gevel achter twee kamers is één constructie met één constructieruimte. Voor de Bruto Inhoud van elke kamer wordt die constructieruimte in delen opgedeeld, zodat elk deel precies binnen de Bruto Inhoud van één onbezette ruimte valt (ILS 7.3). Zie de figuur bij [Constructieruimte](#toelichting-constructieruimte).
+
+- Een [uitwendige constructieruimte](#toelichting-uitwendige-constructieruimte) hoort over de volle dikte bij de ruimte erachter. Ze wordt opgedeeld waar een inwendige scheidingsconstructie erop aansluit.
+- Een [inwendige constructieruimte](#toelichting-inwendige-constructieruimte) wordt bij het hart gesplitst: elke helft hoort bij de ruimte aan die kant.
+- Een aansluiting, zoals een hoek tussen twee gevels, wordt aan één deel toegewezen, zodat niets dubbel telt.
+
+Daarvoor geldt:
+
+> Σ Bruto Inhoud constructieruimtedelen = Bruto Inhoud constructieruimte  
+> Bruto Inhoud ruimte = Netto Inhoud ruimte + Σ Bruto Inhoud constructieruimtedelen van die ruimte
+
+Een opening (raam, deur, sparing) hoort in de Bruto Inhoud bij het deel waarin ze ligt. Een gebied kan een deel van een constructieruimte omvatten, bijvoorbeeld de helft van een niet-dragende wand tussen twee verblijfsruimten. Via het constructieruimtedeel is dan precies bekend welk deel.
+
+<br> 
+
+### Elementruimte {#toelichting-elementruimte}
+
+Begrip: [Elementruimte](#elementruimte)
+
+Een niveau dieper bestaat een constructieonderdeel uit elementen: een spouwmuur uit buitenblad, isolatie en binnenblad, een vloer uit kanaalplaten. Het element is het ding (IFC `IfcBuildingElementPart` of een `IfcMaterialLayer`); de elementruimte is de ruimte die het inneemt. Zie de figuur [Constructieruimte en elementruimte](#fig-constructieruimte-elementen).
+
+- **Netto Inhoud elementruimte**: alleen de ruimte die het materiaal inneemt, zonder openingen en zonder de holten in het element.
+- **Bruto Inhoud elementruimte**: de hele omhullende van het element.
+
+Een holte, zoals een spouw of de kanalen van een kanaalplaat, is geen element en heeft geen elementruimte. Daarom:
+
+> Σ Netto Inhoud elementruimten = Netto Inhoud constructieruimte − holten
+
+<br> 
+
+### Elementruimtedeel {#toelichting-elementruimtedeel}
+
+Begrip: [Elementruimtedeel](#elementruimtedeel)
+
+Wordt een constructieruimte in delen opgedeeld, dan worden de elementen op dezelfde grens gesplitst. Een elementruimtedeel is het deel van een elementruimte dat binnen één constructieruimtedeel valt. Bij een gevel achter twee kamers wordt het binnenblad zo in twee delen gesplitst, één per kamer. Bij een massieve tussenwand wordt het ene element bij het hart gesplitst. Ligt het hart in een spouw, dan valt elk element in zijn geheel in één deel.
+
+> Σ elementruimtedelen van een elementruimte = de elementruimte  
+> Σ Netto Inhoud elementruimtedelen in een constructieruimtedeel = Netto Inhoud constructieruimtedeel − holten
+
+Met elementruimtedelen is per ruimte te bepalen welke elementen in de Bruto Inhoud liggen en hoeveel, bijvoorbeeld de hoeveelheid isolatie of binnenblad per woning.
 
 <br> 
 
